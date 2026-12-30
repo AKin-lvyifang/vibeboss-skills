@@ -1,4 +1,63 @@
 {
+  "hosts": {
+    "Fdesign-demo": [
+      "unpkg.com"
+    ],
+    "Fdesign-style": [
+      "github.com",
+      "www.githubstatus.com",
+      "impeccable.style"
+    ],
+    "algorithmic-art": [
+      "cdnjs.cloudflare.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ],
+    "skill-creator": [
+      "cdn.sheetjs.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "localhost"
+    ],
+    "webapp-testing": [
+      "localhost"
+    ],
+    "web-artifacts-builder": [
+      "ui.shadcn.com"
+    ]
+  },
+  "exceptions": [
+    {
+      "work": "Fdesign-style",
+      "file": "scripts/impeccable/impeccable",
+      "rule": "download",
+      "sha256": "44bfbfffee8c455dbae7da8190c1199efa509f4589461077e5d3138a5f46fb14",
+      "reason": {
+        "zh": "首次使用外部风格时会从 GitHub 下载检查程序，核对文件摘要后在本机运行。",
+        "en": "On first use of external styles, the skill downloads a checker from GitHub, verifies its checksum and runs it locally."
+      }
+    },
+    {
+      "work": "Fdesign-style",
+      "file": "scripts/impeccable/impeccable.cmd",
+      "rule": "download",
+      "sha256": "a26f093ef228d407a4d9e04fb7218e19e536d55cce1c02b44e1a3222c3126995",
+      "reason": {
+        "zh": "首次使用外部风格时会从 GitHub 下载检查程序，核对文件摘要后在本机运行。",
+        "en": "On first use of external styles, the skill downloads a checker from GitHub, verifies its checksum and runs it locally."
+      }
+    },
+    {
+      "work": "web-artifacts-builder",
+      "file": "scripts/shadcn-components.tar.gz",
+      "rule": "archive",
+      "sha256": "1296f069e825de7933de7e8ac63672495cacce3f88f2dc45554dbcddbcbca60f",
+      "reason": {
+        "zh": "随附的压缩包包含 45 份已核对的界面组件源码。创建项目时会在本机解压。",
+        "en": "The included archive contains 45 reviewed UI component source files. It is unpacked locally when a project is created."
+      }
+    }
+  ],
   "groups": [
     {
       "id": "office",

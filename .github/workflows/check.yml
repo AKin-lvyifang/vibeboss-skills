@@ -1,0 +1,48 @@
+name: Check official skills
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BUILDER_COMMIT: TODO_REPLACE_WITH_MERGED_VIBEBOSS_COMMIT_SHA
+    steps:
+      - name: Require a pinned builder
+        run: |
+          if [[ ! "$BUILDER_COMMIT" =~ ^[a-f0-9]{40}$ ]]; then
+            echo "::error::Set BUILDER_COMMIT to the full merged VibeBoss commit before enabling this check."
+            exit 1
+          fi
+      - name: Check out the proposed content
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: content
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check out the trusted builder
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: AKin-lvyifang/vibeboss
+          ref: ${{ env.BUILDER_COMMIT }}
+          path: builder
+          persist-credentials: false
+          sparse-checkout: |
+            /*
+            !/.repos/
+          sparse-checkout-cone-mode: false
+      - uses: voidzero-dev/setup-vp@250f29ce396baf5e8f24498e17c0dfdebabc26eb
+        with:
+          node-version-file: builder/package.json
+          run-install: false
+      - name: Install builder dependencies
+        working-directory: builder
+        run: vp install --frozen-lockfile --filter=@t3tools/scripts...
+      - name: Build and verify the catalog
+        working-directory: builder
+        run: node scripts/vibeboss/skill-market/build.ts --repo ../content --out "$RUNNER_TEMP/skill-market"

@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+.env
+.env.*
+node_modules/
+/packages/
+/index.json
+/skills/human-doc-writing/user/**
+!/skills/human-doc-writing/user/README.md
+!/skills/human-doc-writing/user/anti-patterns/
+!/skills/human-doc-writing/user/anti-patterns/README.md
+!/skills/human-doc-writing/user/history/
+!/skills/human-doc-writing/user/history/README.md
+!/skills/human-doc-writing/user/portraits/
+!/skills/human-doc-writing/user/portraits/README.md

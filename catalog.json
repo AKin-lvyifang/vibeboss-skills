@@ -1,0 +1,1936 @@
+{
+  "groups": [
+    {
+      "id": "office",
+      "name": {
+        "zh": "文档与办公",
+        "en": "Documents and office"
+      },
+      "skills": [
+        "human-doc-writing",
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx",
+        "internal-comms",
+        "lark"
+      ]
+    },
+    {
+      "id": "design",
+      "name": {
+        "zh": "界面设计",
+        "en": "UI design"
+      },
+      "skills": [
+        "Fdesign",
+        "frontend-design"
+      ]
+    },
+    {
+      "id": "video",
+      "name": {
+        "zh": "视频制作",
+        "en": "Video production"
+      },
+      "skills": [
+        "video-director",
+        "video-script",
+        "video-breakdown",
+        "video-captions",
+        "video-translate"
+      ]
+    },
+    {
+      "id": "notes",
+      "name": {
+        "zh": "笔记与知识库",
+        "en": "Notes and knowledge bases"
+      },
+      "skills": [
+        "defuddle",
+        "json-canvas",
+        "knap",
+        "obsidian-bases",
+        "obsidian-cli",
+        "obsidian-headless",
+        "obsidian-markdown"
+      ]
+    },
+    {
+      "id": "graphics",
+      "name": {
+        "zh": "图像创作",
+        "en": "Visual arts"
+      },
+      "skills": [
+        "canvas-design",
+        "theme-factory",
+        "algorithmic-art",
+        "slack-gif-creator"
+      ]
+    },
+    {
+      "id": "development",
+      "name": {
+        "zh": "编程开发",
+        "en": "Development"
+      },
+      "skills": [
+        "webapp-testing",
+        "mcp-builder",
+        "skill-creator",
+        "web-artifacts-builder",
+        "vercel-react-best-practices",
+        "vercel-react-native-skills",
+        "vercel-react-view-transitions",
+        "vercel-composition-patterns"
+      ]
+    }
+  ],
+  "featured": [
+    "docx",
+    "pptx",
+    "human-doc-writing",
+    "video-script",
+    "canvas-design",
+    "defuddle"
+  ],
+  "skills": [
+    {
+      "id": "Fdesign",
+      "label": "official",
+      "via": "bundle",
+      "name": {
+        "zh": "界面设计技能包",
+        "en": "UI design skill pack"
+      },
+      "summary": {
+        "zh": "从选风格、做原型到实现和检查界面。",
+        "en": "Choose a style, prototype an interface, build it, and review the result."
+      },
+      "detail": {
+        "zh": "根据项目规范选风格、画原型、写界面并检查成品。挑选外部风格时会下载开源工具 impeccable，并匿名上报使用情况。",
+        "en": "Select styles, prototype, build, and review interfaces using the project's guidelines. Exploring third-party styles downloads the open-source impeccable tool, which sends anonymous usage data."
+      },
+      "examples": [
+        {
+          "zh": "把续费方案画成能点击的原型",
+          "en": "Turn the renewal plan into an interactive prototype"
+        },
+        {
+          "zh": "帮我检查设置页的手机布局",
+          "en": "Review the settings page on a phone-sized screen"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Python 3（选择外部风格时使用）",
+          "en": "Python 3 (for exploring third-party styles)"
+        }
+      ],
+      "author": "VibeBoss",
+      "license": "MIT",
+      "members": [
+        {
+          "id": "Fdesign",
+          "name": {
+            "zh": "界面设计总入口",
+            "en": "UI design guide"
+          },
+          "folder": "Fdesign",
+          "legacy": {
+            "version": "6e06024a7e2f",
+            "sha256": "67058c178fbfbf04a82e4a2184761c7df87c9c590d7d4049f3c31fcbc2965b7c"
+          }
+        },
+        {
+          "id": "Fdesign-explore",
+          "name": {
+            "zh": "界面风格探索",
+            "en": "UI style exploration"
+          },
+          "folder": "Fdesign-explore",
+          "legacy": {
+            "version": "d4dae31e2df3",
+            "sha256": "221bee6e690962ea4588da46ab475b93702a20487ed8fb50351f960c4874ed31"
+          }
+        },
+        {
+          "id": "Fdesign-demo",
+          "name": {
+            "zh": "可点击原型",
+            "en": "Clickable prototypes"
+          },
+          "folder": "Fdesign-demo",
+          "legacy": {
+            "version": "aed14ce98344",
+            "sha256": "d112968b24da2d8198c0c6165b77ec6f80a0f163dd7c76a141c38876dfd7a299"
+          }
+        },
+        {
+          "id": "Fdesign-build",
+          "name": {
+            "zh": "正式界面实现",
+            "en": "UI implementation"
+          },
+          "folder": "Fdesign-build",
+          "legacy": {
+            "version": "29e50f060c45",
+            "sha256": "ed643ce4b5fc169b77dd6a0abe94b3a8139805a829796081f84078af311b9ad4"
+          }
+        },
+        {
+          "id": "Fdesign-review",
+          "name": {
+            "zh": "界面检查",
+            "en": "UI review"
+          },
+          "folder": "Fdesign-review",
+          "legacy": {
+            "version": "830f21ef6b39",
+            "sha256": "ef7e707c04fd59261f8c43c7603933a321064ad86af84c86c1d8c8ad1ef9808a"
+          }
+        },
+        {
+          "id": "Fdesign-style",
+          "name": {
+            "zh": "设计风格库",
+            "en": "Design style library"
+          },
+          "folder": "Fdesign-style",
+          "legacy": {
+            "version": "4a25c69089d4",
+            "sha256": "3550341da85712c8671ca16915709edbd998181a8a2e07a5204974994cbaa37e"
+          }
+        }
+      ],
+      "tags": [
+        {
+          "zh": "界面设计",
+          "en": "UI design"
+        },
+        {
+          "zh": "界面设计总入口",
+          "en": "UI design guide"
+        },
+        {
+          "zh": "界面风格探索",
+          "en": "UI style exploration"
+        },
+        {
+          "zh": "可点击原型",
+          "en": "Clickable prototypes"
+        },
+        {
+          "zh": "正式界面实现",
+          "en": "UI implementation"
+        },
+        {
+          "zh": "界面检查",
+          "en": "UI review"
+        },
+        {
+          "zh": "设计风格库",
+          "en": "Design style library"
+        }
+      ]
+    },
+    {
+      "id": "human-doc-writing",
+      "label": "official",
+      "name": {
+        "zh": "中文写作",
+        "en": "Chinese writing"
+      },
+      "summary": {
+        "zh": "写作和修改中文文章、PRD、教程与复盘，去除 AI 腔。",
+        "en": "Writes and edits Chinese articles, PRDs, tutorials, and retrospectives without an AI tone."
+      },
+      "detail": {
+        "zh": "动笔前先对齐需求和框架，按读者和场合选择文体，并从反馈中学习写法。",
+        "en": "Agrees on requirements and an outline first, picks a format for the reader and occasion, and learns your style from feedback."
+      },
+      "examples": [
+        {
+          "zh": "把会议结论写成 PRD",
+          "en": "Turn the meeting notes into a PRD"
+        },
+        {
+          "zh": "这篇文章改得自然一点",
+          "en": "Make this article sound more natural"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Python 3（记录写作偏好时使用）",
+          "en": "Python 3 (to record your writing preferences)"
+        }
+      ],
+      "author": "VibeBoss",
+      "license": "MIT",
+      "via": "zip",
+      "folder": "human-doc-writing",
+      "legacy": {
+        "version": "509106f6bd0e",
+        "sha256": "e6da8329ed107e17fe9932ce952abb0c229b542d4e9988ce2b05ba4045c2e150"
+      },
+      "displayVersion": "3.2.0",
+      "tags": [
+        {
+          "zh": "文档与办公",
+          "en": "Documents and office"
+        },
+        {
+          "zh": "中文写作",
+          "en": "Chinese writing"
+        }
+      ]
+    },
+    {
+      "id": "video-director",
+      "label": "official",
+      "name": {
+        "zh": "视频制作总流程",
+        "en": "Video production workflow"
+      },
+      "summary": {
+        "zh": "安排一条视频从选工具、定稿到成片的完整流程。",
+        "en": "Plans a video from choosing tools and locking the script to the final cut."
+      },
+      "detail": {
+        "zh": "适用于宣传片、产品片、教程和口播视频，写明每一步的产出和停下来确认的位置。",
+        "en": "Works for promos, product videos, tutorials, and talking-head videos. Each step lists its output and where to stop for approval."
+      },
+      "examples": [
+        {
+          "zh": "帮我做一条产品介绍视频",
+          "en": "Make a product intro video"
+        },
+        {
+          "zh": "这段录屏剪成教程",
+          "en": "Edit this screen recording into a tutorial"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "丝滑录屏 DogSC（剪辑录屏和口播时使用，仅支持 macOS）",
+          "en": "DogSC (to edit recordings and talking-head videos, macOS only)"
+        },
+        {
+          "zh": "Node.js（用代码制作画面时使用）",
+          "en": "Node.js (to build visuals with code)"
+        },
+        {
+          "zh": "FFmpeg（拼接和转码时使用）",
+          "en": "FFmpeg (to join and convert clips)"
+        },
+        {
+          "zh": "Python 3（检查分镜表时使用）",
+          "en": "Python 3 (to check the shot list)"
+        }
+      ],
+      "author": "VibeBoss",
+      "license": "MIT",
+      "via": "zip",
+      "folder": "video-director",
+      "legacy": {
+        "version": "b46dad85d399",
+        "sha256": "0fa777b2de77ac4a050f9436fefe6decd2f7a8e25b07c4e24a000fc5053ee04e"
+      },
+      "tags": [
+        {
+          "zh": "视频制作",
+          "en": "Video production"
+        },
+        {
+          "zh": "视频制作总流程",
+          "en": "Video production workflow"
+        }
+      ]
+    },
+    {
+      "id": "video-script",
+      "label": "official",
+      "name": {
+        "zh": "口播稿与脚本",
+        "en": "Video scripts"
+      },
+      "summary": {
+        "zh": "确定主线和结构，写出可直接录制的口播稿。",
+        "en": "Sets the main line and structure, then writes a script ready to record."
+      },
+      "detail": {
+        "zh": "按片子类型搭建结构，写逐字口播和节奏表，录制后按实际口播校准。",
+        "en": "Builds the structure by video type, writes the voice-over word for word with a pacing table, and adjusts it to what was actually recorded."
+      },
+      "examples": [
+        {
+          "zh": "写一篇 3 分钟的口播稿",
+          "en": "Write a 3-minute voice-over script"
+        },
+        {
+          "zh": "这稿子哪里不对",
+          "en": "What is wrong with this script"
+        }
+      ],
+      "needs": [],
+      "author": "VibeBoss",
+      "license": "MIT",
+      "via": "zip",
+      "folder": "video-script",
+      "legacy": {
+        "version": "15b5a0d43583",
+        "sha256": "ba92094b4310d27ed17d71ddddfac297d27584da6a3e1ac495deae4abc29e147"
+      },
+      "tags": [
+        {
+          "zh": "视频制作",
+          "en": "Video production"
+        },
+        {
+          "zh": "口播稿与脚本",
+          "en": "Video scripts"
+        }
+      ]
+    },
+    {
+      "id": "video-breakdown",
+      "label": "official",
+      "name": {
+        "zh": "视频拆解",
+        "en": "Video breakdown"
+      },
+      "summary": {
+        "zh": "把一条视频拆成爆款结构和制作手法，方便照着做。",
+        "en": "Breaks a video down into its structure and production techniques so you can follow them."
+      },
+      "detail": {
+        "zh": "支持小红书、抖音、B 站、TikTok 链接或本地视频，输出逐镜头脚本和可迁移的公式。链接无法读取时，需要提供视频文件。",
+        "en": "Accepts Xiaohongshu, Douyin, Bilibili, and TikTok links or local files. Produces a shot-by-shot script and a reusable formula. If a link cannot be read, provide the video file."
+      },
+      "examples": [
+        {
+          "zh": "拆一下这条视频",
+          "en": "Break down this video"
+        },
+        {
+          "zh": "这条为什么火",
+          "en": "Why did this one take off"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "FFmpeg",
+          "en": "FFmpeg"
+        },
+        {
+          "zh": "Python 3 和 NumPy",
+          "en": "Python 3 and NumPy"
+        }
+      ],
+      "author": "VibeBoss",
+      "license": "MIT",
+      "via": "zip",
+      "folder": "video-breakdown",
+      "legacy": {
+        "version": "98400ded97a8",
+        "sha256": "1f026e42c90492c15bb7577ff711ba69f1d39cdf7d7b0180340b0db041863c85"
+      },
+      "tags": [
+        {
+          "zh": "视频制作",
+          "en": "Video production"
+        },
+        {
+          "zh": "视频拆解",
+          "en": "Video breakdown"
+        }
+      ]
+    },
+    {
+      "id": "video-captions",
+      "label": "official",
+      "name": {
+        "zh": "视频字幕",
+        "en": "Video captions"
+      },
+      "summary": {
+        "zh": "为有人声的视频配字幕，处理断句、样式和重点强调。",
+        "en": "Adds captions to videos with speech, including line breaks, styling, and emphasis."
+      },
+      "detail": {
+        "zh": "校对字幕文字，设置重点词放大和荧光笔效果，并检查成片中的位置。",
+        "en": "Proofreads the text, enlarges or highlights key words, and checks caption placement in the final video."
+      },
+      "examples": [
+        {
+          "zh": "给这条视频加字幕",
+          "en": "Add captions to this video"
+        },
+        {
+          "zh": "重点词做成花字",
+          "en": "Make the key words stand out"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "丝滑录屏 DogSC（剪辑时使用，仅支持 macOS）",
+          "en": "DogSC (for editing, macOS only)"
+        }
+      ],
+      "author": "VibeBoss",
+      "license": "MIT",
+      "via": "zip",
+      "folder": "video-captions",
+      "legacy": {
+        "version": "ff5d4cb89357",
+        "sha256": "aad8170db8e8e101c99bc2178abb7806f2590aaacf230391fa0a9f02b16179b1"
+      },
+      "tags": [
+        {
+          "zh": "视频制作",
+          "en": "Video production"
+        },
+        {
+          "zh": "视频字幕",
+          "en": "Video captions"
+        }
+      ]
+    },
+    {
+      "id": "video-translate",
+      "label": "official",
+      "name": {
+        "zh": "视频翻译",
+        "en": "Video translation"
+      },
+      "summary": {
+        "zh": "把视频做成其他语言版本，支持译文字幕和配音。",
+        "en": "Turns a video into another language with translated captions or dubbing."
+      },
+      "detail": {
+        "zh": "校对源文、翻译、对齐时长，并处理原片中已有的字幕。",
+        "en": "Proofreads the source text, translates it, matches the timing, and handles captions already in the video."
+      },
+      "examples": [
+        {
+          "zh": "做一个英文版",
+          "en": "Make an English version"
+        },
+        {
+          "zh": "加双语字幕",
+          "en": "Add bilingual captions"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "丝滑录屏 DogSC（剪辑时使用，仅支持 macOS）",
+          "en": "DogSC (for editing, macOS only)"
+        },
+        {
+          "zh": "FFmpeg（调整配音时长时使用）",
+          "en": "FFmpeg (to match dubbing length)"
+        }
+      ],
+      "author": "VibeBoss",
+      "license": "MIT",
+      "via": "zip",
+      "folder": "video-translate",
+      "legacy": {
+        "version": "c38a85b421cf",
+        "sha256": "20d8fddf00536efc516ccfc1928da6f5d2582d18ec29b1844b845bb0a96c3801"
+      },
+      "tags": [
+        {
+          "zh": "视频制作",
+          "en": "Video production"
+        },
+        {
+          "zh": "视频翻译",
+          "en": "Video translation"
+        }
+      ]
+    },
+    {
+      "id": "docx",
+      "label": "verified",
+      "name": {
+        "zh": "Word 文档",
+        "en": "Word documents"
+      },
+      "summary": {
+        "zh": "新建、读取和修改 Word 文档，支持目录、页码和表格。",
+        "en": "Creates, reads, and edits Word documents with tables of contents, page numbers, and tables."
+      },
+      "detail": {
+        "zh": "可以从零生成排版完整的文档，也可以在原文件上修改内容并保留格式。",
+        "en": "Builds formatted documents from scratch, or edits an existing file while keeping its formatting."
+      },
+      "examples": [
+        {
+          "zh": "把这份方案做成 Word",
+          "en": "Turn this proposal into a Word document"
+        },
+        {
+          "zh": "改一下合同里的日期",
+          "en": "Change the date in this contract"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Node.js（新建文档时使用）",
+          "en": "Node.js (to create documents)"
+        },
+        {
+          "zh": "Python 3.10 或更高版本（修改文档时使用）",
+          "en": "Python 3.10 or later (to edit documents)"
+        },
+        {
+          "zh": "Pandoc（读取内容时使用）",
+          "en": "Pandoc (to read content)"
+        },
+        {
+          "zh": "LibreOffice 和 Poppler（检查排版时使用）",
+          "en": "LibreOffice and Poppler (to check layout)"
+        }
+      ],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/docx",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "docx",
+      "tags": [
+        {
+          "zh": "文档与办公",
+          "en": "Documents and office"
+        },
+        {
+          "zh": "Word 文档",
+          "en": "Word documents"
+        }
+      ]
+    },
+    {
+      "id": "pdf",
+      "label": "verified",
+      "name": {
+        "zh": "PDF 处理",
+        "en": "PDF tools"
+      },
+      "summary": {
+        "zh": "提取、合并、拆分 PDF，填写表单，识别扫描件文字。",
+        "en": "Extracts, merges, and splits PDFs, fills in forms, and reads text from scans."
+      },
+      "detail": {
+        "zh": "还可以旋转页面、添加水印、加密解密和提取图片。",
+        "en": "Also rotates pages, adds watermarks, encrypts or decrypts files, and extracts images."
+      },
+      "examples": [
+        {
+          "zh": "把这几个 PDF 合成一个",
+          "en": "Merge these PDFs"
+        },
+        {
+          "zh": "提取第 3 页的表格",
+          "en": "Extract the table on page 3"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Python 3",
+          "en": "Python 3"
+        },
+        {
+          "zh": "Poppler（填写表单、转成图片时使用）",
+          "en": "Poppler (to fill in forms and convert pages to images)"
+        },
+        {
+          "zh": "Tesseract（识别扫描件时使用）",
+          "en": "Tesseract (to read scans)"
+        }
+      ],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/pdf",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "pdf",
+      "tags": [
+        {
+          "zh": "文档与办公",
+          "en": "Documents and office"
+        },
+        {
+          "zh": "PDF 处理",
+          "en": "PDF tools"
+        }
+      ]
+    },
+    {
+      "id": "pptx",
+      "label": "verified",
+      "name": {
+        "zh": "PPT 演示文稿",
+        "en": "PowerPoint presentations"
+      },
+      "summary": {
+        "zh": "制作、读取和修改 PPT，可按模板生成。",
+        "en": "Creates, reads, and edits presentations, including from a template."
+      },
+      "detail": {
+        "zh": "支持合并和拆分文件、调整版式，也能提取备注和文字。",
+        "en": "Merges and splits files, adjusts layouts, and extracts notes and text."
+      },
+      "examples": [
+        {
+          "zh": "做一份 10 页的汇报 PPT",
+          "en": "Make a 10-slide report"
+        },
+        {
+          "zh": "按公司模板重排",
+          "en": "Rework this deck with our company template"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Node.js（新建 PPT 时使用）",
+          "en": "Node.js (to create presentations)"
+        },
+        {
+          "zh": "Python 3.10 或更高版本（修改 PPT时使用）",
+          "en": "Python 3.10 or later (to edit presentations)"
+        },
+        {
+          "zh": "LibreOffice 和 Poppler（检查排版时使用）",
+          "en": "LibreOffice and Poppler (to check layout)"
+        }
+      ],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/pptx",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "pptx",
+      "tags": [
+        {
+          "zh": "文档与办公",
+          "en": "Documents and office"
+        },
+        {
+          "zh": "PPT 演示文稿",
+          "en": "PowerPoint presentations"
+        }
+      ]
+    },
+    {
+      "id": "xlsx",
+      "label": "verified",
+      "name": {
+        "zh": "Excel 表格",
+        "en": "Excel spreadsheets"
+      },
+      "summary": {
+        "zh": "处理 Excel 和 CSV，完成计算、图表和数据清洗。",
+        "en": "Works with Excel and CSV files: calculations, charts, and data cleanup."
+      },
+      "detail": {
+        "zh": "可以新增列、写公式、统一格式，也能把杂乱的数据整理成规范表格。",
+        "en": "Adds columns, writes formulas, unifies formatting, and turns messy data into clean tables."
+      },
+      "examples": [
+        {
+          "zh": "按月份汇总这张表",
+          "en": "Summarize this sheet by month"
+        },
+        {
+          "zh": "把这份 CSV 做成图表",
+          "en": "Turn this CSV into a chart"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Python 3.10 或更高版本",
+          "en": "Python 3.10 or later"
+        },
+        {
+          "zh": "LibreOffice（计算公式时使用）",
+          "en": "LibreOffice (to calculate formulas)"
+        }
+      ],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/xlsx",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "xlsx",
+      "tags": [
+        {
+          "zh": "文档与办公",
+          "en": "Documents and office"
+        },
+        {
+          "zh": "Excel 表格",
+          "en": "Excel spreadsheets"
+        }
+      ]
+    },
+    {
+      "id": "internal-comms",
+      "label": "verified",
+      "name": {
+        "zh": "内部沟通文稿",
+        "en": "Internal communications"
+      },
+      "summary": {
+        "zh": "撰写周报、项目进展、公告和事故说明。",
+        "en": "Writes weekly updates, project progress, announcements, and incident reports."
+      },
+      "detail": {
+        "zh": "提供多种常用内部文稿的结构和写法，按场景选择。",
+        "en": "Provides structures and wording for common internal messages and picks one for the occasion."
+      },
+      "examples": [
+        {
+          "zh": "写这周的项目进展",
+          "en": "Write this week's project update"
+        },
+        {
+          "zh": "写一份故障说明",
+          "en": "Write an incident report"
+        }
+      ],
+      "needs": [],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/internal-comms",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "internal-comms",
+      "tags": [
+        {
+          "zh": "文档与办公",
+          "en": "Documents and office"
+        },
+        {
+          "zh": "内部沟通文稿",
+          "en": "Internal communications"
+        }
+      ]
+    },
+    {
+      "id": "frontend-design",
+      "label": "verified",
+      "name": {
+        "zh": "前端视觉设计",
+        "en": "Frontend visual design"
+      },
+      "summary": {
+        "zh": "为网页界面确定有辨识度的风格、字体和版式。",
+        "en": "Gives a web page a distinctive style, typography, and layout."
+      },
+      "detail": {
+        "zh": "避免千篇一律的模板感，给出整体方向、字体搭配和版式选择。",
+        "en": "Avoids a templated look by setting an overall direction, font pairing, and layout."
+      },
+      "examples": [
+        {
+          "zh": "给这个落地页定个风格",
+          "en": "Set a style for this landing page"
+        }
+      ],
+      "needs": [],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/frontend-design",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "frontend-design",
+      "tags": [
+        {
+          "zh": "界面设计",
+          "en": "UI design"
+        },
+        {
+          "zh": "前端视觉设计",
+          "en": "Frontend visual design"
+        }
+      ]
+    },
+    {
+      "id": "canvas-design",
+      "label": "verified",
+      "name": {
+        "zh": "海报与平面设计",
+        "en": "Posters and graphics"
+      },
+      "summary": {
+        "zh": "生成海报、插画等静态作品，输出 PNG 或 PDF。",
+        "en": "Creates posters, illustrations, and other static pieces as PNG or PDF."
+      },
+      "detail": {
+        "zh": "先确定视觉理念，再完成画面，自带 29 款开源西文字体。",
+        "en": "Defines the visual idea first, then finishes the piece. Includes 29 open-source Latin font families."
+      },
+      "examples": [
+        {
+          "zh": "做一张活动海报",
+          "en": "Make an event poster"
+        }
+      ],
+      "needs": [],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/canvas-design",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "canvas-design",
+      "tags": [
+        {
+          "zh": "图像创作",
+          "en": "Visual arts"
+        },
+        {
+          "zh": "海报与平面设计",
+          "en": "Posters and graphics"
+        }
+      ]
+    },
+    {
+      "id": "theme-factory",
+      "label": "verified",
+      "name": {
+        "zh": "主题配色",
+        "en": "Color and font themes"
+      },
+      "summary": {
+        "zh": "为幻灯片、文档和网页套用成套的配色与字体。",
+        "en": "Applies a matching set of colors and fonts to slides, documents, and web pages."
+      },
+      "detail": {
+        "zh": "内置 10 套主题，也可以根据内容现场生成新主题。",
+        "en": "Includes 10 themes and can create a new one to suit the content."
+      },
+      "examples": [
+        {
+          "zh": "给这份 PPT 换个主题",
+          "en": "Change the theme of this deck"
+        }
+      ],
+      "needs": [],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/theme-factory",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "theme-factory",
+      "tags": [
+        {
+          "zh": "图像创作",
+          "en": "Visual arts"
+        },
+        {
+          "zh": "主题配色",
+          "en": "Color and font themes"
+        }
+      ]
+    },
+    {
+      "id": "algorithmic-art",
+      "label": "verified",
+      "name": {
+        "zh": "算法艺术",
+        "en": "Algorithmic art"
+      },
+      "summary": {
+        "zh": "用 p5.js 生成可调参数的算法图案。",
+        "en": "Generates adjustable algorithmic patterns with p5.js."
+      },
+      "detail": {
+        "zh": "适合背景图案和生成艺术作品，每张图都能通过参数和种子复现。",
+        "en": "Suits background patterns and generative art. Every image can be reproduced from its parameters and seed."
+      },
+      "examples": [
+        {
+          "zh": "做一张粒子流动的背景图",
+          "en": "Make a flowing particle background"
+        }
+      ],
+      "needs": [],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/algorithmic-art",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "algorithmic-art",
+      "tags": [
+        {
+          "zh": "图像创作",
+          "en": "Visual arts"
+        },
+        {
+          "zh": "算法艺术",
+          "en": "Algorithmic art"
+        }
+      ]
+    },
+    {
+      "id": "slack-gif-creator",
+      "label": "verified",
+      "name": {
+        "zh": "Slack 动图",
+        "en": "Slack GIFs"
+      },
+      "summary": {
+        "zh": "制作符合 Slack 尺寸要求的 GIF 动图。",
+        "en": "Creates animated GIFs that meet Slack's size limits."
+      },
+      "detail": {
+        "zh": "提供尺寸检查工具和常用动画做法。",
+        "en": "Includes a size checker and common animation techniques."
+      },
+      "examples": [
+        {
+          "zh": "做一个庆祝上线的动图",
+          "en": "Make a GIF to celebrate the launch"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Python 3.10 或更高版本",
+          "en": "Python 3.10 or later"
+        }
+      ],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/slack-gif-creator",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "slack-gif-creator",
+      "tags": [
+        {
+          "zh": "图像创作",
+          "en": "Visual arts"
+        },
+        {
+          "zh": "Slack 动图",
+          "en": "Slack GIFs"
+        }
+      ]
+    },
+    {
+      "id": "webapp-testing",
+      "label": "verified",
+      "name": {
+        "zh": "网页测试",
+        "en": "Web app testing"
+      },
+      "summary": {
+        "zh": "打开本地网页检查功能，并保存截图和日志。",
+        "en": "Opens a local web page to check its features, with screenshots and logs."
+      },
+      "detail": {
+        "zh": "使用 Playwright 操作页面，排查界面问题。",
+        "en": "Uses Playwright to operate the page and track down UI problems."
+      },
+      "examples": [
+        {
+          "zh": "测一下登录流程能不能走通",
+          "en": "Check that the login flow works"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Python 3 和 Playwright",
+          "en": "Python 3 and Playwright"
+        }
+      ],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/webapp-testing",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "webapp-testing",
+      "tags": [
+        {
+          "zh": "编程开发",
+          "en": "Development"
+        },
+        {
+          "zh": "网页测试",
+          "en": "Web app testing"
+        }
+      ]
+    },
+    {
+      "id": "mcp-builder",
+      "label": "verified",
+      "name": {
+        "zh": "MCP 服务开发",
+        "en": "MCP server development"
+      },
+      "summary": {
+        "zh": "开发 MCP 服务，让智能体调用外部接口。",
+        "en": "Builds MCP servers that let agents call external APIs."
+      },
+      "detail": {
+        "zh": "覆盖 Python 和 TypeScript 两种写法，包含设计、实现和评测。评测需要 Anthropic API Key，按用量收费。",
+        "en": "Covers Python and TypeScript, from design and implementation to evaluation. Evaluation needs an Anthropic API key and is billed by usage."
+      },
+      "examples": [
+        {
+          "zh": "把我们的订单接口做成 MCP",
+          "en": "Turn our orders API into an MCP server"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Node.js 或 Python（按选用的语言）",
+          "en": "Node.js or Python (depending on the language you choose)"
+        },
+        {
+          "zh": "Python 3.10 或更高版本（运行评测时使用）",
+          "en": "Python 3.10 or later (to run evaluations)"
+        }
+      ],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/mcp-builder",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "mcp-builder",
+      "tags": [
+        {
+          "zh": "编程开发",
+          "en": "Development"
+        },
+        {
+          "zh": "MCP 服务开发",
+          "en": "MCP server development"
+        }
+      ]
+    },
+    {
+      "id": "skill-creator",
+      "label": "verified",
+      "name": {
+        "zh": "技能制作",
+        "en": "Skill creator"
+      },
+      "summary": {
+        "zh": "新建和改进技能，并测试效果是否提升。",
+        "en": "Creates and improves skills, and tests whether they get better."
+      },
+      "detail": {
+        "zh": "从需求访谈、撰写到对比测试，优化技能的触发时机。触发时机的优化只能在 Claude 会话中进行，会消耗 Claude 额度。",
+        "en": "Goes from interview and drafting to comparison tests, and tunes when a skill triggers. Trigger tuning works only in Claude sessions and uses your Claude quota."
+      },
+      "examples": [
+        {
+          "zh": "把这套做法存成技能",
+          "en": "Save this workflow as a skill"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Python 3.10 或更高版本（运行测试时使用）",
+          "en": "Python 3.10 or later (to run tests)"
+        }
+      ],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/skill-creator",
+        "reviewedAt": "2026-12-30"
+      },
+      "agents": [
+        "claude",
+        "agy"
+      ],
+      "via": "zip",
+      "folder": "skill-creator",
+      "tags": [
+        {
+          "zh": "编程开发",
+          "en": "Development"
+        },
+        {
+          "zh": "技能制作",
+          "en": "Skill creator"
+        }
+      ]
+    },
+    {
+      "id": "web-artifacts-builder",
+      "label": "verified",
+      "name": {
+        "zh": "网页应用构建",
+        "en": "Web app builder"
+      },
+      "summary": {
+        "zh": "用 React 和 shadcn/ui 构建多组件网页应用。",
+        "en": "Builds multi-component web apps with React and shadcn/ui."
+      },
+      "detail": {
+        "zh": "适合需要页面切换和状态管理的复杂页面，结果打包成单个文件。",
+        "en": "Suits complex pages with routing and state, bundled into a single file."
+      },
+      "examples": [
+        {
+          "zh": "做一个带筛选的数据看板",
+          "en": "Build a data dashboard with filters"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Node.js 18 或更高版本",
+          "en": "Node.js 18 or later"
+        },
+        {
+          "zh": "pnpm（未安装时自动安装）",
+          "en": "pnpm (installed automatically if missing)"
+        }
+      ],
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/web-artifacts-builder",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "web-artifacts-builder",
+      "tags": [
+        {
+          "zh": "编程开发",
+          "en": "Development"
+        },
+        {
+          "zh": "网页应用构建",
+          "en": "Web app builder"
+        }
+      ]
+    },
+    {
+      "id": "defuddle",
+      "label": "verified",
+      "name": {
+        "zh": "网页正文提取",
+        "en": "Web page extraction"
+      },
+      "summary": {
+        "zh": "提取网页正文并转成干净的 Markdown。",
+        "en": "Extracts the main text of a web page as clean Markdown."
+      },
+      "detail": {
+        "zh": "去除广告、导航等无关内容，适合保存资料。",
+        "en": "Removes ads, navigation, and other clutter. Suits saving references."
+      },
+      "examples": [
+        {
+          "zh": "把这篇文章存成笔记",
+          "en": "Save this article as a note"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Node.js 和 Defuddle CLI",
+          "en": "Node.js and Defuddle CLI"
+        }
+      ],
+      "author": "Obsidian",
+      "license": "MIT",
+      "from": {
+        "repo": "obsidianmd/obsidian-skills",
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+        "path": "plugins/obsidian/skills/defuddle",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "defuddle",
+      "tags": [
+        {
+          "zh": "笔记与知识库",
+          "en": "Notes and knowledge bases"
+        },
+        {
+          "zh": "网页正文提取",
+          "en": "Web page extraction"
+        }
+      ]
+    },
+    {
+      "id": "json-canvas",
+      "label": "verified",
+      "name": {
+        "zh": "Obsidian 画布",
+        "en": "Obsidian Canvas"
+      },
+      "summary": {
+        "zh": "创建和编辑 Obsidian 画布、思维导图和流程图。",
+        "en": "Creates and edits Obsidian canvases, mind maps, and flowcharts."
+      },
+      "detail": {
+        "zh": "用节点、连线和分组组织内容，保存为 .canvas 文件。",
+        "en": "Organizes content with nodes, connections, and groups, saved as a .canvas file."
+      },
+      "examples": [
+        {
+          "zh": "把这些观点画成思维导图",
+          "en": "Turn these points into a mind map"
+        }
+      ],
+      "needs": [],
+      "author": "Obsidian",
+      "license": "MIT",
+      "from": {
+        "repo": "obsidianmd/obsidian-skills",
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+        "path": "plugins/obsidian/skills/json-canvas",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "json-canvas",
+      "tags": [
+        {
+          "zh": "笔记与知识库",
+          "en": "Notes and knowledge bases"
+        },
+        {
+          "zh": "Obsidian 画布",
+          "en": "Obsidian Canvas"
+        }
+      ]
+    },
+    {
+      "id": "knap",
+      "label": "verified",
+      "name": {
+        "zh": "笔记模板批量生成",
+        "en": "Batch notes from templates"
+      },
+      "summary": {
+        "zh": "用模板把 JSON 或 CSV 数据批量生成笔记。",
+        "en": "Generates notes in bulk from JSON or CSV data with a template."
+      },
+      "detail": {
+        "zh": "适合书单、客户资料等结构相同的内容。",
+        "en": "Suits content that shares one structure, such as book lists or customer records."
+      },
+      "examples": [
+        {
+          "zh": "把这份书单生成 50 篇笔记",
+          "en": "Turn this book list into 50 notes"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Node.js 20 或更高版本，以及 Knap CLI",
+          "en": "Node.js 20 or later and Knap CLI"
+        }
+      ],
+      "author": "Obsidian",
+      "license": "MIT",
+      "from": {
+        "repo": "obsidianmd/obsidian-skills",
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+        "path": "plugins/obsidian/skills/knap",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "knap",
+      "tags": [
+        {
+          "zh": "笔记与知识库",
+          "en": "Notes and knowledge bases"
+        },
+        {
+          "zh": "笔记模板批量生成",
+          "en": "Batch notes from templates"
+        }
+      ]
+    },
+    {
+      "id": "obsidian-bases",
+      "label": "verified",
+      "name": {
+        "zh": "Obsidian 数据库视图",
+        "en": "Obsidian Bases"
+      },
+      "summary": {
+        "zh": "为笔记创建表格、卡片和看板视图，支持筛选与公式。",
+        "en": "Creates table, card, and board views for notes, with filters and formulas."
+      },
+      "detail": {
+        "zh": "把一批笔记当作数据表来查看和统计，保存为 .base 文件。",
+        "en": "Treats a set of notes as a data table to browse and summarize, saved as a .base file."
+      },
+      "examples": [
+        {
+          "zh": "给读书笔记建一个看板",
+          "en": "Build a board for my reading notes"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Obsidian 1.14 或更高版本（看板视图使用）",
+          "en": "Obsidian 1.14 or later (for board views)"
+        }
+      ],
+      "author": "Obsidian",
+      "license": "MIT",
+      "from": {
+        "repo": "obsidianmd/obsidian-skills",
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+        "path": "plugins/obsidian/skills/obsidian-bases",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "obsidian-bases",
+      "tags": [
+        {
+          "zh": "笔记与知识库",
+          "en": "Notes and knowledge bases"
+        },
+        {
+          "zh": "Obsidian 数据库视图",
+          "en": "Obsidian Bases"
+        }
+      ]
+    },
+    {
+      "id": "obsidian-cli",
+      "label": "verified",
+      "name": {
+        "zh": "Obsidian 命令行",
+        "en": "Obsidian command line"
+      },
+      "summary": {
+        "zh": "读取、新建、搜索和管理 Obsidian 笔记与任务。",
+        "en": "Reads, creates, searches, and manages Obsidian notes and tasks."
+      },
+      "detail": {
+        "zh": "也支持插件和主题开发，可以重新加载插件和截取界面。",
+        "en": "Also supports plugin and theme development, including reloading plugins and taking screenshots."
+      },
+      "examples": [
+        {
+          "zh": "在我的笔记里找关于续费的内容",
+          "en": "Find what my notes say about renewals"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Obsidian 桌面应用（需开启命令行功能）",
+          "en": "Obsidian desktop app with its CLI turned on"
+        }
+      ],
+      "author": "Obsidian",
+      "license": "MIT",
+      "from": {
+        "repo": "obsidianmd/obsidian-skills",
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+        "path": "plugins/obsidian/skills/obsidian-cli",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "obsidian-cli",
+      "tags": [
+        {
+          "zh": "笔记与知识库",
+          "en": "Notes and knowledge bases"
+        },
+        {
+          "zh": "Obsidian 命令行",
+          "en": "Obsidian command line"
+        }
+      ]
+    },
+    {
+      "id": "obsidian-headless",
+      "label": "verified",
+      "name": {
+        "zh": "Obsidian 同步与发布",
+        "en": "Obsidian sync and publish"
+      },
+      "summary": {
+        "zh": "不打开桌面应用，从命令行同步和发布笔记库。",
+        "en": "Syncs and publishes a vault from the command line without the desktop app."
+      },
+      "detail": {
+        "zh": "适合在服务器或自动任务中使用。需要已订阅 Obsidian Sync 或 Publish。",
+        "en": "Suits servers and automated jobs. Requires an Obsidian Sync or Publish subscription."
+      },
+      "examples": [
+        {
+          "zh": "在服务器上同步我的笔记库",
+          "en": "Sync my vault on a server"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "Node.js 22 或更高版本，以及 Obsidian Headless",
+          "en": "Node.js 22 or later and Obsidian Headless"
+        }
+      ],
+      "author": "Obsidian",
+      "license": "MIT",
+      "from": {
+        "repo": "obsidianmd/obsidian-skills",
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+        "path": "plugins/obsidian/skills/obsidian-headless",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "obsidian-headless",
+      "tags": [
+        {
+          "zh": "笔记与知识库",
+          "en": "Notes and knowledge bases"
+        },
+        {
+          "zh": "Obsidian 同步与发布",
+          "en": "Obsidian sync and publish"
+        }
+      ]
+    },
+    {
+      "id": "obsidian-markdown",
+      "label": "verified",
+      "name": {
+        "zh": "Obsidian 笔记语法",
+        "en": "Obsidian Markdown"
+      },
+      "summary": {
+        "zh": "按 Obsidian 语法编写双链、嵌入、标注和属性。",
+        "en": "Writes wikilinks, embeds, callouts, and properties in Obsidian syntax."
+      },
+      "detail": {
+        "zh": "让智能体写出的笔记在 Obsidian 里正常显示和关联。",
+        "en": "Notes written by the agent display and link correctly in Obsidian."
+      },
+      "examples": [
+        {
+          "zh": "把这份纪要写成 Obsidian 笔记",
+          "en": "Turn these minutes into an Obsidian note"
+        }
+      ],
+      "needs": [],
+      "author": "Obsidian",
+      "license": "MIT",
+      "from": {
+        "repo": "obsidianmd/obsidian-skills",
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+        "path": "plugins/obsidian/skills/obsidian-markdown",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "obsidian-markdown",
+      "tags": [
+        {
+          "zh": "笔记与知识库",
+          "en": "Notes and knowledge bases"
+        },
+        {
+          "zh": "Obsidian 笔记语法",
+          "en": "Obsidian Markdown"
+        }
+      ]
+    },
+    {
+      "id": "vercel-react-best-practices",
+      "label": "verified",
+      "name": {
+        "zh": "React 性能优化",
+        "en": "React performance"
+      },
+      "summary": {
+        "zh": "按 Vercel 的工程经验编写和检查 React、Next.js 代码。",
+        "en": "Writes and reviews React and Next.js code using Vercel's engineering experience."
+      },
+      "detail": {
+        "zh": "覆盖数据加载、打包体积和渲染性能。",
+        "en": "Covers data fetching, bundle size, and rendering performance."
+      },
+      "examples": [
+        {
+          "zh": "检查这个页面为什么慢",
+          "en": "Find out why this page is slow"
+        }
+      ],
+      "needs": [],
+      "author": "Vercel",
+      "license": "MIT",
+      "from": {
+        "repo": "vercel-labs/agent-skills",
+        "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+        "path": "skills/react-best-practices",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "vercel-react-best-practices",
+      "tags": [
+        {
+          "zh": "编程开发",
+          "en": "Development"
+        },
+        {
+          "zh": "React 性能优化",
+          "en": "React performance"
+        }
+      ]
+    },
+    {
+      "id": "vercel-react-native-skills",
+      "label": "verified",
+      "name": {
+        "zh": "React Native 开发",
+        "en": "React Native development"
+      },
+      "summary": {
+        "zh": "编写流畅的 React Native 和 Expo 应用。",
+        "en": "Builds smooth React Native and Expo apps."
+      },
+      "detail": {
+        "zh": "包含列表性能、动画和原生模块的做法。",
+        "en": "Covers list performance, animation, and native modules."
+      },
+      "examples": [
+        {
+          "zh": "优化这个长列表",
+          "en": "Speed up this long list"
+        }
+      ],
+      "needs": [],
+      "author": "Vercel",
+      "license": "MIT",
+      "from": {
+        "repo": "vercel-labs/agent-skills",
+        "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+        "path": "skills/react-native-skills",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "vercel-react-native-skills",
+      "tags": [
+        {
+          "zh": "编程开发",
+          "en": "Development"
+        },
+        {
+          "zh": "React Native 开发",
+          "en": "React Native development"
+        }
+      ]
+    },
+    {
+      "id": "vercel-react-view-transitions",
+      "label": "verified",
+      "name": {
+        "zh": "React 页面转场",
+        "en": "React page transitions"
+      },
+      "summary": {
+        "zh": "为页面切换和列表变化添加流畅的过渡动画。",
+        "en": "Adds smooth transitions to page changes and list updates."
+      },
+      "detail": {
+        "zh": "使用 React 的 View Transition 接口，支持共享元素动画。",
+        "en": "Uses React's View Transition API and supports shared element animations."
+      },
+      "examples": [
+        {
+          "zh": "给页面切换加个过渡",
+          "en": "Add a transition between pages"
+        }
+      ],
+      "needs": [],
+      "author": "Vercel",
+      "license": "MIT",
+      "from": {
+        "repo": "vercel-labs/agent-skills",
+        "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+        "path": "skills/react-view-transitions",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "vercel-react-view-transitions",
+      "tags": [
+        {
+          "zh": "编程开发",
+          "en": "Development"
+        },
+        {
+          "zh": "React 页面转场",
+          "en": "React page transitions"
+        }
+      ]
+    },
+    {
+      "id": "vercel-composition-patterns",
+      "label": "verified",
+      "name": {
+        "zh": "React 组件结构",
+        "en": "React component structure"
+      },
+      "summary": {
+        "zh": "整理组件接口，减少不断增加的开关参数。",
+        "en": "Tidies component APIs and cuts down on ever-growing boolean props."
+      },
+      "detail": {
+        "zh": "适合重构组件库和设计可复用的接口。",
+        "en": "Suits refactoring component libraries and designing reusable APIs."
+      },
+      "examples": [
+        {
+          "zh": "这个组件参数太多，重构一下",
+          "en": "This component takes too many props. Refactor it"
+        }
+      ],
+      "needs": [],
+      "author": "Vercel",
+      "license": "MIT",
+      "from": {
+        "repo": "vercel-labs/agent-skills",
+        "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+        "path": "skills/composition-patterns",
+        "reviewedAt": "2026-12-30"
+      },
+      "via": "zip",
+      "folder": "vercel-composition-patterns",
+      "tags": [
+        {
+          "zh": "编程开发",
+          "en": "Development"
+        },
+        {
+          "zh": "React 组件结构",
+          "en": "React component structure"
+        }
+      ]
+    },
+    {
+      "id": "lark",
+      "label": "verified",
+      "via": "lark-cli",
+      "renamed": {
+        "lark-meeting": [
+          "lark-vc",
+          "lark-minutes"
+        ]
+      },
+      "name": {
+        "zh": "飞书技能包",
+        "en": "Feishu skill pack"
+      },
+      "summary": {
+        "zh": "读写飞书消息、文档、日历、任务和表格。",
+        "en": "Reads and writes Feishu messages, docs, calendars, tasks, and sheets."
+      },
+      "detail": {
+        "zh": "包含 11 个技能，还覆盖知识库、多维表格、云空间、邮箱、视频会议和妙记。首次使用时需要登录飞书并授权。",
+        "en": "Includes 11 skills that also cover wikis, Base, Drive, mail, video meetings, and Minutes. Sign in to Feishu and grant access on first use."
+      },
+      "examples": [
+        {
+          "zh": "查看明天的日程",
+          "en": "Check tomorrow's calendar"
+        },
+        {
+          "zh": "把这份纪要发到项目群",
+          "en": "Send these minutes to the project group"
+        }
+      ],
+      "needs": [
+        {
+          "zh": "飞书命令行工具：npm install -g @larksuite/cli",
+          "en": "Feishu CLI: npm install -g @larksuite/cli"
+        }
+      ],
+      "author": "飞书 Feishu",
+      "license": "MIT",
+      "source": "https://github.com/larksuite/cli",
+      "members": [
+        {
+          "id": "lark-shared",
+          "name": {
+            "zh": "通用设置",
+            "en": "General settings"
+          }
+        },
+        {
+          "id": "lark-im",
+          "name": {
+            "zh": "消息",
+            "en": "Messaging"
+          }
+        },
+        {
+          "id": "lark-doc",
+          "name": {
+            "zh": "文档",
+            "en": "Docs"
+          }
+        },
+        {
+          "id": "lark-calendar",
+          "name": {
+            "zh": "日历",
+            "en": "Calendar"
+          }
+        },
+        {
+          "id": "lark-task",
+          "name": {
+            "zh": "任务",
+            "en": "Tasks"
+          }
+        },
+        {
+          "id": "lark-wiki",
+          "name": {
+            "zh": "知识库",
+            "en": "Wiki"
+          }
+        },
+        {
+          "id": "lark-sheets",
+          "name": {
+            "zh": "电子表格",
+            "en": "Sheets"
+          }
+        },
+        {
+          "id": "lark-base",
+          "name": {
+            "zh": "多维表格",
+            "en": "Base"
+          }
+        },
+        {
+          "id": "lark-drive",
+          "name": {
+            "zh": "云空间",
+            "en": "Drive"
+          }
+        },
+        {
+          "id": "lark-mail",
+          "name": {
+            "zh": "邮件",
+            "en": "Mail"
+          }
+        },
+        {
+          "id": "lark-meeting",
+          "name": {
+            "zh": "视频会议",
+            "en": "Video meetings"
+          }
+        }
+      ],
+      "tags": [
+        {
+          "zh": "文档与办公",
+          "en": "Documents and office"
+        },
+        {
+          "zh": "通用设置",
+          "en": "General settings"
+        },
+        {
+          "zh": "消息",
+          "en": "Messaging"
+        },
+        {
+          "zh": "文档",
+          "en": "Docs"
+        },
+        {
+          "zh": "日历",
+          "en": "Calendar"
+        },
+        {
+          "zh": "任务",
+          "en": "Tasks"
+        },
+        {
+          "zh": "知识库",
+          "en": "Wiki"
+        },
+        {
+          "zh": "电子表格",
+          "en": "Sheets"
+        },
+        {
+          "zh": "多维表格",
+          "en": "Base"
+        },
+        {
+          "zh": "云空间",
+          "en": "Drive"
+        },
+        {
+          "zh": "邮件",
+          "en": "Mail"
+        },
+        {
+          "zh": "视频会议",
+          "en": "Video meetings"
+        }
+      ]
+    }
+  ]
+}

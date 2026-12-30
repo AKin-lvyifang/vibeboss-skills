@@ -1,4 +1,18 @@
 {
+  "repositories": {
+    "anthropics/skills": {
+      "repoId": 1061953414,
+      "ownerId": 76263028
+    },
+    "vercel-labs/agent-skills": {
+      "repoId": 1112540808,
+      "ownerId": 108547162
+    },
+    "obsidianmd/obsidian-skills": {
+      "repoId": 1126947080,
+      "ownerId": 65011256
+    }
+  },
   "hosts": {
     "Fdesign-demo": [
       "unpkg.com"

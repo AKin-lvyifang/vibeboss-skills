@@ -37,6 +37,7 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           path: content
+          ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
           persist-credentials: false
       - name: Verify and build without credentials
@@ -44,3 +45,23 @@ jobs:
         run: |
           env -i PATH="$PATH" HOME="$RUNNER_TEMP" COMMUNITY_PHASE=official-check COMMUNITY_KIND=skill COMMUNITY_SOURCE="$GITHUB_WORKSPACE/content" node .github/scripts/vibeboss-community.cjs
           env -i PATH="$PATH" HOME="$RUNNER_TEMP" node scripts/vibeboss/skill-market/build.ts --repo ../content --out "$RUNNER_TEMP/packages"
+      - name: Scan PR files and built ZIPs with ClamAV
+        shell: bash
+        env:
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          head=$(git -C content rev-parse HEAD)
+          echo "Scanned commit: $head"
+          test "$head" = "$PR_HEAD"
+          clamscan --version
+          packages="$RUNNER_TEMP/packages"
+          count=$(find "$packages" -type f -name '*.zip' | wc -l)
+          echo "Built ZIPs: $count"
+          test "$count" -gt 0
+          report="$RUNNER_TEMP/clamav-report.txt"
+          clamscan --recursive --infected --exclude-dir='(^|/)\.git$' \
+            --max-filesize=50M --max-scansize=100M content "$packages" | tee "$report"
+          grep -Eq '^Scanned files: +[1-9][0-9]*$' "$report"
+          grep -Eq '^Infected files: +0$' "$report"
+          if grep -Eq '^Total errors: +[1-9]' "$report"; then exit 1; fi

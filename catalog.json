@@ -559,24 +559,6 @@
         "zh": "Word 文档",
         "en": "Word documents"
       },
-      "summary": {
-        "zh": "新建、读取和修改 Word 文档，支持目录、页码和表格。",
-        "en": "Creates, reads, and edits Word documents with tables of contents, page numbers, and tables."
-      },
-      "detail": {
-        "zh": "可以从零生成排版完整的文档，也可以在原文件上修改内容并保留格式。",
-        "en": "Builds formatted documents from scratch, or edits an existing file while keeping its formatting."
-      },
-      "examples": [
-        {
-          "zh": "把这份方案做成 Word",
-          "en": "Turn this proposal into a Word document"
-        },
-        {
-          "zh": "改一下合同里的日期",
-          "en": "Change the date in this contract"
-        }
-      ],
       "needs": [
         {
           "zh": "Node.js（新建文档时使用）",
@@ -623,24 +605,6 @@
         "zh": "PDF 处理",
         "en": "PDF tools"
       },
-      "summary": {
-        "zh": "提取、合并、拆分 PDF，填写表单，识别扫描件文字。",
-        "en": "Extracts, merges, and splits PDFs, fills in forms, and reads text from scans."
-      },
-      "detail": {
-        "zh": "还可以旋转页面、添加水印、加密解密和提取图片。",
-        "en": "Also rotates pages, adds watermarks, encrypts or decrypts files, and extracts images."
-      },
-      "examples": [
-        {
-          "zh": "把这几个 PDF 合成一个",
-          "en": "Merge these PDFs"
-        },
-        {
-          "zh": "提取第 3 页的表格",
-          "en": "Extract the table on page 3"
-        }
-      ],
       "needs": [
         {
           "zh": "Python 3",
@@ -683,24 +647,6 @@
         "zh": "PPT 演示文稿",
         "en": "PowerPoint presentations"
       },
-      "summary": {
-        "zh": "制作、读取和修改 PPT，可按模板生成。",
-        "en": "Creates, reads, and edits presentations, including from a template."
-      },
-      "detail": {
-        "zh": "支持合并和拆分文件、调整版式，也能提取备注和文字。",
-        "en": "Merges and splits files, adjusts layouts, and extracts notes and text."
-      },
-      "examples": [
-        {
-          "zh": "做一份 10 页的汇报 PPT",
-          "en": "Make a 10-slide report"
-        },
-        {
-          "zh": "按公司模板重排",
-          "en": "Rework this deck with our company template"
-        }
-      ],
       "needs": [
         {
           "zh": "Node.js（新建 PPT 时使用）",
@@ -743,24 +689,6 @@
         "zh": "Excel 表格",
         "en": "Excel spreadsheets"
       },
-      "summary": {
-        "zh": "处理 Excel 和 CSV，完成计算、图表和数据清洗。",
-        "en": "Works with Excel and CSV files: calculations, charts, and data cleanup."
-      },
-      "detail": {
-        "zh": "可以新增列、写公式、统一格式，也能把杂乱的数据整理成规范表格。",
-        "en": "Adds columns, writes formulas, unifies formatting, and turns messy data into clean tables."
-      },
-      "examples": [
-        {
-          "zh": "按月份汇总这张表",
-          "en": "Summarize this sheet by month"
-        },
-        {
-          "zh": "把这份 CSV 做成图表",
-          "en": "Turn this CSV into a chart"
-        }
-      ],
       "needs": [
         {
           "zh": "Python 3.10 或更高版本",
@@ -799,24 +727,6 @@
         "zh": "内部沟通文稿",
         "en": "Internal communications"
       },
-      "summary": {
-        "zh": "撰写周报、项目进展、公告和事故说明。",
-        "en": "Writes weekly updates, project progress, announcements, and incident reports."
-      },
-      "detail": {
-        "zh": "提供多种常用内部文稿的结构和写法，按场景选择。",
-        "en": "Provides structures and wording for common internal messages and picks one for the occasion."
-      },
-      "examples": [
-        {
-          "zh": "写这周的项目进展",
-          "en": "Write this week's project update"
-        },
-        {
-          "zh": "写一份故障说明",
-          "en": "Write an incident report"
-        }
-      ],
       "needs": [],
       "author": "Anthropic",
       "license": "Apache-2.0",
@@ -846,20 +756,6 @@
         "zh": "前端视觉设计",
         "en": "Frontend visual design"
       },
-      "summary": {
-        "zh": "为网页界面确定有辨识度的风格、字体和版式。",
-        "en": "Gives a web page a distinctive style, typography, and layout."
-      },
-      "detail": {
-        "zh": "避免千篇一律的模板感，给出整体方向、字体搭配和版式选择。",
-        "en": "Avoids a templated look by setting an overall direction, font pairing, and layout."
-      },
-      "examples": [
-        {
-          "zh": "给这个落地页定个风格",
-          "en": "Set a style for this landing page"
-        }
-      ],
       "needs": [],
       "author": "Anthropic",
       "license": "Apache-2.0",
@@ -889,20 +785,6 @@
         "zh": "海报与平面设计",
         "en": "Posters and graphics"
       },
-      "summary": {
-        "zh": "生成海报、插画等静态作品，输出 PNG 或 PDF。",
-        "en": "Creates posters, illustrations, and other static pieces as PNG or PDF."
-      },
-      "detail": {
-        "zh": "先确定视觉理念，再完成画面，自带 29 款开源西文字体。",
-        "en": "Defines the visual idea first, then finishes the piece. Includes 29 open-source Latin font families."
-      },
-      "examples": [
-        {
-          "zh": "做一张活动海报",
-          "en": "Make an event poster"
-        }
-      ],
       "needs": [],
       "author": "Anthropic",
       "license": "Apache-2.0",
@@ -932,20 +814,6 @@
         "zh": "主题配色",
         "en": "Color and font themes"
       },
-      "summary": {
-        "zh": "为幻灯片、文档和网页套用成套的配色与字体。",
-        "en": "Applies a matching set of colors and fonts to slides, documents, and web pages."
-      },
-      "detail": {
-        "zh": "内置 10 套主题，也可以根据内容现场生成新主题。",
-        "en": "Includes 10 themes and can create a new one to suit the content."
-      },
-      "examples": [
-        {
-          "zh": "给这份 PPT 换个主题",
-          "en": "Change the theme of this deck"
-        }
-      ],
       "needs": [],
       "author": "Anthropic",
       "license": "Apache-2.0",
@@ -975,20 +843,6 @@
         "zh": "算法艺术",
         "en": "Algorithmic art"
       },
-      "summary": {
-        "zh": "用 p5.js 生成可调参数的算法图案。",
-        "en": "Generates adjustable algorithmic patterns with p5.js."
-      },
-      "detail": {
-        "zh": "适合背景图案和生成艺术作品，每张图都能通过参数和种子复现。",
-        "en": "Suits background patterns and generative art. Every image can be reproduced from its parameters and seed."
-      },
-      "examples": [
-        {
-          "zh": "做一张粒子流动的背景图",
-          "en": "Make a flowing particle background"
-        }
-      ],
       "needs": [],
       "author": "Anthropic",
       "license": "Apache-2.0",
@@ -1018,20 +872,6 @@
         "zh": "Slack 动图",
         "en": "Slack GIFs"
       },
-      "summary": {
-        "zh": "制作符合 Slack 尺寸要求的 GIF 动图。",
-        "en": "Creates animated GIFs that meet Slack's size limits."
-      },
-      "detail": {
-        "zh": "提供尺寸检查工具和常用动画做法。",
-        "en": "Includes a size checker and common animation techniques."
-      },
-      "examples": [
-        {
-          "zh": "做一个庆祝上线的动图",
-          "en": "Make a GIF to celebrate the launch"
-        }
-      ],
       "needs": [
         {
           "zh": "Python 3.10 或更高版本",
@@ -1066,20 +906,6 @@
         "zh": "网页测试",
         "en": "Web app testing"
       },
-      "summary": {
-        "zh": "打开本地网页检查功能，并保存截图和日志。",
-        "en": "Opens a local web page to check its features, with screenshots and logs."
-      },
-      "detail": {
-        "zh": "使用 Playwright 操作页面，排查界面问题。",
-        "en": "Uses Playwright to operate the page and track down UI problems."
-      },
-      "examples": [
-        {
-          "zh": "测一下登录流程能不能走通",
-          "en": "Check that the login flow works"
-        }
-      ],
       "needs": [
         {
           "zh": "Python 3 和 Playwright",
@@ -1114,20 +940,6 @@
         "zh": "MCP 服务开发",
         "en": "MCP server development"
       },
-      "summary": {
-        "zh": "开发 MCP 服务，让智能体调用外部接口。",
-        "en": "Builds MCP servers that let agents call external APIs."
-      },
-      "detail": {
-        "zh": "覆盖 Python 和 TypeScript 两种写法，包含设计、实现和评测。评测需要 Anthropic API Key，按用量收费。",
-        "en": "Covers Python and TypeScript, from design and implementation to evaluation. Evaluation needs an Anthropic API key and is billed by usage."
-      },
-      "examples": [
-        {
-          "zh": "把我们的订单接口做成 MCP",
-          "en": "Turn our orders API into an MCP server"
-        }
-      ],
       "needs": [
         {
           "zh": "Node.js 或 Python（按选用的语言）",
@@ -1136,6 +948,10 @@
         {
           "zh": "Python 3.10 或更高版本（运行评测时使用）",
           "en": "Python 3.10 or later (to run evaluations)"
+        },
+        {
+          "zh": "评测需要 Anthropic API Key，按用量收费。",
+          "en": "Evaluations require an Anthropic API key and incur usage fees."
         }
       ],
       "author": "Anthropic",
@@ -1166,24 +982,14 @@
         "zh": "技能制作",
         "en": "Skill creator"
       },
-      "summary": {
-        "zh": "新建和改进技能，并测试效果是否提升。",
-        "en": "Creates and improves skills, and tests whether they get better."
-      },
-      "detail": {
-        "zh": "从需求访谈、撰写到对比测试，优化技能的触发时机。触发时机的优化只能在 Claude 会话中进行，会消耗 Claude 额度。",
-        "en": "Goes from interview and drafting to comparison tests, and tunes when a skill triggers. Trigger tuning works only in Claude sessions and uses your Claude quota."
-      },
-      "examples": [
-        {
-          "zh": "把这套做法存成技能",
-          "en": "Save this workflow as a skill"
-        }
-      ],
       "needs": [
         {
           "zh": "Python 3.10 或更高版本（运行测试时使用）",
           "en": "Python 3.10 or later (to run tests)"
+        },
+        {
+          "zh": "触发时机的优化只能在 Claude 会话中进行，会消耗 Claude 额度。",
+          "en": "Trigger optimization requires a Claude session and uses your Claude quota."
         }
       ],
       "author": "Anthropic",
@@ -1218,20 +1024,6 @@
         "zh": "网页应用构建",
         "en": "Web app builder"
       },
-      "summary": {
-        "zh": "用 React 和 shadcn/ui 构建多组件网页应用。",
-        "en": "Builds multi-component web apps with React and shadcn/ui."
-      },
-      "detail": {
-        "zh": "适合需要页面切换和状态管理的复杂页面，结果打包成单个文件。",
-        "en": "Suits complex pages with routing and state, bundled into a single file."
-      },
-      "examples": [
-        {
-          "zh": "做一个带筛选的数据看板",
-          "en": "Build a data dashboard with filters"
-        }
-      ],
       "needs": [
         {
           "zh": "Node.js 18 或更高版本",
@@ -1270,20 +1062,6 @@
         "zh": "网页正文提取",
         "en": "Web page extraction"
       },
-      "summary": {
-        "zh": "提取网页正文并转成干净的 Markdown。",
-        "en": "Extracts the main text of a web page as clean Markdown."
-      },
-      "detail": {
-        "zh": "去除广告、导航等无关内容，适合保存资料。",
-        "en": "Removes ads, navigation, and other clutter. Suits saving references."
-      },
-      "examples": [
-        {
-          "zh": "把这篇文章存成笔记",
-          "en": "Save this article as a note"
-        }
-      ],
       "needs": [
         {
           "zh": "Node.js 和 Defuddle CLI",
@@ -1318,20 +1096,6 @@
         "zh": "Obsidian 画布",
         "en": "Obsidian Canvas"
       },
-      "summary": {
-        "zh": "创建和编辑 Obsidian 画布、思维导图和流程图。",
-        "en": "Creates and edits Obsidian canvases, mind maps, and flowcharts."
-      },
-      "detail": {
-        "zh": "用节点、连线和分组组织内容，保存为 .canvas 文件。",
-        "en": "Organizes content with nodes, connections, and groups, saved as a .canvas file."
-      },
-      "examples": [
-        {
-          "zh": "把这些观点画成思维导图",
-          "en": "Turn these points into a mind map"
-        }
-      ],
       "needs": [],
       "author": "Obsidian",
       "license": "MIT",
@@ -1361,20 +1125,6 @@
         "zh": "笔记模板批量生成",
         "en": "Batch notes from templates"
       },
-      "summary": {
-        "zh": "用模板把 JSON 或 CSV 数据批量生成笔记。",
-        "en": "Generates notes in bulk from JSON or CSV data with a template."
-      },
-      "detail": {
-        "zh": "适合书单、客户资料等结构相同的内容。",
-        "en": "Suits content that shares one structure, such as book lists or customer records."
-      },
-      "examples": [
-        {
-          "zh": "把这份书单生成 50 篇笔记",
-          "en": "Turn this book list into 50 notes"
-        }
-      ],
       "needs": [
         {
           "zh": "Node.js 20 或更高版本，以及 Knap CLI",
@@ -1409,20 +1159,6 @@
         "zh": "Obsidian 数据库视图",
         "en": "Obsidian Bases"
       },
-      "summary": {
-        "zh": "为笔记创建表格、卡片和看板视图，支持筛选与公式。",
-        "en": "Creates table, card, and board views for notes, with filters and formulas."
-      },
-      "detail": {
-        "zh": "把一批笔记当作数据表来查看和统计，保存为 .base 文件。",
-        "en": "Treats a set of notes as a data table to browse and summarize, saved as a .base file."
-      },
-      "examples": [
-        {
-          "zh": "给读书笔记建一个看板",
-          "en": "Build a board for my reading notes"
-        }
-      ],
       "needs": [
         {
           "zh": "Obsidian 1.14 或更高版本（看板视图使用）",
@@ -1457,20 +1193,6 @@
         "zh": "Obsidian 命令行",
         "en": "Obsidian command line"
       },
-      "summary": {
-        "zh": "读取、新建、搜索和管理 Obsidian 笔记与任务。",
-        "en": "Reads, creates, searches, and manages Obsidian notes and tasks."
-      },
-      "detail": {
-        "zh": "也支持插件和主题开发，可以重新加载插件和截取界面。",
-        "en": "Also supports plugin and theme development, including reloading plugins and taking screenshots."
-      },
-      "examples": [
-        {
-          "zh": "在我的笔记里找关于续费的内容",
-          "en": "Find what my notes say about renewals"
-        }
-      ],
       "needs": [
         {
           "zh": "Obsidian 桌面应用（需开启命令行功能）",
@@ -1505,24 +1227,14 @@
         "zh": "Obsidian 同步与发布",
         "en": "Obsidian sync and publish"
       },
-      "summary": {
-        "zh": "不打开桌面应用，从命令行同步和发布笔记库。",
-        "en": "Syncs and publishes a vault from the command line without the desktop app."
-      },
-      "detail": {
-        "zh": "适合在服务器或自动任务中使用。需要已订阅 Obsidian Sync 或 Publish。",
-        "en": "Suits servers and automated jobs. Requires an Obsidian Sync or Publish subscription."
-      },
-      "examples": [
-        {
-          "zh": "在服务器上同步我的笔记库",
-          "en": "Sync my vault on a server"
-        }
-      ],
       "needs": [
         {
           "zh": "Node.js 22 或更高版本，以及 Obsidian Headless",
           "en": "Node.js 22 or later and Obsidian Headless"
+        },
+        {
+          "zh": "需要已订阅 Obsidian Sync 或 Publish。",
+          "en": "An Obsidian Sync or Publish subscription is required."
         }
       ],
       "author": "Obsidian",
@@ -1553,20 +1265,6 @@
         "zh": "Obsidian 笔记语法",
         "en": "Obsidian Markdown"
       },
-      "summary": {
-        "zh": "按 Obsidian 语法编写双链、嵌入、标注和属性。",
-        "en": "Writes wikilinks, embeds, callouts, and properties in Obsidian syntax."
-      },
-      "detail": {
-        "zh": "让智能体写出的笔记在 Obsidian 里正常显示和关联。",
-        "en": "Notes written by the agent display and link correctly in Obsidian."
-      },
-      "examples": [
-        {
-          "zh": "把这份纪要写成 Obsidian 笔记",
-          "en": "Turn these minutes into an Obsidian note"
-        }
-      ],
       "needs": [],
       "author": "Obsidian",
       "license": "MIT",
@@ -1596,20 +1294,6 @@
         "zh": "React 性能优化",
         "en": "React performance"
       },
-      "summary": {
-        "zh": "按 Vercel 的工程经验编写和检查 React、Next.js 代码。",
-        "en": "Writes and reviews React and Next.js code using Vercel's engineering experience."
-      },
-      "detail": {
-        "zh": "覆盖数据加载、打包体积和渲染性能。",
-        "en": "Covers data fetching, bundle size, and rendering performance."
-      },
-      "examples": [
-        {
-          "zh": "检查这个页面为什么慢",
-          "en": "Find out why this page is slow"
-        }
-      ],
       "needs": [],
       "author": "Vercel",
       "license": "MIT",
@@ -1639,20 +1323,6 @@
         "zh": "React Native 开发",
         "en": "React Native development"
       },
-      "summary": {
-        "zh": "编写流畅的 React Native 和 Expo 应用。",
-        "en": "Builds smooth React Native and Expo apps."
-      },
-      "detail": {
-        "zh": "包含列表性能、动画和原生模块的做法。",
-        "en": "Covers list performance, animation, and native modules."
-      },
-      "examples": [
-        {
-          "zh": "优化这个长列表",
-          "en": "Speed up this long list"
-        }
-      ],
       "needs": [],
       "author": "Vercel",
       "license": "MIT",
@@ -1682,20 +1352,6 @@
         "zh": "React 页面转场",
         "en": "React page transitions"
       },
-      "summary": {
-        "zh": "为页面切换和列表变化添加流畅的过渡动画。",
-        "en": "Adds smooth transitions to page changes and list updates."
-      },
-      "detail": {
-        "zh": "使用 React 的 View Transition 接口，支持共享元素动画。",
-        "en": "Uses React's View Transition API and supports shared element animations."
-      },
-      "examples": [
-        {
-          "zh": "给页面切换加个过渡",
-          "en": "Add a transition between pages"
-        }
-      ],
       "needs": [],
       "author": "Vercel",
       "license": "MIT",
@@ -1725,20 +1381,6 @@
         "zh": "React 组件结构",
         "en": "React component structure"
       },
-      "summary": {
-        "zh": "整理组件接口，减少不断增加的开关参数。",
-        "en": "Tidies component APIs and cuts down on ever-growing boolean props."
-      },
-      "detail": {
-        "zh": "适合重构组件库和设计可复用的接口。",
-        "en": "Suits refactoring component libraries and designing reusable APIs."
-      },
-      "examples": [
-        {
-          "zh": "这个组件参数太多，重构一下",
-          "en": "This component takes too many props. Refactor it"
-        }
-      ],
       "needs": [],
       "author": "Vercel",
       "license": "MIT",
@@ -1775,28 +1417,14 @@
         "zh": "飞书技能包",
         "en": "Feishu skill pack"
       },
-      "summary": {
-        "zh": "读写飞书消息、文档、日历、任务和表格。",
-        "en": "Reads and writes Feishu messages, docs, calendars, tasks, and sheets."
-      },
-      "detail": {
-        "zh": "包含 11 个技能，还覆盖知识库、多维表格、云空间、邮箱、视频会议和妙记。首次使用时需要登录飞书并授权。",
-        "en": "Includes 11 skills that also cover wikis, Base, Drive, mail, video meetings, and Minutes. Sign in to Feishu and grant access on first use."
-      },
-      "examples": [
-        {
-          "zh": "查看明天的日程",
-          "en": "Check tomorrow's calendar"
-        },
-        {
-          "zh": "把这份纪要发到项目群",
-          "en": "Send these minutes to the project group"
-        }
-      ],
       "needs": [
         {
           "zh": "飞书命令行工具：npm install -g @larksuite/cli",
           "en": "Feishu CLI: npm install -g @larksuite/cli"
+        },
+        {
+          "zh": "首次使用时需要登录飞书并授权。",
+          "en": "Sign in to Feishu and grant access on first use."
         }
       ],
       "author": "飞书 Feishu",
@@ -1930,7 +1558,11 @@
           "zh": "视频会议",
           "en": "Video meetings"
         }
-      ]
+      ],
+      "summary": {
+        "zh": "The official CLI for Lark/Feishu open platform",
+        "en": "The official CLI for Lark/Feishu open platform"
+      }
     }
   ]
 }

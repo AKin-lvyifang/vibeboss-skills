@@ -1,35 +1,18 @@
 name: Check official skills
-
 on:
   pull_request:
-
 permissions:
   contents: read
-
 jobs:
-  build:
+  verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env:
-      BUILDER_COMMIT: TODO_REPLACE_WITH_MERGED_VIBEBOSS_COMMIT_SHA
+    timeout-minutes: 30
     steps:
-      - name: Require a pinned builder
-        run: |
-          if [[ ! "$BUILDER_COMMIT" =~ ^[a-f0-9]{40}$ ]]; then
-            echo "::error::Set BUILDER_COMMIT to the full merged VibeBoss commit before enabling this check."
-            exit 1
-          fi
-      - name: Check out the proposed content
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
-        with:
-          path: content
-          fetch-depth: 0
-          persist-credentials: false
-      - name: Check out the trusted builder
+      - name: Check out the pinned VibeBoss tools
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           repository: AKin-lvyifang/vibeboss
-          ref: ${{ env.BUILDER_COMMIT }}
+          ref: 9705bde4bf8ac3de0dc2fcb6c6e72c963ee71d2a
           path: builder
           persist-credentials: false
           sparse-checkout: |
@@ -40,9 +23,24 @@ jobs:
         with:
           node-version-file: builder/package.json
           run-install: false
-      - name: Install builder dependencies
+      - name: Install the pinned builder dependencies
         working-directory: builder
         run: vp install --frozen-lockfile --filter=@t3tools/scripts...
-      - name: Build and verify the catalog
+      - name: Prepare the virus database
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y clamav
+          sudo systemctl stop clamav-freshclam.service || true
+          sudo freshclam
+          clamscan --version
+      - name: Read proposed files
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: content
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify and build without credentials
         working-directory: builder
-        run: node scripts/vibeboss/skill-market/build.ts --repo ../content --out "$RUNNER_TEMP/skill-market"
+        run: |
+          env -i PATH="$PATH" HOME="$RUNNER_TEMP" COMMUNITY_PHASE=official-check COMMUNITY_KIND=skill COMMUNITY_SOURCE="$GITHUB_WORKSPACE/content" node .github/scripts/vibeboss-community.cjs
+          env -i PATH="$PATH" HOME="$RUNNER_TEMP" node scripts/vibeboss/skill-market/build.ts --repo ../content --out "$RUNNER_TEMP/packages"

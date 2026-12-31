@@ -7,7 +7,7 @@
 1. 在「设置 → 版本控制与 issue」登录 GitHub。打开「开发者社区 → 创建 → 创建技能」，在本机项目的主会话里试用技能，满意后告诉智能体要公开发布。
 2. 请智能体在项目的独立子目录中准备下列文件，写好中文和英文两份介绍。移除密钥和个人资料，核对公开文件清单后再确认。
 3. 智能体调用 `vibeboss_community_publish`，`kind` 填 `skill`，`dir` 填相对项目的子目录。确认后，工具在你的 GitHub 账号下创建公开仓库，上传文件、添加版本标签和社区标记，等待自动检查。
-4. 请智能体用回执中的 `repoId` 和 `version` 调用 `vibeboss_community_result` 查询收录结果。修改后再次发布时，提高版本号并带上原 `repoId`。
+4. 请智能体调用 `vibeboss_community_result` 查询收录结果，`kind` 填 `skill`，`repoId` 和 `version` 使用回执中的值。修改后再次发布时，提高版本号并带上原 `repoId`。
 
 | 必备文件 | 内容 |
 | --- | --- |
@@ -27,7 +27,7 @@ Browse and install skills in the [VibeBoss](https://github.com/AKin-lvyifang/vib
 1. Sign in to GitHub under **Settings → Source control & issues**. Choose **Developer community → Create → Create skill**. Try the skill in a local project's main conversation, then ask the agent to publish it publicly.
 2. Ask the agent to prepare the files below in a separate project subfolder and write both Chinese and English copy. Remove secrets and personal information. Review the file list before confirming.
 3. The agent calls `vibeboss_community_publish` with `kind` set to `skill` and `dir` set to the project-relative subfolder. Once you confirm, the tool creates a public repository under your GitHub account, uploads the files and adds a version tag and a community topic for automated checks.
-4. Ask the agent to call `vibeboss_community_result` with the returned `repoId` and `version` to check the listing status. For updates or fixes, increase the version and reuse the original `repoId`.
+4. Ask the agent to check the listing status by calling `vibeboss_community_result` with `kind` set to `skill` and the returned `repoId` and `version`. For updates or fixes, increase the version and reuse the original `repoId`.
 
 | Required files | Contents |
 | --- | --- |

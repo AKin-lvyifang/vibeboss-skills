@@ -12,7 +12,7 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           repository: AKin-lvyifang/vibeboss
-          ref: bec56dccf8a63d4ed82ba5f843b2b7d2daf6b023
+          ref: 6fb2dbe876ee1a9bf932b2f0ca7c722d50c66208
           path: builder
           persist-credentials: false
           sparse-checkout: |

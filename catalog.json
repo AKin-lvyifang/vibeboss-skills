@@ -11,6 +11,54 @@
     "obsidianmd/obsidian-skills": {
       "repoId": 1126947080,
       "ownerId": 65011256
+    },
+    "github/awesome-copilot": {
+      "repoId": 1000362065,
+      "ownerId": 9919
+    },
+    "phuryn/pm-skills": {
+      "repoId": 1170266927,
+      "ownerId": 7837354
+    },
+    "KKKKhazix/khazix-skills": {
+      "repoId": 1202599845,
+      "ownerId": 239590580
+    },
+    "Leonxlnx/taste-skill": {
+      "repoId": 1162099055,
+      "ownerId": 219127460
+    },
+    "emilkowalski/skills": {
+      "repoId": 1183325896,
+      "ownerId": 36730035
+    },
+    "coreyhaines31/marketingskills": {
+      "repoId": 1135212071,
+      "ownerId": 34802794
+    },
+    "JimLiu/baoyu-skills": {
+      "repoId": 1133207146,
+      "ownerId": 648674
+    },
+    "addyosmani/agent-skills": {
+      "repoId": 1158722119,
+      "ownerId": 110953
+    },
+    "supabase/agent-skills": {
+      "repoId": 1135501937,
+      "ownerId": 54469796
+    },
+    "expo/skills": {
+      "repoId": 1106846196,
+      "ownerId": 12504344
+    },
+    "huggingface/skills": {
+      "repoId": 1102903896,
+      "ownerId": 25720743
+    },
+    "janestreet/agent_skills": {
+      "repoId": 1444573070,
+      "ownerId": 3384712
     }
   },
   "hosts": {
@@ -86,7 +134,11 @@
         "pptx",
         "xlsx",
         "internal-comms",
-        "lark"
+        "lark",
+        "meeting-minutes",
+        "review-resume",
+        "leader",
+        "release-notes"
       ]
     },
     {
@@ -97,7 +149,11 @@
       },
       "skills": [
         "Fdesign",
-        "frontend-design"
+        "frontend-design",
+        "draw-io-diagram-generator",
+        "taste-copywriting",
+        "animation-vocabulary",
+        "choreograph"
       ]
     },
     {
@@ -111,7 +167,8 @@
         "video-script",
         "video-breakdown",
         "video-captions",
-        "video-translate"
+        "video-translate",
+        "baoyu-podcast-summary"
       ]
     },
     {
@@ -140,7 +197,10 @@
         "canvas-design",
         "theme-factory",
         "algorithmic-art",
-        "slack-gif-creator"
+        "slack-gif-creator",
+        "baoyu-xhs-images",
+        "baoyu-cover-image",
+        "baoyu-infographic"
       ]
     },
     {
@@ -157,7 +217,52 @@
         "vercel-react-best-practices",
         "vercel-react-native-skills",
         "vercel-react-view-transitions",
-        "vercel-composition-patterns"
+        "vercel-composition-patterns",
+        "incident-postmortem",
+        "code-simplification",
+        "supabase-postgres-best-practices",
+        "expo-animation",
+        "huggingface-gradio"
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": {
+        "zh": "内容营销",
+        "en": "Marketing"
+      },
+      "skills": [
+        "content-strategy",
+        "ad-creative",
+        "launch",
+        "churn-prevention"
+      ]
+    },
+    {
+      "id": "product",
+      "name": {
+        "zh": "产品",
+        "en": "Product"
+      },
+      "skills": [
+        "create-prd",
+        "analyze-feature-requests",
+        "customer-journey-map",
+        "test-scenarios",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "research",
+      "name": {
+        "zh": "研究",
+        "en": "Research"
+      },
+      "skills": [
+        "interview-script",
+        "summarize-interview",
+        "hv-analysis",
+        "socratic-tutor"
       ]
     }
   ],
@@ -1636,6 +1741,756 @@
         "zh": "The official CLI for Lark/Feishu open platform",
         "en": "The official CLI for Lark/Feishu open platform"
       }
+    },
+    {
+      "id": "meeting-minutes",
+      "label": "verified",
+      "name": {
+        "zh": "meeting-minutes",
+        "en": "meeting-minutes"
+      },
+      "needs": [],
+      "author": "github",
+      "license": "MIT",
+      "from": {
+        "repo": "github/awesome-copilot",
+        "commit": "ae3bbb4db73b0410e099c1c3a11a9852df95fba3",
+        "path": "skills/meeting-minutes",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "meeting-minutes",
+      "tags": [
+        {
+          "zh": "办公写作",
+          "en": "Documents and office"
+        }
+      ]
+    },
+    {
+      "id": "review-resume",
+      "label": "verified",
+      "name": {
+        "zh": "review-resume",
+        "en": "review-resume"
+      },
+      "needs": [],
+      "author": "phuryn",
+      "license": "MIT",
+      "from": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-toolkit/skills/review-resume",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "review-resume",
+      "tags": [
+        {
+          "zh": "办公写作",
+          "en": "Documents and office"
+        }
+      ]
+    },
+    {
+      "id": "leader",
+      "label": "verified",
+      "name": {
+        "zh": "leader",
+        "en": "leader"
+      },
+      "needs": [],
+      "author": "KKKKhazix",
+      "license": "MIT",
+      "from": {
+        "repo": "KKKKhazix/khazix-skills",
+        "commit": "ccc441b85914c02d72455ab00bbe0e79b755dcb3",
+        "path": "leader",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "leader",
+      "tags": [
+        {
+          "zh": "办公写作",
+          "en": "Documents and office"
+        }
+      ]
+    },
+    {
+      "id": "release-notes",
+      "label": "verified",
+      "name": {
+        "zh": "release-notes",
+        "en": "release-notes"
+      },
+      "needs": [],
+      "author": "phuryn",
+      "license": "MIT",
+      "from": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-execution/skills/release-notes",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "release-notes",
+      "tags": [
+        {
+          "zh": "办公写作",
+          "en": "Documents and office"
+        }
+      ]
+    },
+    {
+      "id": "draw-io-diagram-generator",
+      "label": "verified",
+      "name": {
+        "zh": "draw-io-diagram-generator",
+        "en": "draw-io-diagram-generator"
+      },
+      "needs": [],
+      "author": "github",
+      "license": "MIT",
+      "from": {
+        "repo": "github/awesome-copilot",
+        "commit": "ae3bbb4db73b0410e099c1c3a11a9852df95fba3",
+        "path": "skills/draw-io-diagram-generator",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "draw-io-diagram-generator",
+      "tags": [
+        {
+          "zh": "设计",
+          "en": "Design"
+        }
+      ]
+    },
+    {
+      "id": "taste-copywriting",
+      "label": "verified",
+      "name": {
+        "zh": "taste-copywriting",
+        "en": "taste-copywriting"
+      },
+      "needs": [],
+      "author": "Leonxlnx",
+      "license": "MIT",
+      "from": {
+        "repo": "Leonxlnx/taste-skill",
+        "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+        "path": "skills/taste-copywriting",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "taste-copywriting",
+      "tags": [
+        {
+          "zh": "设计",
+          "en": "Design"
+        }
+      ]
+    },
+    {
+      "id": "animation-vocabulary",
+      "label": "verified",
+      "name": {
+        "zh": "animation-vocabulary",
+        "en": "animation-vocabulary"
+      },
+      "needs": [],
+      "author": "emilkowalski",
+      "license": "MIT",
+      "from": {
+        "repo": "emilkowalski/skills",
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+        "path": "skills/animation-vocabulary",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "animation-vocabulary",
+      "tags": [
+        {
+          "zh": "设计",
+          "en": "Design"
+        }
+      ]
+    },
+    {
+      "id": "choreograph",
+      "label": "verified",
+      "name": {
+        "zh": "choreograph",
+        "en": "choreograph"
+      },
+      "needs": [],
+      "author": "emilkowalski",
+      "license": "MIT",
+      "from": {
+        "repo": "emilkowalski/skills",
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+        "path": "skills/choreograph",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "choreograph",
+      "tags": [
+        {
+          "zh": "设计",
+          "en": "Design"
+        }
+      ]
+    },
+    {
+      "id": "content-strategy",
+      "label": "verified",
+      "name": {
+        "zh": "content-strategy",
+        "en": "content-strategy"
+      },
+      "needs": [],
+      "author": "coreyhaines31",
+      "license": "MIT",
+      "from": {
+        "repo": "coreyhaines31/marketingskills",
+        "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+        "path": "skills/content-strategy",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "content-strategy",
+      "tags": [
+        {
+          "zh": "内容营销",
+          "en": "Marketing"
+        }
+      ]
+    },
+    {
+      "id": "ad-creative",
+      "label": "verified",
+      "name": {
+        "zh": "ad-creative",
+        "en": "ad-creative"
+      },
+      "needs": [],
+      "author": "coreyhaines31",
+      "license": "MIT",
+      "from": {
+        "repo": "coreyhaines31/marketingskills",
+        "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+        "path": "skills/ad-creative",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "ad-creative",
+      "tags": [
+        {
+          "zh": "内容营销",
+          "en": "Marketing"
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "label": "verified",
+      "name": {
+        "zh": "launch",
+        "en": "launch"
+      },
+      "needs": [],
+      "author": "coreyhaines31",
+      "license": "MIT",
+      "from": {
+        "repo": "coreyhaines31/marketingskills",
+        "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+        "path": "skills/launch",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "launch",
+      "tags": [
+        {
+          "zh": "内容营销",
+          "en": "Marketing"
+        }
+      ]
+    },
+    {
+      "id": "churn-prevention",
+      "label": "verified",
+      "name": {
+        "zh": "churn-prevention",
+        "en": "churn-prevention"
+      },
+      "needs": [],
+      "author": "coreyhaines31",
+      "license": "MIT",
+      "from": {
+        "repo": "coreyhaines31/marketingskills",
+        "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+        "path": "skills/churn-prevention",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "churn-prevention",
+      "tags": [
+        {
+          "zh": "内容营销",
+          "en": "Marketing"
+        }
+      ]
+    },
+    {
+      "id": "create-prd",
+      "label": "verified",
+      "name": {
+        "zh": "create-prd",
+        "en": "create-prd"
+      },
+      "needs": [],
+      "author": "phuryn",
+      "license": "MIT",
+      "from": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-execution/skills/create-prd",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "create-prd",
+      "tags": [
+        {
+          "zh": "产品",
+          "en": "Product"
+        }
+      ]
+    },
+    {
+      "id": "analyze-feature-requests",
+      "label": "verified",
+      "name": {
+        "zh": "analyze-feature-requests",
+        "en": "analyze-feature-requests"
+      },
+      "needs": [],
+      "author": "phuryn",
+      "license": "MIT",
+      "from": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-product-discovery/skills/analyze-feature-requests",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "analyze-feature-requests",
+      "tags": [
+        {
+          "zh": "产品",
+          "en": "Product"
+        }
+      ]
+    },
+    {
+      "id": "customer-journey-map",
+      "label": "verified",
+      "name": {
+        "zh": "customer-journey-map",
+        "en": "customer-journey-map"
+      },
+      "needs": [],
+      "author": "phuryn",
+      "license": "MIT",
+      "from": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-market-research/skills/customer-journey-map",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "customer-journey-map",
+      "tags": [
+        {
+          "zh": "产品",
+          "en": "Product"
+        }
+      ]
+    },
+    {
+      "id": "test-scenarios",
+      "label": "verified",
+      "name": {
+        "zh": "test-scenarios",
+        "en": "test-scenarios"
+      },
+      "needs": [],
+      "author": "phuryn",
+      "license": "MIT",
+      "from": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-execution/skills/test-scenarios",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "test-scenarios",
+      "tags": [
+        {
+          "zh": "产品",
+          "en": "Product"
+        }
+      ]
+    },
+    {
+      "id": "onboarding",
+      "label": "verified",
+      "name": {
+        "zh": "onboarding",
+        "en": "onboarding"
+      },
+      "needs": [],
+      "author": "coreyhaines31",
+      "license": "MIT",
+      "from": {
+        "repo": "coreyhaines31/marketingskills",
+        "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+        "path": "skills/onboarding",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "onboarding",
+      "tags": [
+        {
+          "zh": "产品",
+          "en": "Product"
+        }
+      ]
+    },
+    {
+      "id": "baoyu-podcast-summary",
+      "label": "verified",
+      "name": {
+        "zh": "baoyu-podcast-summary",
+        "en": "baoyu-podcast-summary"
+      },
+      "needs": [],
+      "author": "JimLiu",
+      "license": "MIT",
+      "from": {
+        "repo": "JimLiu/baoyu-skills",
+        "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "path": "skills/baoyu-podcast-summary",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "baoyu-podcast-summary",
+      "tags": [
+        {
+          "zh": "视频图片",
+          "en": "Visual arts"
+        }
+      ]
+    },
+    {
+      "id": "baoyu-xhs-images",
+      "label": "verified",
+      "name": {
+        "zh": "baoyu-xhs-images",
+        "en": "baoyu-xhs-images"
+      },
+      "needs": [],
+      "author": "JimLiu",
+      "license": "MIT",
+      "from": {
+        "repo": "JimLiu/baoyu-skills",
+        "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "path": "skills/baoyu-xhs-images",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "baoyu-xhs-images",
+      "tags": [
+        {
+          "zh": "视频图片",
+          "en": "Visual arts"
+        }
+      ]
+    },
+    {
+      "id": "baoyu-cover-image",
+      "label": "verified",
+      "name": {
+        "zh": "baoyu-cover-image",
+        "en": "baoyu-cover-image"
+      },
+      "needs": [],
+      "author": "JimLiu",
+      "license": "MIT",
+      "from": {
+        "repo": "JimLiu/baoyu-skills",
+        "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "path": "skills/baoyu-cover-image",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "baoyu-cover-image",
+      "tags": [
+        {
+          "zh": "视频图片",
+          "en": "Visual arts"
+        }
+      ]
+    },
+    {
+      "id": "baoyu-infographic",
+      "label": "verified",
+      "name": {
+        "zh": "baoyu-infographic",
+        "en": "baoyu-infographic"
+      },
+      "needs": [],
+      "author": "JimLiu",
+      "license": "MIT",
+      "from": {
+        "repo": "JimLiu/baoyu-skills",
+        "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+        "path": "skills/baoyu-infographic",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "baoyu-infographic",
+      "tags": [
+        {
+          "zh": "视频图片",
+          "en": "Visual arts"
+        }
+      ]
+    },
+    {
+      "id": "incident-postmortem",
+      "label": "verified",
+      "name": {
+        "zh": "incident-postmortem",
+        "en": "incident-postmortem"
+      },
+      "needs": [],
+      "author": "github",
+      "license": "MIT",
+      "from": {
+        "repo": "github/awesome-copilot",
+        "commit": "ae3bbb4db73b0410e099c1c3a11a9852df95fba3",
+        "path": "skills/incident-postmortem",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "incident-postmortem",
+      "tags": [
+        {
+          "zh": "编程",
+          "en": "Development"
+        }
+      ]
+    },
+    {
+      "id": "code-simplification",
+      "label": "verified",
+      "name": {
+        "zh": "code-simplification",
+        "en": "code-simplification"
+      },
+      "needs": [],
+      "author": "addyosmani",
+      "license": "MIT",
+      "from": {
+        "repo": "addyosmani/agent-skills",
+        "commit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
+        "path": "skills/code-simplification",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "code-simplification",
+      "tags": [
+        {
+          "zh": "编程",
+          "en": "Development"
+        }
+      ]
+    },
+    {
+      "id": "supabase-postgres-best-practices",
+      "label": "verified",
+      "name": {
+        "zh": "supabase-postgres-best-practices",
+        "en": "supabase-postgres-best-practices"
+      },
+      "needs": [],
+      "author": "supabase",
+      "license": "MIT",
+      "from": {
+        "repo": "supabase/agent-skills",
+        "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+        "path": "skills/supabase-postgres-best-practices",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "supabase-postgres-best-practices",
+      "tags": [
+        {
+          "zh": "编程",
+          "en": "Development"
+        }
+      ]
+    },
+    {
+      "id": "expo-animation",
+      "label": "verified",
+      "name": {
+        "zh": "expo-animation",
+        "en": "expo-animation"
+      },
+      "needs": [],
+      "author": "expo",
+      "license": "MIT",
+      "from": {
+        "repo": "expo/skills",
+        "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+        "path": "plugins/expo/skills/expo-animation",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "expo-animation",
+      "tags": [
+        {
+          "zh": "编程",
+          "en": "Development"
+        }
+      ]
+    },
+    {
+      "id": "huggingface-gradio",
+      "label": "verified",
+      "name": {
+        "zh": "huggingface-gradio",
+        "en": "huggingface-gradio"
+      },
+      "needs": [],
+      "author": "huggingface",
+      "license": "Apache-2.0",
+      "from": {
+        "repo": "huggingface/skills",
+        "commit": "a59341a672191f53d63157755606af3c3c3b2194",
+        "path": "skills/huggingface-gradio",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "huggingface-gradio",
+      "tags": [
+        {
+          "zh": "编程",
+          "en": "Development"
+        }
+      ]
+    },
+    {
+      "id": "interview-script",
+      "label": "verified",
+      "name": {
+        "zh": "interview-script",
+        "en": "interview-script"
+      },
+      "needs": [],
+      "author": "phuryn",
+      "license": "MIT",
+      "from": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-product-discovery/skills/interview-script",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "interview-script",
+      "tags": [
+        {
+          "zh": "研究",
+          "en": "Research"
+        }
+      ]
+    },
+    {
+      "id": "summarize-interview",
+      "label": "verified",
+      "name": {
+        "zh": "summarize-interview",
+        "en": "summarize-interview"
+      },
+      "needs": [],
+      "author": "phuryn",
+      "license": "MIT",
+      "from": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-product-discovery/skills/summarize-interview",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "summarize-interview",
+      "tags": [
+        {
+          "zh": "研究",
+          "en": "Research"
+        }
+      ]
+    },
+    {
+      "id": "hv-analysis",
+      "label": "verified",
+      "name": {
+        "zh": "hv-analysis",
+        "en": "hv-analysis"
+      },
+      "needs": [],
+      "author": "KKKKhazix",
+      "license": "MIT",
+      "from": {
+        "repo": "KKKKhazix/khazix-skills",
+        "commit": "ccc441b85914c02d72455ab00bbe0e79b755dcb3",
+        "path": "hv-analysis",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "hv-analysis",
+      "tags": [
+        {
+          "zh": "研究",
+          "en": "Research"
+        }
+      ]
+    },
+    {
+      "id": "socratic-tutor",
+      "label": "verified",
+      "name": {
+        "zh": "socratic-tutor",
+        "en": "socratic-tutor"
+      },
+      "needs": [],
+      "author": "janestreet",
+      "license": "MIT",
+      "from": {
+        "repo": "janestreet/agent_skills",
+        "commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+        "path": "socratic-tutor",
+        "reviewedAt": "2026-12-31"
+      },
+      "via": "zip",
+      "folder": "socratic-tutor",
+      "tags": [
+        {
+          "zh": "研究",
+          "en": "Research"
+        }
+      ]
     }
   ]
 }

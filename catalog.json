@@ -1746,8 +1746,8 @@
       "id": "meeting-minutes",
       "label": "verified",
       "name": {
-        "zh": "meeting-minutes",
-        "en": "meeting-minutes"
+        "zh": "会议纪要",
+        "en": "Meeting minutes"
       },
       "needs": [],
       "author": "github",
@@ -1771,8 +1771,8 @@
       "id": "review-resume",
       "label": "verified",
       "name": {
-        "zh": "review-resume",
-        "en": "review-resume"
+        "zh": "产品经理简历优化",
+        "en": "PM resume review"
       },
       "needs": [],
       "author": "phuryn",
@@ -1796,8 +1796,8 @@
       "id": "leader",
       "label": "verified",
       "name": {
-        "zh": "leader",
-        "en": "leader"
+        "zh": "需求转任务书",
+        "en": "Task brief writer"
       },
       "needs": [],
       "author": "KKKKhazix",
@@ -1821,8 +1821,8 @@
       "id": "release-notes",
       "label": "verified",
       "name": {
-        "zh": "release-notes",
-        "en": "release-notes"
+        "zh": "更新说明",
+        "en": "Release notes"
       },
       "needs": [],
       "author": "phuryn",
@@ -1846,8 +1846,8 @@
       "id": "draw-io-diagram-generator",
       "label": "verified",
       "name": {
-        "zh": "draw-io-diagram-generator",
-        "en": "draw-io-diagram-generator"
+        "zh": "流程图与架构图",
+        "en": "Draw.io diagrams"
       },
       "needs": [],
       "author": "github",
@@ -1871,8 +1871,8 @@
       "id": "taste-copywriting",
       "label": "verified",
       "name": {
-        "zh": "taste-copywriting",
-        "en": "taste-copywriting"
+        "zh": "界面文案",
+        "en": "Interface copywriting"
       },
       "needs": [],
       "author": "Leonxlnx",
@@ -1896,8 +1896,8 @@
       "id": "animation-vocabulary",
       "label": "verified",
       "name": {
-        "zh": "animation-vocabulary",
-        "en": "animation-vocabulary"
+        "zh": "动效名称查询",
+        "en": "Animation vocabulary"
       },
       "needs": [],
       "author": "emilkowalski",
@@ -1921,8 +1921,8 @@
       "id": "choreograph",
       "label": "verified",
       "name": {
-        "zh": "choreograph",
-        "en": "choreograph"
+        "zh": "动画编排",
+        "en": "Animation choreography"
       },
       "needs": [],
       "author": "emilkowalski",
@@ -1946,8 +1946,8 @@
       "id": "content-strategy",
       "label": "verified",
       "name": {
-        "zh": "content-strategy",
-        "en": "content-strategy"
+        "zh": "内容策略",
+        "en": "Content strategy"
       },
       "needs": [],
       "author": "coreyhaines31",
@@ -1971,8 +1971,8 @@
       "id": "ad-creative",
       "label": "verified",
       "name": {
-        "zh": "ad-creative",
-        "en": "ad-creative"
+        "zh": "广告创意",
+        "en": "Ad creative"
       },
       "needs": [],
       "author": "coreyhaines31",
@@ -1996,8 +1996,8 @@
       "id": "launch",
       "label": "verified",
       "name": {
-        "zh": "launch",
-        "en": "launch"
+        "zh": "产品发布策划",
+        "en": "Launch planning"
       },
       "needs": [],
       "author": "coreyhaines31",
@@ -2021,8 +2021,8 @@
       "id": "churn-prevention",
       "label": "verified",
       "name": {
-        "zh": "churn-prevention",
-        "en": "churn-prevention"
+        "zh": "减少用户流失",
+        "en": "Churn prevention"
       },
       "needs": [],
       "author": "coreyhaines31",
@@ -2046,8 +2046,8 @@
       "id": "create-prd",
       "label": "verified",
       "name": {
-        "zh": "create-prd",
-        "en": "create-prd"
+        "zh": "写 PRD",
+        "en": "PRD writer"
       },
       "needs": [],
       "author": "phuryn",
@@ -2071,8 +2071,8 @@
       "id": "analyze-feature-requests",
       "label": "verified",
       "name": {
-        "zh": "analyze-feature-requests",
-        "en": "analyze-feature-requests"
+        "zh": "用户反馈分析",
+        "en": "Feature request analysis"
       },
       "needs": [],
       "author": "phuryn",
@@ -2096,8 +2096,8 @@
       "id": "customer-journey-map",
       "label": "verified",
       "name": {
-        "zh": "customer-journey-map",
-        "en": "customer-journey-map"
+        "zh": "用户旅程图",
+        "en": "Customer journey map"
       },
       "needs": [],
       "author": "phuryn",
@@ -2121,8 +2121,8 @@
       "id": "test-scenarios",
       "label": "verified",
       "name": {
-        "zh": "test-scenarios",
-        "en": "test-scenarios"
+        "zh": "验收场景",
+        "en": "Test scenarios"
       },
       "needs": [],
       "author": "phuryn",
@@ -2146,8 +2146,8 @@
       "id": "onboarding",
       "label": "verified",
       "name": {
-        "zh": "onboarding",
-        "en": "onboarding"
+        "zh": "新用户引导",
+        "en": "User onboarding"
       },
       "needs": [],
       "author": "coreyhaines31",
@@ -2171,8 +2171,8 @@
       "id": "baoyu-podcast-summary",
       "label": "verified",
       "name": {
-        "zh": "baoyu-podcast-summary",
-        "en": "baoyu-podcast-summary"
+        "zh": "播客摘要",
+        "en": "Podcast summary"
       },
       "needs": [],
       "author": "JimLiu",
@@ -2196,8 +2196,8 @@
       "id": "baoyu-xhs-images",
       "label": "verified",
       "name": {
-        "zh": "baoyu-xhs-images",
-        "en": "baoyu-xhs-images"
+        "zh": "小红书图卡",
+        "en": "Xiaohongshu image cards"
       },
       "needs": [],
       "author": "JimLiu",
@@ -2221,8 +2221,8 @@
       "id": "baoyu-cover-image",
       "label": "verified",
       "name": {
-        "zh": "baoyu-cover-image",
-        "en": "baoyu-cover-image"
+        "zh": "文章封面",
+        "en": "Article covers"
       },
       "needs": [],
       "author": "JimLiu",
@@ -2246,8 +2246,8 @@
       "id": "baoyu-infographic",
       "label": "verified",
       "name": {
-        "zh": "baoyu-infographic",
-        "en": "baoyu-infographic"
+        "zh": "信息图",
+        "en": "Infographics"
       },
       "needs": [],
       "author": "JimLiu",
@@ -2271,8 +2271,8 @@
       "id": "incident-postmortem",
       "label": "verified",
       "name": {
-        "zh": "incident-postmortem",
-        "en": "incident-postmortem"
+        "zh": "故障复盘",
+        "en": "Incident postmortem"
       },
       "needs": [],
       "author": "github",
@@ -2296,8 +2296,8 @@
       "id": "code-simplification",
       "label": "verified",
       "name": {
-        "zh": "code-simplification",
-        "en": "code-simplification"
+        "zh": "精简代码",
+        "en": "Code simplification"
       },
       "needs": [],
       "author": "addyosmani",
@@ -2321,8 +2321,8 @@
       "id": "supabase-postgres-best-practices",
       "label": "verified",
       "name": {
-        "zh": "supabase-postgres-best-practices",
-        "en": "supabase-postgres-best-practices"
+        "zh": "Postgres 数据库优化",
+        "en": "Postgres best practices"
       },
       "needs": [],
       "author": "supabase",
@@ -2346,8 +2346,8 @@
       "id": "expo-animation",
       "label": "verified",
       "name": {
-        "zh": "expo-animation",
-        "en": "expo-animation"
+        "zh": "手机应用动画",
+        "en": "Expo animation"
       },
       "needs": [],
       "author": "expo",
@@ -2371,8 +2371,8 @@
       "id": "huggingface-gradio",
       "label": "verified",
       "name": {
-        "zh": "huggingface-gradio",
-        "en": "huggingface-gradio"
+        "zh": "Python 演示页",
+        "en": "Gradio demos"
       },
       "needs": [],
       "author": "huggingface",
@@ -2396,8 +2396,8 @@
       "id": "interview-script",
       "label": "verified",
       "name": {
-        "zh": "interview-script",
-        "en": "interview-script"
+        "zh": "用户访谈提纲",
+        "en": "Interview script"
       },
       "needs": [],
       "author": "phuryn",
@@ -2421,8 +2421,8 @@
       "id": "summarize-interview",
       "label": "verified",
       "name": {
-        "zh": "summarize-interview",
-        "en": "summarize-interview"
+        "zh": "访谈总结",
+        "en": "Interview summary"
       },
       "needs": [],
       "author": "phuryn",
@@ -2446,8 +2446,8 @@
       "id": "hv-analysis",
       "label": "verified",
       "name": {
-        "zh": "hv-analysis",
-        "en": "hv-analysis"
+        "zh": "深度研究",
+        "en": "Deep research"
       },
       "needs": [],
       "author": "KKKKhazix",
@@ -2471,8 +2471,8 @@
       "id": "socratic-tutor",
       "label": "verified",
       "name": {
-        "zh": "socratic-tutor",
-        "en": "socratic-tutor"
+        "zh": "提问式学习",
+        "en": "Socratic tutor"
       },
       "needs": [],
       "author": "janestreet",

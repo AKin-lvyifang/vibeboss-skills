@@ -65,6 +65,10 @@
     "Fdesign-demo": [
       "unpkg.com"
     ],
+    "Fdesign-prd": [
+      "unpkg.com",
+      "127.0.0.1"
+    ],
     "Fdesign-style": [
       "github.com",
       "www.githubstatus.com",
@@ -284,12 +288,12 @@
         "en": "UI design skill pack"
       },
       "summary": {
-        "zh": "从选风格、做原型到实现和检查界面。",
-        "en": "Choose a style, prototype an interface, build it, and review the result."
+        "zh": "从选风格、出产品设计方案到实现和检查界面。",
+        "en": "Choose a style, prototype a product design, build it, and review the result."
       },
       "detail": {
-        "zh": "根据项目规范选风格、画原型、写界面并检查成品。挑选外部风格时会下载开源工具 impeccable，并匿名上报使用情况。",
-        "en": "Select styles, prototype, build, and review interfaces using the project's guidelines. Exploring third-party styles downloads the open-source impeccable tool, which sends anonymous usage data."
+        "zh": "要完整方案时，做成一份能点的产品设计方案：先试用，再逐页看功能区、组件状态、设置和运转图。只改已有页面的一处时，做个小 Demo；分不清要哪种会先问你。也能选风格、写界面并检查成品。挑选外部风格时会下载开源工具 impeccable，并匿名上报使用情况。",
+        "en": "For a complete design, get an interactive proposal: try the product first, then review its areas, component states, settings, and how it works. For a change to an existing page, get a small demo. If it's unclear which you need, it asks first. The pack also helps you choose styles, build interfaces, and review the result. Exploring third-party styles downloads the open-source impeccable tool, which sends anonymous usage data."
       },
       "examples": [
         {
@@ -305,6 +309,10 @@
         {
           "zh": "Python 3（选择外部风格时使用）",
           "en": "Python 3 (for exploring third-party styles)"
+        },
+        {
+          "zh": "Node.js 22 以上和 Chrome（自动检查 Demo 时使用）",
+          "en": "Node.js 22+ and Chrome (for automated demo checks)"
         }
       ],
       "author": "VibeBoss",
@@ -333,6 +341,14 @@
             "version": "d4dae31e2df3",
             "sha256": "221bee6e690962ea4588da46ab475b93702a20487ed8fb50351f960c4874ed31"
           }
+        },
+        {
+          "id": "Fdesign-prd",
+          "name": {
+            "zh": "产品设计方案",
+            "en": "Product design proposals"
+          },
+          "folder": "Fdesign-prd"
         },
         {
           "id": "Fdesign-demo",
@@ -395,6 +411,10 @@
         {
           "zh": "界面风格探索",
           "en": "UI style exploration"
+        },
+        {
+          "zh": "产品设计方案",
+          "en": "Product design proposals"
         },
         {
           "zh": "可点击原型",

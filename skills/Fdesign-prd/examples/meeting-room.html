@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工作日历 · 会议室预订</title>
+<!-- Lucide v0.564.0, inline subset
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2026 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2026.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+—
+
+The MIT License (MIT) (for portions derived from Feather)
+
+Copyright (c) 2013-2026 Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<script>
+window.lucide={I:{"calendar-days":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"M8 14h.01\"/><path d=\"M12 14h.01\"/><path d=\"M16 14h.01\"/><path d=\"M8 18h.01\"/><path d=\"M12 18h.01\"/><path d=\"M16 18h.01\"/>","calendar-check":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"m9 16 2 2 4-4\"/>","calendar-plus":"<path d=\"M16 19h6\"/><path d=\"M16 2v4\"/><path d=\"M19 16v6\"/><path d=\"M21 12.598V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.5\"/><path d=\"M3 10h18\"/><path d=\"M8 2v4\"/>","clock":"<path d=\"M12 6v6l4 2\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/>","plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","minus":"<path d=\"M5 12h14\"/>","x":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","circle-check":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","circle-dot":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/>","chevron-right":"<path d=\"m9 18 6-6-6-6\"/>","chevron-left":"<path d=\"m15 18-6-6 6-6\"/>","chevron-down":"<path d=\"m6 9 6 6 6-6\"/>","chevron-up":"<path d=\"m18 15-6-6-6 6\"/>","user-round":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","users-round":"<path d=\"M18 21a8 8 0 0 0-16 0\"/><circle cx=\"10\" cy=\"8\" r=\"5\"/><path d=\"M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3\"/>","door-open":"<path d=\"M11 20H2\"/><path d=\"M11 4.562v16.157a1 1 0 0 0 1.242.97L19 20V5.562a2 2 0 0 0-1.515-1.94l-4-1A2 2 0 0 0 11 4.561z\"/><path d=\"M11 4H8a2 2 0 0 0-2 2v14\"/><path d=\"M14 12h.01\"/><path d=\"M22 20h-3\"/>","map-pin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","video":"<path d=\"m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5\"/><rect x=\"2\" y=\"6\" width=\"14\" height=\"12\" rx=\"2\"/>","monitor":"<rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><line x1=\"8\" x2=\"16\" y1=\"21\" y2=\"21\"/><line x1=\"12\" x2=\"12\" y1=\"17\" y2=\"21\"/>","presentation":"<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>","projector":"<path d=\"M5 7 3 5\"/><path d=\"M9 6V3\"/><path d=\"m13 7 2-2\"/><circle cx=\"9\" cy=\"13\" r=\"3\"/><path d=\"M11.83 12H20a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h2.17\"/><path d=\"M16 16h2\"/>","eye":"<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","eye-off":"<path d=\"M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49\"/><path d=\"M14.084 14.158a3 3 0 0 1-4.242-4.242\"/><path d=\"M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143\"/><path d=\"m2 2 20 20\"/>","circle-alert":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"/><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"/>","triangle-alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","loader-circle":"<path d=\"M21 12a9 9 0 1 1-6.219-8.56\"/>","refresh-cw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","sliders-horizontal":"<path d=\"M10 5H3\"/><path d=\"M12 19H3\"/><path d=\"M14 3v4\"/><path d=\"M16 17v4\"/><path d=\"M21 12h-9\"/><path d=\"M21 19h-5\"/><path d=\"M21 5h-7\"/><path d=\"M8 10v4\"/><path d=\"M8 12H3\"/>","pencil":"<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\"/><path d=\"m15 5 4 4\"/>","trash-2":"<path d=\"M10 11v6\"/><path d=\"M14 11v6\"/><path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\"/><path d=\"M3 6h18\"/><path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/>","clock-3":"<path d=\"M12 6v6h4\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/>","timer-reset":"<path d=\"M10 2h4\"/><path d=\"M12 14v-4\"/><path d=\"M4 13a8 8 0 0 1 8-7 8 8 0 1 1-5.3 14L4 17.6\"/><path d=\"M9 17H4v5\"/>","scan-line":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/><path d=\"M7 12h10\"/>","scan-qr-code":"<path d=\"M17 12v4a1 1 0 0 1-1 1h-4\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M17 8V7\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M7 17h.01\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/><rect x=\"7\" y=\"7\" width=\"5\" height=\"5\" rx=\"1\"/>","qr-code":"<rect width=\"5\" height=\"5\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"5\" x=\"16\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/><path d=\"M21 16h-3a2 2 0 0 0-2 2v3\"/><path d=\"M21 21v.01\"/><path d=\"M12 7v3a2 2 0 0 1-2 2H7\"/><path d=\"M3 12h.01\"/><path d=\"M12 3h.01\"/><path d=\"M12 16v.01\"/><path d=\"M16 12h1\"/><path d=\"M21 12v.01\"/><path d=\"M12 21v-1\"/>","log-out":"<path d=\"m16 17 5-5-5-5\"/><path d=\"M21 12H9\"/><path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4\"/>","arrow-left":"<path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/>","arrow-right":"<path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/>","pause":"<rect x=\"14\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\"/><rect x=\"5\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\"/>","play":"<path d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\"/>","rotate-ccw":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","history":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 7v5l4 2\"/>","circle-x":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m15 9-6 6\"/><path d=\"m9 9 6 6\"/>","building-2":"<path d=\"M10 12h4\"/><path d=\"M10 8h4\"/><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\"/><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\"/>","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/>","calendar-x":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"m14 14-4 4\"/><path d=\"m10 14 4 4\"/>","lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>","screen-share":"<path d=\"M13 3H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/><path d=\"m17 8 5-5\"/><path d=\"M17 3h5v5\"/>","calendar-clock":"<path d=\"M16 14v2.2l1.6 1\"/><path d=\"M16 2v4\"/><path d=\"M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5\"/><path d=\"M3 10h5\"/><path d=\"M8 2v4\"/><circle cx=\"16\" cy=\"16\" r=\"6\"/>","wifi-off":"<path d=\"M12 20h.01\"/><path d=\"M8.5 16.429a5 5 0 0 1 7 0\"/><path d=\"M5 12.859a10 10 0 0 1 5.17-2.69\"/><path d=\"M19 12.859a10 10 0 0 0-2.007-1.523\"/><path d=\"M2 8.82a15 15 0 0 1 4.177-2.643\"/><path d=\"M22 8.82a15 15 0 0 0-11.288-3.764\"/><path d=\"m2 2 20 20\"/>","undo-2":"<path d=\"M9 14 4 9l5-5\"/><path d=\"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11\"/>","check-check":"<path d=\"M18 6 7 17l-5-5\"/><path d=\"m22 10-7.5 7.5L13 16\"/>","alarm-clock":"<circle cx=\"12\" cy=\"13\" r=\"8\"/><path d=\"M12 9v4l2 2\"/><path d=\"M5 3 2 6\"/><path d=\"m22 6-3-3\"/><path d=\"M6.38 18.7 4 21\"/><path d=\"M17.64 18.67 20 21\"/>","clock-alert":"<path d=\"M12 6v6l4 2\"/><path d=\"M20 12v5\"/><path d=\"M20 21h.01\"/><path d=\"M21.25 8.2A10 10 0 1 0 16 21.16\"/>","circle-minus":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 12h8\"/>","move-right":"<path d=\"M18 8L22 12L18 16\"/><path d=\"M2 12H22\"/>","list-filter":"<path d=\"M2 5h20\"/><path d=\"M6 12h12\"/><path d=\"M9 19h6\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","user-round-plus":"<path d=\"M2 21a8 8 0 0 1 13.292-6\"/><circle cx=\"10\" cy=\"8\" r=\"5\"/><path d=\"M19 16v6\"/><path d=\"M22 19h-6\"/>","circle-plus":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 12h8\"/><path d=\"M12 8v8\"/>","circle":"<circle cx=\"12\" cy=\"12\" r=\"10\"/>","calendar-range":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M16 2v4\"/><path d=\"M3 10h18\"/><path d=\"M8 2v4\"/><path d=\"M17 14h-6\"/><path d=\"M13 18H7\"/><path d=\"M7 14h.01\"/><path d=\"M17 18h.01\"/>","ban":"<path d=\"M4.929 4.929 19.07 19.071\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/>"},createIcons(){document.querySelectorAll("i[data-lucide]").forEach(e=>{const s=Object.assign(document.createElement("div"),{innerHTML:"<svg></svg>"}).firstChild;for(const[k,v]of Object.entries({width:24,height:24,viewBox:"0 0 24 24",fill:"none",stroke:"currentColor","stroke-width":2,"stroke-linecap":"round","stroke-linejoin":"round"}))s.setAttribute(k,v);for(const a of e.attributes)if(a.name!=="data-lucide")s.setAttribute(a.name,a.value);s.setAttribute("data-lucide",e.dataset.lucide);s.setAttribute("class",("lucide lucide-"+e.dataset.lucide+" "+(e.getAttribute("class")||"")).trim());s.innerHTML=this.I[e.dataset.lucide]||"";if(!this.I[e.dataset.lucide])(window.__noicon??=new Set()).add(e.dataset.lucide);e.replaceWith(s)})}};</script>
+<style>
+:root{font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",system-ui,sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased}
+:root[data-scheme="light"]{color-scheme:light;--bg:#fdfdfd;--fg:#18181b;--card:#fff;--side:#fafafa;--mut:#71717b;--soft:#f4f4f5;--line:#e4e4e7;--line2:#d4d4d8;--seg:#ececee;--seg-on:#fff;--pri:#1f4fd8;--on-pri:#fff;--run:#1447e6;--ok:#00a06a;--ok-fg:#007a55;--warn:#f08c00;--warn-fg:#b34a00;--err:#d92d20;--err-fg:#b42318}
+:root[data-scheme="dark"]{color-scheme:dark;--bg:#0b0b0b;--fg:#f5f5f5;--card:#141414;--side:#101010;--mut:#a1a1a1;--soft:rgb(255 255 255/7%);--line:rgb(255 255 255/10%);--line2:rgb(255 255 255/20%);--seg:rgb(255 255 255/8%);--seg-on:rgb(255 255 255/14%);--pri:#3f6fe8;--on-pri:#fff;--run:#51a2ff;--ok:#00bc7d;--ok-fg:#00d492;--warn:#fe9a00;--warn-fg:#ffb900;--err:#f4574b;--err-fg:#ff8a80}
+/* ========== 2. 固定层：Demo 条、虚线说明条、说明页的排版。所有方案长一个样，不改。样式名都以 d- 开头，产品组件的样式名不要用 d- ========== */
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);height:100vh;display:flex;flex-direction:column;overflow:hidden}
+button,input,textarea,select{font:inherit;color:inherit}
+button{border:0;background:none;padding:0;cursor:pointer;text-align:left}
+button:focus-visible,input:focus-visible{outline:2px solid var(--pri);outline-offset:1px}
+svg{width:16px;height:16px;stroke-width:1.75;flex:none}
+h1,h2,h3,p,ol{margin:0}
+[hidden]{display:none!important}
+[inert]{cursor:default}
+.mut{color:var(--mut)}.num{font-variant-numeric:tabular-nums}.grow{flex:1;min-width:0}.cut{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.d-demo-bar{height:30px;flex:none;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 12px;font-size:12px;color:var(--mut);background:var(--side);border-bottom:1px solid var(--line);white-space:nowrap;overflow:hidden}
+.d-by{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line);color:var(--fg);font-size:13px;font-weight:600}.d-by svg{width:14px;height:14px}
+.d-seg{display:inline-flex;gap:2px;padding:2px;border-radius:8px;background:var(--seg);max-width:100%;flex:none}
+.d-seg button{height:24px;padding:0 10px;border-radius:6px;font-size:12px;font-weight:500;color:var(--mut);white-space:nowrap}
+.d-seg button:hover{color:var(--fg)}.d-seg button.on{background:var(--seg-on);color:var(--fg);box-shadow:0 1px 2px rgb(0 0 0/10%)}
+.d-demo-bar .d-seg button{height:20px;padding:0 8px}
+.d-guide{flex:none;margin:6px 8px;padding:4px 10px 4px 6px;border:1px dashed var(--mut);border-radius:10px;font-size:13px;color:var(--mut)}
+.d-guide .d-row1{display:flex;align-items:center;gap:14px;min-height:32px}.d-guide .d-seg{overflow-x:auto;scrollbar-width:none;flex:0 1 auto}.d-guide .d-seg button{flex:none;height:26px;padding:0 12px;font-size:13px}
+.d-hint{flex:1;min-width:0;text-align:right;line-height:1.4;color:var(--fg)}.d-hint button{margin-left:8px;color:var(--pri);white-space:nowrap}
+.d-times{display:flex;align-items:center;gap:2px;padding-top:2px;overflow-x:auto;scrollbar-width:none}
+.d-times button{flex:none;padding:4px 7px;border-radius:6px;white-space:nowrap}.d-times button:hover{background:var(--soft)}.d-times button.on{color:var(--fg);font-weight:500}.d-times b{margin-right:5px;font-weight:500;font-variant-numeric:tabular-nums}.d-times i{flex:none;width:1px;height:14px;margin:0 6px;background:var(--line)}
+.d-doc{flex:1;overflow:auto;padding:0 8px 8px}
+.d-ri{max-width:1180px;margin:0 auto;padding:18px 24px 40px;border:1px dashed var(--mut);border-radius:12px}
+.d-ri h1{margin:44px 0 12px;font-size:20px;line-height:1.35;font-weight:600}.d-ri h1:first-child,.d-ri .d-sub+h1{margin-top:4px}.d-ri h2{margin:32px 0 10px;font-size:16px;font-weight:600}
+.d-lead{margin:-6px 0 14px;max-width:820px;font-size:13px;line-height:1.7;color:var(--mut)}.d-note{margin-top:12px;max-width:820px;font-size:13px;line-height:1.7}
+.d-sub{margin-bottom:18px;overflow-x:auto;scrollbar-width:none}.d-sub button{height:28px;padding:0 12px;font-size:13px;flex:none}
+/* 调一种情况：左边参数，右边实时显示 */
+.d-tune{display:grid;grid-template-columns:430px minmax(0,1fr);gap:28px;align-items:start}
+.d-ctl{display:grid;gap:10px}.d-ctl>div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;font-size:13px}.d-ctl>div>span:first-child{line-height:30px;color:var(--mut)}.d-ctl .d-seg{flex-wrap:wrap;justify-self:start}
+.d-stage{min-height:280px;display:grid;place-items:center;padding:28px;border-radius:14px;background:color-mix(in srgb,var(--fg) 3%,transparent)}.d-stage>div{width:100%;max-width:440px}.d-stage.ph>div{max-width:330px}
+/* 样例格：名字、一句说明、真组件 */
+.d-k2,.d-k3{display:grid;gap:26px 24px;align-items:start}.d-k2{grid-template-columns:repeat(2,minmax(0,1fr))}.d-k3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.d-kx>p{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;min-height:20px;margin-bottom:8px;font-size:13px}.d-kx b{font-weight:600}
+/* 对照表 */
+.d-cmp{border-top:1px solid var(--line);font-size:13px;line-height:1.6}.d-cmh,.d-cmr{display:grid;grid-template-columns:128px repeat(var(--n),minmax(0,1fr));gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}.d-cmp.d-tag .d-cmh,.d-cmp.d-tag .d-cmr{grid-template-columns:128px minmax(0,1fr) minmax(0,1fr) 64px}
+.d-cmh{font-size:12px;color:var(--mut)}.d-cmr b{font-weight:600}.d-cl{display:none;margin-right:8px;font-style:normal;color:var(--mut)}.d-cmr em{font-style:normal;font-weight:500;color:var(--ok-fg)}.d-cmr em.d-more{color:var(--run)}.d-cmr em.d-diff{color:var(--warn-fg)}.d-zero{color:var(--ok-fg)}
+/* 横向流程 */
+.d-flow{display:flex;gap:12px;align-items:stretch;margin:16px 0 12px}.d-flow>div{flex:1;min-width:0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:13px;line-height:1.5}.d-flow b{display:block;margin-bottom:4px;font-weight:600}.d-flow span{color:var(--mut)}.d-flow>svg{align-self:center;color:var(--mut)}
+/* 零件 */
+.d-parts{border-top:1px solid var(--line)}.d-part{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}.d-part>b{font-weight:600}.d-part>div{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}.d-lb{display:inline-flex;align-items:center;gap:8px}
+/* 拖宽度 */
+.d-drag label{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-size:13px}.d-drag input{width:260px;accent-color:var(--pri)}.d-drag #kwb{display:grid;gap:12px;max-width:100%}
+/* 依据条形图 */
+.d-bars>div{display:grid;grid-template-columns:120px minmax(0,1fr) 44px 44px minmax(0,1.2fr);gap:14px;align-items:center;padding:7px 0;font-size:13px}.d-bars b{font-weight:500}.d-bars .b i{display:block;height:10px;border-radius:0 4px 4px 0;background:var(--line2)}.d-bars .b i.k{background:var(--run)}.d-bars .num{text-align:right}
+/* 运转图 */
+.d-cases{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-bottom:12px;font-size:13px}.d-cases>span{margin-right:6px}.d-cases button{height:28px;padding:0 10px;border-radius:8px;color:var(--mut)}.d-cases button:hover{background:var(--soft)}.d-cases button.on{background:var(--soft);color:var(--fg);font-weight:500}
+.d-now{display:flex;align-items:center;gap:12px;min-height:46px;padding:6px 12px 6px 6px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14px}.d-now>b{white-space:nowrap}.d-now.me{border-color:var(--pri)}
+.d-svgw{overflow-x:auto;margin:12px 0}.d-map{display:block;width:100%;min-width:860px;height:auto}.d-map text{fill:var(--fg);font-size:14px}.d-map .d-zn{fill:color-mix(in srgb,var(--fg) 2.5%,transparent);stroke:var(--line)}.d-map .d-zt{font-size:13px;font-weight:600}.d-map .s{font-size:12px;fill:var(--mut)}.d-map .d-bx{fill:var(--card);stroke:var(--line2)}.d-map .d-act .d-bx{stroke:var(--run);stroke-width:2}.d-map .n{font-weight:600}
+.d-map .d-eg{fill:none;stroke:var(--line);stroke-width:1.5}.d-map .d-cur{stroke:var(--fg);stroke-width:2}.d-map .d-cur.me{stroke:var(--pri)}.d-map .d-cur.p{stroke-dasharray:6 5}.d-map .d-dot{fill:var(--fg)}.d-map .d-dot.me{fill:var(--pri)}
+.d-seq .d-lb0,.d-seq .d-tn{paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}.d-seq .d-hit{fill:transparent}.d-seq .d-step:hover .d-hit{fill:var(--soft)}.d-seq .d-lb0{font-size:13px}.d-seq .d-tn{font:500 11px ui-monospace,Menlo,monospace;fill:var(--mut)}
+.d-steps{columns:2;column-gap:28px;padding:0;list-style:none;font-size:13px}.d-steps button{display:flex;gap:10px;width:100%;padding:6px 8px;border-radius:8px;line-height:1.6;break-inside:avoid}.d-steps button:hover,.d-steps .on button{background:var(--soft)}.d-steps b{font-weight:500;color:var(--mut)}.d-steps .me b{color:var(--pri)}
+.d-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px;font-size:12px;color:var(--mut)}.d-legend span{display:inline-flex;align-items:center;gap:7px}.d-legend i{width:22px;border-top:2px solid var(--fg)}.d-legend i.me{border-color:var(--pri)}.d-legend i.p{border-top-style:dashed}
+.d-api{display:inline-block;padding:1px 6px;border-radius:5px;background:var(--soft);font:500 11.5px/18px ui-monospace,Menlo,monospace;color:var(--mut);white-space:nowrap}.d-api.new{background:color-mix(in srgb,var(--run) 10%,transparent);color:var(--run)}
+.d-tog{display:inline-flex;align-items:center;gap:8px;margin:0 18px 12px 0;font-size:13px}.d-sw{width:30px;height:18px;border-radius:9px;background:var(--line2);position:relative;transition:background-color .15s;flex:none}.d-sw::after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .15s}.on>.d-sw{background:var(--pri)}.on>.d-sw::after{transform:translateX(12px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:30px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;background:var(--card);font-size:13px;white-space:nowrap}.btn:hover{background:var(--soft)}.btn.pri{background:var(--pri);border-color:var(--pri);color:var(--on-pri)}.btn.pri:hover{filter:brightness(1.08)}.btn:disabled{opacity:.45;cursor:default}
+@media (max-width:1100px){.d-tune{grid-template-columns:1fr}.d-k3{grid-template-columns:repeat(2,minmax(0,1fr))}.d-flow{flex-direction:column}.d-flow>svg{transform:rotate(90deg)}.d-demo-bar .d-opt{display:none}}
+@media (max-width:767px){
+ .d-guide .d-row1{flex-wrap:wrap;gap:6px 10px}.d-hint{flex-basis:100%;text-align:left}.d-ri{padding:14px 12px 28px}.d-k2,.d-k3{grid-template-columns:1fr}.d-stage{padding:14px 10px}.d-ctl>div{grid-template-columns:1fr;gap:2px}.d-steps{columns:1}
+ .d-cmh{display:none}.d-cmr,.d-cmp.d-tag .d-cmr{grid-template-columns:1fr;gap:4px;padding:12px 0}.d-cl{display:inline}.d-part{grid-template-columns:1fr;gap:8px}.d-bars>div{grid-template-columns:minmax(0,1fr) 40px 40px;gap:2px 10px}.d-bars .b{grid-column:1/-1;grid-row:2}.d-bars .mut:last-child{grid-column:1/-1}
+ .sb{display:none}.pg{padding:12px}.ask{flex-wrap:wrap}.ask p{flex-basis:100%}.btn{height:36px}.d-drag input{width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* 日历、日程面板和说明页共用语义色。 */
+:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;--plant:#76a78d}
+:root[data-scheme=light]{--bg:#fff;--fg:#202e2c;--side:#f7f8f7;--mut:#6b7573;--dim:#53615e;--soft:#f0f3f2;--line:#e4e9e7;--line2:#d4dcd9;--seg:#edf0ef;--pri:#136f61;--run:#147568;--ok-fg:#11705b;--warn-fg:#9a531c;--err-fg:#b94639;--tint:#e7f4ef;--tick:#d36348;--today:#fafcfb;--minor:#f0f3f2;--alert:#fdf4e9;--pop:#243e38;--inverse:#fff}
+:root[data-scheme=dark]{--bg:#181c1b;--card:#1d2221;--fg:#ebf1ef;--side:#1c211f;--mut:#a4b0ab;--dim:#bbc7c2;--soft:#29302e;--line:#303936;--line2:#43504b;--pri:#83d6bd;--on-pri:#102b22;--run:#95d8c6;--ok-fg:#80d8b8;--warn-fg:#f4bc82;--err-fg:#ff998b;--tint:#233c34;--tick:#ff9e7f;--today:#19221f;--minor:#242c29;--alert:#34281f;--pop:#dcece6;--inverse:#12261e}
+.pine,.av0{--hue:#19886e;--fg-event:#206e5c;--paper:#e4f3ec}
+.sea,.av1{--hue:#497fb4;--fg-event:#375e91;--paper:#e9f1fb}
+.sand,.av2{--hue:#c58740;--fg-event:#93612e;--paper:#fbefdc}
+.clay,.av3{--hue:#c87863;--fg-event:#99523b;--paper:#f9eae4}
+.av4{--hue:#678767;--fg-event:#526e50;--paper:#e5efdf}
+:root[data-scheme=dark] :is(.pine,.av0,.sea,.av1,.sand,.av2,.clay,.av3,.av4){--paper:color-mix(in srgb,var(--hue) 22%,var(--bg));--fg-event:color-mix(in srgb,var(--hue) 42%,white)}
+*{min-width:0;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
+body{height:100dvh}button,input,select{font-family:inherit;-webkit-tap-highlight-color:transparent}
+button,input,select,textarea{transition:background-color .13s,color .13s,opacity .12s}
+button:active:not(:disabled){opacity:.72}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:none;background-color:var(--soft);text-decoration:underline;text-underline-offset:3px}
+button:disabled{cursor:default}input,select{accent-color:var(--pri)}button svg{pointer-events:none}
+.sr{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(100%)}
+::selection{background:var(--tint);color:var(--fg)}.d-demo-bar,.d-guide,.d-doc{font-variant-numeric:tabular-nums}
+.d-seg button{flex-shrink:0}.d-times button{display:inline-flex;align-items:center;gap:4px}.d-times button.on b,.d-times .flag.on{color:var(--run)}
+.d-times button.on b{font-weight:650}.d-times .d-sw{width:24px;height:14px}.d-times .d-sw:after{width:10px;height:10px}.d-times .on .d-sw:after{transform:translateX(10px)}
+.d-times .flag{gap:6px;margin:0 2px}.d-times .reset{margin-left:auto}.d-times svg{height:14px;width:14px}
+.d-guide{border-color:var(--line2);background:var(--side)}.d-hint{font-size:12px;color:var(--dim)}.d-demo-bar{font-size:11.5px}
+.d-seg button.on{box-shadow:none}.d-ri{border-color:var(--line2)}.d-kx .room-wrap,.d-stage .room-wrap,.d-drag .room-wrap,.d-kx .blank,.d-stage .blank{background:var(--card);border-radius:10px;border:1px solid var(--line);overflow:hidden}
+.d-kx .room-info,.d-stage .room-info,.d-drag .room-info{padding:0 12px 12px}.d-drag .room-wrap{width:100%}.d-drag input{max-width:65%;min-width:65px}.d-drag label span{flex:none}
+.d-now{flex-wrap:wrap}.d-now span{flex:1;min-width:150px}.d-steps li{break-inside:avoid}.d-steps button b{flex:none}
+.d-kx .event{position:relative;min-height:84px;inset:auto;width:100%}.d-kx .booking{margin:0;padding:0;border:0}
+.d-stage .blank,.d-kx .blank{margin:0}.d-doc .blank{padding:20px}.d-api{white-space:normal;overflow-wrap:anywhere}
+.d-legend i{border-radius:0}.d-graph,.d-svgw{overscroll-behavior-x:contain}.d-mini{display:none}
+.d-stage>div,.d-drag #kwb{min-width:0}.d-cmr{overflow-wrap:anywhere}.d-cases{gap:6px}.d-cases button:hover,.d-cases button.on{color:var(--run)}
+.d-stage .room-line.pick,.d-kx .room-line.pick{cursor:default}.d-ctl .d-seg button{padding:0 8px}
+.app{flex:1;min-height:0;display:flex;flex-direction:column;border-top:1px solid var(--line);font-size:13px;background:var(--bg);position:relative}
+.topbar,.cal-controls,.brand,.identity,.side-head,.side-foot,.section-head,.field,.dates .day-head,.icon-btn,.clock,.tools,.room-top,.status,.spec,.guests,.guests>span,.times,.range,.view-mode,.alternatives{display:flex;align-items:center}
+.topbar{min-height:64px;gap:22px;padding:0 25px;border-bottom:1px solid var(--line);flex:none}
+.cal-mark{position:relative;width:28px;height:27px;border-radius:7px;line-height:28px;text-align:center;background:var(--pri);color:var(--on-pri);font-size:17px;font-weight:650}
+.cal-mark:before,.cal-mark:after{content:"";position:absolute;top:-3px;height:6px;width:3px;background:var(--pri);border-radius:4px;border:1px solid var(--bg)}
+.cal-mark:before{left:5px}.cal-mark:after{right:5px}.brand{gap:11px;white-space:nowrap}.brand b{font-weight:650;font-size:17px;letter-spacing:.5px}
+.cal-controls{gap:3px}.cal-controls:before{content:"";height:20px;width:1px;background:var(--line);margin-right:19px}
+.cal-controls h1{font-size:17px;margin-left:10px;letter-spacing:-.4px;font-weight:600;white-space:nowrap}.cal-controls .btn{margin-right:8px}
+.identity{gap:8px;font-weight:500;white-space:nowrap}.avatar{display:inline-flex;align-items:center;justify-content:center;flex:none;width:23px;height:23px;font-size:11.5px;border-radius:50%;background:var(--paper);color:var(--fg-event);font-weight:600}
+.identity .avatar{width:30px;height:30px;font-size:14px}.clock{gap:6px;color:var(--dim)}.clock svg{width:15px;height:15px}
+.view-mode{padding:3px;gap:1px;background:var(--soft);border-radius:8px}
+.view-mode button{padding:4px 12px;color:var(--mut);border-radius:6px;font-size:12px;white-space:nowrap}
+.view-mode button.on{font-weight:550;color:var(--fg);background:var(--card)}.view-mode button:hover{color:var(--fg)}
+.icon-btn{width:30px;height:30px;flex-shrink:0;border-radius:7px;justify-content:center;color:var(--dim)}.icon-btn:hover,.text:hover,.times label:hover,.filter:hover,.day-head:hover{background:var(--soft);color:var(--fg)}
+.icon-btn svg{width:17px;height:17px}.icon-btn:hover svg{transform:translateY(-1px)}.btn{font-weight:500;height:33px;padding:0 14px;flex-shrink:0}
+.btn.pri:focus-visible{background:var(--pri)}.btn.pri{font-weight:550}.btn.text{background:none;border-color:transparent;color:var(--dim);padding:0 6px}.btn.text:hover{background:var(--soft);color:var(--fg)}
+.btn.small{height:27px;padding:0 10px;font-size:12px}.btn.danger{color:var(--err-fg)}.btn.danger:hover{color:var(--err-fg)}
+.workspace{flex:1;display:flex;min-height:0}.main{display:flex;flex:1;overflow:hidden;container-type:inline-size}
+.calendar{--hours:68px;--hour:clamp(72px,calc((100dvh - 255px) / 8.6),120px);width:100%;display:flex;flex-direction:column;min-height:0}
+.dates,.grid{display:grid;grid-template-columns:var(--hours) repeat(var(--days),minmax(0,1fr))}
+.dates{flex:none;border-bottom:1px solid var(--line)}.dates .day-head{justify-content:center;gap:9px;height:61px;color:var(--dim);font-size:13px;border-left:1px solid var(--line)}
+.day-head b{font-weight:550;display:grid;place-items:center;height:32px;min-width:32px;line-height:1;font-size:20px;border-radius:50%;color:var(--fg)}
+.day-head.today b{background:var(--pri);color:var(--on-pri)}.day-head.today{font-weight:600;color:var(--run)}
+.zone{display:grid;place-items:center;color:var(--mut);font-size:11px}.scroll{overflow:auto;overscroll-behavior:contain;scrollbar-width:none;flex:1}.grid{padding-bottom:1px}
+.day-col,.hours{position:relative}.day-col{border-left:1px solid var(--line)}.day-col.today{background:var(--today)}
+.hour{position:relative;height:var(--hour);font-size:12px;color:var(--mut)}.hour span{position:absolute;top:0;transform:translateY(-50%);right:13px}
+.hour:first-child span{transform:translateY(0)}.slot{display:block;width:100%;height:calc(var(--hour)*.5);border-bottom:1px solid var(--line)}
+.slot:nth-child(odd){border-bottom:1px dashed var(--minor)}.slot:hover:not(:disabled),.slot:focus-visible{background:var(--soft);cursor:cell}
+.now-line{position:absolute;left:0;right:0;top:calc(var(--hour)*var(--at));height:1.5px;background:var(--tick);z-index:3;pointer-events:none}
+.now-line:before{content:"";position:absolute;width:7px;height:7px;background:inherit;border-radius:50%;top:-2.75px;left:-3.5px}
+.event{overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:2px;color:var(--fg-event);background:var(--paper);border:1px solid transparent;padding:8px 10px;position:absolute;top:calc(var(--at)*var(--hour) + 2px);left:calc(100% * var(--idx) / var(--total) + 4px);height:calc(var(--span)*var(--hour) - 4px);width:calc(100% / var(--total) - 8px);border-radius:8px;line-height:1.45;z-index:1}
+.event>*{white-space:nowrap;overflow:hidden;max-width:100%;text-overflow:ellipsis;flex:none}.event b{font-weight:600}.event span,.event small{font-size:11.8px;line-height:1.35;opacity:.92}
+.event small{display:flex;align-items:center;gap:4px}.event small svg{width:12px;height:12px}.event:hover{border-color:var(--hue);filter:brightness(.98)}
+.event.short{flex-direction:row;align-items:center;padding:2px 8px;gap:8px}.event.short b{flex:1}.event.short span,.event.short small{display:none}
+.event.draft{color:var(--run);background:repeating-linear-gradient(130deg,var(--tint) 0px,var(--tint) 5px,color-mix(in srgb,var(--tint) 58%,var(--bg)) 5px,color-mix(in srgb,var(--tint) 58%,var(--bg)) 10px);border:1px dashed var(--run)}
+.event.emphasis{border-color:var(--run)}.event.draft b{font-weight:650}.event:focus-visible{background-color:var(--paper)}
+@container (max-width:790px){.calendar{--hours:53px}.event{padding-left:6px;padding-right:6px}.hour span{right:7px}.dates .day-head{gap:3px}}
+@container (max-width:595px){.calendar:not(.single) .event small{display:none}.calendar:not(.single) .day-head{flex-direction:column;gap:0}.calendar:not(.single) .day-head b{font-size:17px;width:26px;height:26px;min-width:26px}.event{left:calc(100% * var(--idx) / var(--total) + 2px);width:calc(100% / var(--total) - 4px)}}
+.side{width:clamp(406px,33vw,505px);flex:none;display:flex;flex-direction:column;position:relative;border-left:1px solid var(--line);container-type:inline-size;background:var(--bg);--pad:24px}
+.side-head{flex:none;min-height:58px;padding:0 var(--pad);gap:10px}.side-head h2{font-size:15px;font-weight:600}.side-head .icon-btn{margin-right:-6px}
+.side-body{padding:0 var(--pad) 14px;overflow-y:auto;overscroll-behavior:contain;flex:1;scrollbar-width:thin}
+.subject{display:block;padding:0 0 11px}.subject input,.event-title{font-size:22px;letter-spacing:-.4px;color:var(--fg);font-weight:600;line-height:1.5;overflow-wrap:anywhere}
+.event-title{padding-bottom:14px}.subject input{background:none;border:none;padding:3px 4px;border-radius:6px;width:calc(100% + 8px);margin-left:-4px;outline:none}
+.subject input:hover,.subject input:focus{background:var(--soft);text-decoration:none}.subject input::placeholder{color:var(--mut);font-weight:450}
+.field{align-items:flex-start;gap:12px;min-height:42px;padding:4px 0}.lead{height:30px;display:grid;place-items:center;color:var(--mut);flex:none}
+.field>.num{line-height:30px}.lead svg{width:17px;height:17px}.times,.range{gap:5px;flex-wrap:wrap}.times{margin-left:-6px}
+.choose,.datepick{display:inline-flex;position:relative;align-items:center;gap:5px;padding:0;border-radius:6px;height:30px;cursor:pointer}
+.choose select{border:0;background:transparent;appearance:none;width:auto;height:100%;outline:none;border-radius:6px;cursor:pointer;padding:0 21px 0 7px;font:inherit;color:inherit;font-variant-numeric:tabular-nums}
+.choose svg,.datepick svg{width:13px;height:13px;color:var(--mut);pointer-events:none}.choose svg{position:absolute;right:5px}
+.datepick{padding:0 6px;white-space:nowrap}.datepick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;color:transparent}
+.datepick input::-webkit-calendar-picker-indicator{position:absolute;inset:0;display:block;width:100%;height:100%;cursor:pointer}
+.datepick:focus-within{background:var(--soft)}.guests{flex-wrap:wrap;gap:8px 13px;min-height:30px}.guests>span{gap:5px;font-size:12.5px}
+.guests small{font-size:11px;color:var(--mut)}.guests .icon-btn{width:24px;height:24px;border:1px dashed var(--line2);border-radius:50%}.guests .icon-btn svg{width:14px;height:14px}
+.chooser{padding:10px 0 0}.options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 2px;margin-top:8px}.options label{display:flex;align-items:center;gap:4px;padding-block:4px;cursor:pointer}.choices input{margin:0}
+.section-head{gap:6px;flex-wrap:wrap}.booking,.reservation,.trail{margin-top:13px;padding-top:16px;border-top:1px solid var(--line)}
+.section-head>span.num{font-size:12px;color:var(--mut);white-space:nowrap}.section-head{min-height:32px;margin-bottom:8px}.section-head h3,.reservation h3,.trail h3{font-size:14px;font-weight:600}
+.filter{font-size:12px;color:var(--dim);height:28px}.filter select{padding-left:5px;padding-right:18px}.filter svg{right:2px}.filter.active{color:var(--run);font-weight:600;background:var(--tint)}
+.room-list{margin-inline:-9px}.room-wrap{container-type:inline-size}
+.room-list>.room-wrap+.room-wrap{border-top:1px solid var(--line)}.room-line{display:flex;align-items:center;width:100%;gap:13px;padding:12px 9px;border-radius:8px}
+.pick:hover,.pick:focus-visible,.selected .room-line{background:var(--soft)}.plan{width:68px;height:auto;flex:none;display:block;--desk:color-mix(in srgb,var(--card) 86%,var(--hue));--wash:color-mix(in srgb,var(--paper) 73%,var(--card));--rim:color-mix(in srgb,var(--hue) 38%,var(--card));--chair:color-mix(in srgb,var(--hue) 64%,var(--card));--seat:var(--hue)}
+.room-top{gap:9px;white-space:nowrap}.room-top b{font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis}.room-top>span{color:var(--mut);font-size:12px;flex:none}.spec{margin-top:4px;gap:8px;color:var(--dim);font-size:12px;white-space:nowrap}
+.spec>span{flex:none}.spec .items{flex:initial;text-overflow:ellipsis;overflow:hidden}.room-copy{flex:1;overflow:hidden}.tail{display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex:none}
+.status{gap:5px;white-space:nowrap;font-size:12.5px;font-weight:500;color:var(--mut)}.status svg{width:15px;height:15px}.status.ok{color:var(--ok-fg)}.status.warn{color:var(--warn-fg)}.status.err{color:var(--err-fg)}
+.status.free svg{stroke-width:1.6}.status.selected svg{fill:var(--ok-fg);stroke:var(--card)}.status.selected{font-weight:600}
+.tail small{font-size:11px;color:var(--mut)}.busy .plan,.small .plan{filter:grayscale(.7);opacity:.73}.busy .room-copy,.small .room-copy{color:var(--mut)}.busy .spec,.small .spec{color:var(--mut)}
+.blank{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;text-align:center;padding:16px 0;color:var(--dim);font-size:13px}
+.blank>.status{font-size:14px;font-weight:550}.blank p{line-height:1.7}.alternatives{justify-content:center;gap:6px;flex-wrap:wrap}
+.form-end,.side-foot{flex:none}.form-end{padding:12px var(--pad) 0;border-top:1px solid var(--line)}
+.side-foot{padding:15px var(--pad);justify-content:flex-end;gap:10px;border-top:1px solid var(--line)}.form-end .side-foot{padding:12px 0 16px;border-top:0}
+.policy,.collision,.warning,.room-info{display:flex;align-items:flex-start;gap:7px;color:var(--mut);font-size:12px;line-height:1.65}
+.policy svg,.collision svg,.warning svg{margin-top:2px;width:15px;height:15px}
+.collision,.warning{color:var(--warn-fg);margin:7px 0}.warning{font-size:13px;color:var(--err-fg)}
+.room-info{align-items:center;color:var(--dim);gap:8px;padding:0 0 12px;justify-content:space-between;font-size:13px}.room-info span{overflow-wrap:anywhere}
+.race .room-info,.late .room-info,.auto .room-info{color:var(--warn-fg)}.race{background:var(--alert);border-radius:8px}.race .room-info{padding-inline:10px}.retry-line{margin:9px 0}
+.reservation .room-line{padding:18px 0}.reservation .plan{width:82px}.tools{margin-top:12px;gap:10px;justify-content:flex-end}.again{margin-top:9px}
+.confirm{padding:15px var(--pad);border-top:1px solid var(--line);flex:none}.confirm p{margin:6px 0;color:var(--dim)}
+.trail{margin-top:20px}.trail h3{margin-bottom:14px}.trail>div{display:flex;align-items:baseline;color:var(--dim);gap:12px;font-size:12px;margin:10px 0}.trail time{color:var(--mut)}
+.countdown{background:var(--soft);height:4px;border-radius:4px;margin:3px 0 12px}.countdown div{height:100%;border-radius:4px;background:var(--warn)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:10;max-width:calc(100% - 24px);width:max-content;background:var(--pop);color:var(--inverse);padding:10px 16px;border-radius:9px;pointer-events:none;font-size:13px;animation:arrive .16s ease-out}
+@keyframes arrive{from{opacity:0;transform:translate(-50%,6px)}}
+.lucide-loader-circle{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@container (max-width:365px){.plan{width:57px}.room-line{gap:10px;padding-block:11px}.spec{gap:6px}.room-top{gap:7px}.room-info{flex-wrap:wrap}.room-top b{font-size:13.5px}}
+@container (max-width:311px){.plan{width:47px}.room-line{gap:7px}.room-top>span{font-size:11px}.room-top{gap:5px}.spec .items{display:none}.status{gap:3px}.room-top b{min-width:30px}.tail small{font-size:10.5px}}
+@container (max-width:267px){.plan{display:none}.room-top{flex-wrap:wrap}}
+@container (max-width:395px){.section-head{gap:4px}.guests{gap:8px 10px}.filter select{padding:0 16px 0 4px}.times{gap:3px}.range{gap:2px}.options{grid-template-columns:1fr 1fr}.side-foot{gap:7px}.side-foot .btn{padding-inline:10px}.side-foot .text{padding-inline:2px}}
+@media(max-height:810px){.topbar{min-height:54px}.side-head{min-height:48px}.dates .day-head{height:52px}.subject{padding-bottom:5px}.field{min-height:38px}.booking{margin-top:8px;padding-top:11px}.room-line{padding-block:8px}.plan{width:60px}.section-head{margin-bottom:3px}.form-end{padding-top:9px}.form-end .side-foot{padding:9px 0 11px}}
+@media(max-width:1110px){.topbar{gap:14px;padding:0 18px}.identity{font-size:0;gap:0}.side{--pad:19px;width:390px}.d-guide .d-row1{gap:6px}.d-guide .d-seg button{padding:0 9px}.d-hint{font-size:12px}}
+@media(max-width:900px){.topbar{gap:9px;padding:0 14px}.brand b{display:none}.d-guide .d-row1{flex-wrap:wrap}.d-hint{text-align:left;flex-basis:100%}.d-times{flex-wrap:wrap}.d-guide .d-times .reset{margin-left:0}.d-times button{padding:4px 6px}.side{width:368px;--pad:16px}.cal-controls:before{display:none}}
+@media(max-width:760px){
+ .topbar{min-height:53px;gap:8px;padding:0 15px}.app.opened .topbar,.app.opened .main,.identity,.clock,.view-mode{display:none}.side{width:100%;border:0;--pad:18px}.side-head{min-height:50px}
+ .side-head .icon-btn{width:36px;height:36px}.form-end{padding-bottom:env(safe-area-inset-bottom)}.side-foot .btn{height:36px}.section-head{gap:4px}
+ .d-demo-bar{gap:10px}.d-guide{padding:4px 6px}.d-guide .d-row1>.d-seg{width:100%;justify-content:space-between}.d-guide .d-row1>.d-seg button{font-size:12px;padding:0 6px}
+ .d-guide .d-row1{gap:4px}.d-hint{padding:2px 4px}.d-times button{padding:3px 5px;gap:1px;font-size:12px}.d-times{gap:1px 3px}.d-times .flag{gap:4px}.d-times i{display:none}.d-times b{margin-right:2px}.d-times .flag .d-sw{display:none}.d-times .flag:before{content:"";width:10px;height:10px;border:1px solid var(--line2);border-radius:3px;margin-right:1px}.d-times .flag.on:before{background:var(--pri);border-color:var(--pri)}
+ .d-now{gap:8px;padding:6px 10px}.d-now>span{order:3;flex-basis:100%}.d-sub{flex-wrap:wrap}.d-sub button{padding:0 9px}.d-graph{display:none}.d-mini{display:flex;align-items:center;gap:10px;justify-content:space-around;margin:16px 0}.d-mini b{font-size:13px}.d-mini svg{width:52px;height:22px;color:var(--run)}
+ .d-drag input{width:50%}.d-drag label{gap:6px}.d-drag label b{flex:none}.d-now .d-api{margin-left:auto}.d-ctl .d-seg button{min-height:28px}
+ .topbar .btn{padding:0 9px;white-space:nowrap}.cal-controls h1{margin-left:3px;font-size:15px}.cal-controls .btn{margin-right:2px}.cal-controls .icon-btn{width:26px}
+ .side-body{scrollbar-width:none}.room-list .room-line{padding-block:11px}.guests{gap:8px 11px}.policy{font-size:12px}.subject input,.event-title{font-size:21px}
+ .form-end{padding-top:10px}.form-end .side-foot{padding:10px 0 12px}.cal-mark{display:none}.brand{display:none}.side-foot{gap:7px}
+}
+@media(max-width:385px){.side{--pad:14px}.d-guide .d-row1>.d-seg button{padding:0 4px}.section-head h3{font-size:13px}.section-head>.num{font-size:11px}.filter{font-size:11.8px}.guests{gap:8px}.datepick{padding-inline:4px}.choose select{padding-left:5px}.cal-controls .icon-btn{width:23px}.d-times button{padding:3px}.d-times .flag{margin:0}}
+@media(max-height:565px){.d-hint{display:none}.d-guide{margin:2px 5px}.side-head{min-height:39px}.form-end{padding-top:5px}.form-end .side-foot{padding:6px 0}.topbar{min-height:44px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+
+.now-line{z-index:0}.again .policy{margin-bottom:12px}
+.d-seq-small{display:none}.d-seq-small>div{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;border-bottom:1px solid var(--line);padding:11px 0}
+.d-seq-small b{display:flex;align-items:center;gap:4px;font-weight:550;color:var(--run)}
+.d-seq-small svg{width:13px}.d-seq-small>div span{text-align:right}
+.side-head{background:var(--bg)}.event.draft{z-index:2}
+@media(max-width:760px){.d-seq-small{display:block}.d-seq-wide{display:none}#toast{bottom:83px}
+.d-times{row-gap:2px}.d-times button{padding-inline:3px}.d-times .flag{margin-inline:0}.d-times button[data-jump]{flex:0 0 auto}.d-times .reset{margin-left:auto!important}
+.d-times button[data-jump="end"]{order:1}.d-times button[data-act="reset"]{order:3}.d-times button:not([data-jump]){order:2}.d-times i{display:block;flex-basis:100%;height:0;margin:0}}
+@media(max-width:380px){.d-times{column-gap:1px}.d-times button[data-jump]{padding-inline:2px}}
+
+
+</style>
+</head>
+<body>
+<div class="d-demo-bar"><span class="d-by">示例</span><span>合成数据</span><span class="d-opt">原生 HTML · 简约日历 · Lucide</span><span class="d-seg" id="scheme"><button data-scheme="light">浅色</button><button data-scheme="dark">深色</button></span></div>
+<div class="d-guide" id="guide"></div>
+<div class="app" id="app"></div>
+<div class="d-doc" id="doc" hidden></div><div id="toast" role="status" hidden></div>
+<script>
+const $=id=>document.getElementById(id),ic=n=>`<i data-lucide="${n}"></i>`;
+/* ========== 固定函数：说明页全靠它们拼，不另写样式 ========== */
+const it=(h,d,b)=>`<div class="d-kx"><p><b>${h}</b>${d?`<span class="mut">${d}</span>`:""}</p><div inert>${b}</div></div>`;                        // 样例格
+const tbl=(h,rows)=>`<div class="d-cmp" style="--n:${h.length-1}"><div class="d-cmh">${h.map(x=>`<span>${x}</span>`).join("")}</div>${rows.map(r=>`<div class="d-cmr"><b>${r[0]}</b>${r.slice(1).map((x,i)=>`<span><i class="d-cl">${h[i+1]}</i>${x}</span>`).join("")}</div>`).join("")}</div>`;
+const TAG={same:"一致",more:"多出来的",diff:"不同"};
+const vs=(h,rows)=>`<div class="d-cmp d-tag"><div class="d-cmh"><span></span><span>${h[0]}</span><span>${h[1]}</span><span></span></div>${rows.map(([a,b,c,k])=>`<div class="d-cmr"><b>${a}</b><span><i class="d-cl">${h[0]}</i>${b}</span><span><i class="d-cl">${h[1]}</i>${c}</span><em class="d-${k}">${TAG[k]}</em></div>`).join("")}</div>`;
+const flow=l=>`<div class="d-flow">${l.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join(ic("arrow-right"))}</div>`;
+const part=(h,b)=>`<div class="d-part"><b>${h}</b><div inert>${b}</div></div>`,lb=(x,n)=>`<span class="d-lb">${x}${n}</span>`;
+const segs=(k,l,v)=>`<span class="d-seg">${l.map(([a,n])=>`<button data-tune="${k}:${a}" class="${v===a?"on":""}">${n}</button>`).join("")}</span>`;
+const ctl=l=>`<div class="d-ctl">${l.map(([a,b])=>`<div><span>${a}</span>${b}</div>`).join("")}</div>`;
+const bars=rows=>{const m=Math.max(...rows.map(r=>r[1])),s=rows.reduce((a,r)=>a+r[1],0);return`<div class="d-bars">${rows.map(([n,v,d],i)=>`<div><b>${n}</b><span class="b"><i class="${i<2?"k":""}" style="width:${v/m*100}%"></i></span><span class="num">${v}</span><span class="num mut">${Math.round(v/s*100)}%</span><span class="mut">${d}</span></div>`).join("")}</div>`};
+const api=(n,nw)=>`<code class="d-api ${nw?"new":""}">${n}</code>`;
+
+/* 演示数据仅保存在本页。日期用相对 2027-01-06 的天数，时段为左闭右开。 */
+const TABS=[["demo","试用"],["area","会议室预订"],["detail","日程详情"],["card","会议室状态"],["run","运转图"]];
+const HINT={area:"看时间、人数和设备怎样决定可选的会议室。",detail:"对比取消日程、单独释放和无人签到三种结果。",card:"调整状态、名称和宽度，查看选房和签到时的样子。",run:"选择一种情况播放，或点任一步查看当时的处理。"};
+let tab="demo",sub="st",K={st:"wait",len:"s",size:"s",w:"pc",gear:"all"},KW=365,CASE="book",SI=0,PLAY=true,TM=null,OPT={fix:false,miss:false};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0"), tm=m=>pad(Math.floor(m/60))+":"+pad(m%60), span=o=>tm(o.a)+" – "+tm(o.b);
+const epoch=Date.UTC(2027,0,6), dt=day=>new Date(epoch+86400000*day), iso=day=>dt(day).toISOString().slice(0,10), toDay=s=>Math.round((Date.parse(s)-epoch)/86400000);
+const week=day=>(dt(day).getUTCDay()+6)%7,weekday=day=>"周"+"一二三四五六日"[week(day)],dateName=day=>`${dt(day).getUTCMonth()+1}月${dt(day).getUTCDate()}日 ${weekday(day)}`;
+const list=(n,f)=>Array.from({length:n},(_,i)=>f(i)), btn=(a,t,i="",c="")=>`<button type="button" class="btn ${c}" data-act="${a}">${i?ic(i):""}${t}</button>`;
+const iconBtn=(a,n,i)=>`<button type="button" class="icon-btn" data-act="${a}" title="${n}" aria-label="${n}">${ic(i)}</button>`;
+const rooms=[
+ {id:"1203",name:"听松",cap:4,gear:["投屏","白板"],tone:"pine"},
+ {id:"1206",name:"见山",cap:6,gear:["投屏","视频会议"],tone:"sea"},
+ {id:"1302",name:"拾光",cap:8,gear:["投屏","白板","视频会议"],tone:"sand"},
+ {id:"1208",name:"望江",cap:6,gear:["投屏","白板"],tone:"clay"},
+ {id:"1305",name:"远帆",cap:12,gear:["投屏","视频会议","白板"],tone:"sea"}
+],room=id=>rooms.find(r=>r.id===id),floor=r=>r.id.slice(0,2)+"F",locationText=r=>floor(r)+" "+r.id;
+const people=["林夏","陈一帆","苏晴","顾言","李思远","王宁","许安","宋予","季明","沈知遥","张越","温和","余舟"];
+const team=[0,1,2,3], avatar=i=>`<span class="avatar av${i%5}" aria-hidden="true">${people[i][0]}</span>`;
+const standard=()=>({title:"春季会员日方案评审",day:0,a:600,b:660,who:[...team],room:"",color:"pine"});
+const seed=()=>[
+ [-2,540,600,"产品周会","1206","sea"],[-2,630,720,"一月需求排期","1302","pine"],[-2,840,900,"文案走查","","sand"],[-2,960,1020,"部门全员会","1305","sea"],
+ [-1,570,660,"用户访谈","1208","sand"],[-1,780,840,"新版首页走查","1203","sea"],[-1,900,990,"推荐策略讨论","1206","pine"],
+ [0,690,720,"设计碰头会","1206","sea"],[0,810,900,"渠道数据复盘","1302","sea"],[0,960,1020,"一对一沟通","1203","sand"],
+ [1,540,630,"体验评审会","1302","pine"],[1,660,720,"海外组同步","","sea"],[1,870,960,"增长实验复盘","1208","sand"],
+ [2,600,660,"跨组例会","1305","sea"],[2,780,900,"下周版本规划","1206","pine"],[2,990,1050,"本周小结","","sea"]
+].map(([day,a,b,title,rm,color],i)=>({id:"s"+i,day,a,b,title,room:rm,who:team.slice(0,i%3+2),color,other:true}));
+const busySeed=()=>[[0,570,630,"1208"],[0,600,660,"1305"],[0,660,720,"1203"],[0,840,930,"1206"],[0,900,960,"1302"],[1,600,690,"1203"],[1,660,780,"1305"],[2,780,840,"1203"]].map(([day,a,b,room])=>({day,a,b,room}));
+const GRACE=10, OPEN=480,CLOSE=1200;
+let S,serial=0, timer, pending, tx=0;
+function reset(){
+ clearTimeout(pending);clearTimeout(timer);tx++;
+ S={events:seed(),busy:busySeed(),today:0,mins:560,day:0,mode:"week",stage:"form",draft:standard(),focus:"",target:"",view:"",odd:"",floor:"",gear:"",picker:false,prompt:"",fault:"",query:"ready",race:false,filled:false,offline:false,saving:false,confirm:"",play:false,at:"new",extra:false,fullBlock:null};
+}
+const find=id=>S.events.find(e=>e.id===id), current=()=>find(S.view), target=()=>find(S.target);
+const now=day=>S.mins+(S.today-day)*1440;
+const valid=d=>Number.isFinite(d.day)&&d.a>=OPEN&&d.b<=CLOSE&&d.b-d.a>=15&&d.a>=now(d.day);
+const overlaps=(x,y)=>x.day===y.day&&x.a<y.b&&x.b>y.a;
+const occupying=e=>e.room&&!e.released;
+function collision(id,d){
+ const test=e=>e.room===id&&occupying(e)&&(!d.id||e.id!==d.id)&&overlaps(d,e);
+ return [...S.busy,...S.events,...(S.fullBlock?[{...S.fullBlock,room:id}]:[])].filter(test).sort((a,b)=>a.a-b.a)[0];
+}
+function stateOf(e){
+ if(!e.room)return "none";
+ if(e.released)return e.released.auto?"auto":"out";
+ if(now(e.day)>=e.b)return "ended";
+ if(e.signed!=null)return "in";
+ return now(e.day)<e.a?"booked":now(e.day)>=e.a+GRACE-2?"late":"wait";
+}
+function settle(){
+ const out=[];
+ S.events.forEach(e=>{
+  if(e.other||!occupying(e)||e.signed!=null)return;
+  if(now(e.day)>=e.a+GRACE){e.released={auto:true,at:e.a+GRACE};out.push(e)}
+ });return out;
+}
+function statusFor(r,d){
+ if(d.who.length>r.cap)return "small";
+ if(collision(r.id,d))return "busy";
+ return r.id===d.room?"selected":"free";
+}
+const visibleRooms=d=>rooms.filter(r=>(!S.floor||floor(r)===S.floor)&&(!S.gear||r.gear.includes(S.gear)));
+const freeRooms=d=>visibleRooms(d).filter(r=>r.cap>=d.who.length&&!collision(r.id,d));
+function nextSlot(d,which=""){
+ const len=d.b-d.a;
+ if(len<15||len>CLOSE-OPEN)return;
+ for(let delta=0;delta<4;delta++){
+  const day=d.day+delta;
+  for(let a=delta?OPEN:Math.ceil(Math.max(d.a+1,now(day))/15)*15;a+len<=CLOSE;a+=15){
+   const cand={...d,day,a,b:a+len};
+   const free=freeRooms(cand).find(r=>!which||r.id===which);
+   if(free&&!S.events.some(e=>e.id!==d.id&&overlaps(e,cand)))return {...cand,room:free.id};
+  }
+ }
+}
+const ST={
+ free:["可订","circle","ok","整段空闲，座位足够。"],selected:["已选","circle-check","ok","保存成功后才占用。"],busy:["已占用","clock","","只要有重叠就不能选。"],small:["座位不足","users-round","","人数超过座位数。"],
+ booked:["已预订","calendar-check","ok","尚未到签到时间。"],wait:["待签到","scan-line","warn","任一参会人到场签到。"],late:["即将释放","alarm-clock","warn","最后两分钟仍无人签到。"],in:["已签到","circle-check","ok","保留到会议结束。"],auto:["已自动释放","timer-reset","warn","到期无人签到，保留日程。"],out:["已释放","door-open","","组织者主动腾出会议室。"],ended:["已结束","check-check","","预订到期，无法再签到。"],none:["未预订","door-open","","日程没有占用会议室。"],
+ load:["查询中","loader-circle","","正在核对可用时段。"],error:["查询失败","wifi-off","err","无法确认空闲，保留输入。"],empty:["暂无可订会议室","calendar-x","warn","按原时长查找下一时段。"],race:["被抢订","circle-alert","err","保存时已有他人预订。"],saving:["预订中","loader-circle","","提交期间阻止重复保存。"]
+};
+function status(k,label){const [s,i,c]=ST[k];return `<span class="status ${c} ${k}">${ic(i)}${label||s}</span>`}
+/* 俯视座位图按真实容量排布，座椅两侧各一半。 */
+function plan(r){
+ const n=r.cap/2,w=n===2?35:n===3?45:n===4?54:62,h=n===2?21:20;
+ const chairs=list(n,j=>{let x=44-w/2+w*(j+.5)/n;return [-1,1].map(side=>`<g transform="translate(${x} ${31+side*(h/2+5.1)}) scale(1 ${side})"><rect x="-4" y="-3.7" width="8" height="7.5" rx="2.6" fill="var(--chair)"/><path d="M-4 1.4q0 3 2.4 3h3.2q2.4 0 2.4-3" stroke="var(--seat)" stroke-width="1.5" fill="none"/></g>`).join("")}).join("");
+ return `<svg aria-hidden="true" class="plan ${r.tone}" viewBox="0 0 88 62"><rect width="88" height="62" rx="7" fill="var(--wash)"/><path d="M5 41V6H83V56H20" fill="none" stroke="var(--rim)" stroke-width="1.4"/><path d="M5 42V56H19M5 42q14 0 14 14" stroke="var(--rim)" fill="none" stroke-width=".8"/><rect x="4" y="21" width="3" height="18" rx="1" fill="var(--seat)"/><path d="M83 14V47" stroke="var(--chair)" stroke-width="2.8"/>${chairs}<rect x="${44-w/2}" y="${31-h/2}" width="${w}" height="${h}" rx="${n===2?9:5}" fill="var(--desk)" stroke="var(--rim)" stroke-width="1"/><rect x="41" y="29.5" width="6" height="3" rx="1.5" fill="var(--rim)"/><g transform="translate(74 12)"><circle r="4" fill="var(--desk)"/>${list(6,j=>`<ellipse rx="2.3" ry="3.7" cy="-2.7" transform="rotate(${j*60})" fill="var(--plant)" opacity="${.6+j*.06}"/>`).join("")}</g></svg>`;
+}
+function roomRow(k,r=rooms[0],o={}){
+ if(["none","load","error","empty"].includes(k)){
+  return `<div class="blank">${status(k)}${o.reason?`<p>${o.reason}</p>`:""}${k==="error"?btn("retry","重新查询","refresh-cw"):""}${k==="none"&&o.can?btn("edit","添加会议室","plus"):""}${o.follow||""}</div>`;
+ }
+ const pick=["free","selected","busy","small"].includes(k);
+ const act=pick&&(k==="free"||k==="selected"), booked=["booked","wait","late","in","auto","out","ended"].includes(k);
+ const tag=act?"button":"div",d=o.data||{a:600,b:660,day:0,who:team},hint=k==="busy"?span(o.block||{a:570,b:630}):k==="small"?d.who.length+" 人参会":"";
+ let line="",action="";
+ if(booked){
+  const limit=tm(d.a+GRACE),left=Math.max(0,d.a+GRACE-(o.now??now(d.day)));
+  if(k==="booked")line=`${tm(d.a)} 开放签到，${limit} 前无人签到将自动释放。`;
+  if(k==="wait"||k==="late"){
+   line=`请在 ${limit} 前到场签到，还剩 ${left} 分钟。`;action=btn("sign","到场签到","scan-line","pri");
+  }
+  if(k==="in")line=`${people[d.by??0]} 已于 ${tm(d.signed??601)} 到场签到，会议室保留至 ${tm(d.b)}。`;
+  if(k==="auto")line=`${limit} 前无人签到，会议室已释放。日程仍保留。`;
+  if(k==="out")line="组织者已释放会议室，日程仍保留。";
+  if(k==="ended")line=`本次预订已于 ${tm(d.b)} 结束。`;
+ }
+ if(k==="race")line="该时段刚被他人预订。请另选会议室或修改时间。";
+ return `<div class="room-wrap ${k}"><${tag} class="room-line ${act?"pick":""}" ${act?`type="button" data-room="${r.id}" aria-pressed="${k==="selected"}"`:""}>${plan(r)}<span class="room-copy"><span class="room-top"><b>${esc(r.name)}</b><span>${locationText(r)}</span></span><span class="spec"><span>${r.cap} 人</span><span class="items">${r.gear.join(" · ")}</span></span></span><span class="tail">${status(k)}${hint?`<small>${hint}</small>`:""}</span></${tag}>${line?`<div class="room-info"><span>${line}</span>${action}</div>`:""}</div>`;
+}
+function showPeople(o,editable=false){
+ return `<div class="guests">${o.who.map(i=>`<span>${avatar(i)}${people[i]}${i===0&&!editable?'<small>组织者</small>':""}</span>`).join("")}${editable?iconBtn("people",S.picker?"收起参会人":"添加或移除参会人",S.picker?"chevron-up":"plus"):""}</div>`;
+}
+function timeSelect(field,d){
+ const isStart=field==="a",value=d[field],times=list((CLOSE-OPEN)/15+1,i=>OPEN+i*15).filter(t=>isStart?t<CLOSE:t>d.a);
+ if(!times.includes(value))times.push(value);
+ return `<label class="choose"><select data-field="${field}" aria-label="${isStart?"开始":"结束"}时间">${times.sort((a,b)=>a-b).map(t=>`<option value="${t}" ${t===value?"selected":""} ${t<now(d.day)?"disabled":""}>${tm(t)}</option>`).join("")}</select>${ic("chevron-down")}</label>`;
+}
+function dayPick(d){
+ return `<label class="datepick">${dateName(d.day)}${ic("chevron-down")}<input type="date" data-field="day" aria-label="日程日期" min="${iso(S.today)}" value="${iso(d.day)}"></label>`;
+}
+const dropdown=(field,label,choices)=>`<label class="choose filter ${S[field]?"active":""}"><select data-field="${field}" aria-label="${label}">${["",...choices].map(t=>`<option value="${t}" ${S[field]===t?"selected":""}>${t||label}</option>`).join("")}</select>${ic("chevron-down")}</label>`;
+function issue(msg,icon="circle-alert"){return `<div class="warning" role="alert">${ic(icon)}<span>${esc(msg)}</span></div>`}
+function roomList(d){
+ const ok=valid(d),list=visibleRooms(d),n=freeRooms(d).length;
+ const order=["selected","free","busy","small"];
+ list.sort((a,b)=>order.indexOf(statusFor(a,d))-order.indexOf(statusFor(b,d))||a.cap-b.cap);
+ const filter=dropdown("floor","全部楼层",["12F","13F"])+dropdown("gear","全部设备",["投屏","白板","视频会议"]);
+ let content="";
+ if(!ok)content=issue("请选择尚未开始、至少 15 分钟的时段。");
+ else if(S.query==="load")content=roomRow("load");
+ else if(S.query==="error")content=roomRow("error",null,{reason:"无法获取占用记录，已保留填写内容。"});
+ else{
+  const fallback=(!n||S.fault)?nextSlot(d,S.fault?d.room:""):null;
+  const alt=fallback?btn("later",`改到${fallback.day!==d.day?dateName(fallback.day)+" ":" "}${span(fallback)}`,"clock","small"):"";
+  let before="";
+  if(S.fault){
+   before=S.raceRoom?roomRow("race",room(S.raceRoom)):issue(S.fault);
+   if(n&&alt)before+=`<div class="retry-line">${alt}</div>`;
+  }
+  if(!n){
+   const noCap=!list.some(r=>r.cap>=d.who.length);
+   const clear=(S.floor||S.gear)?btn("clear","清除筛选","","small"):"";
+   before+=roomRow("empty",null,{reason:noCap?"请调整参会人数或筛选条件。":"请更换时段，或先创建不含会议室的日程。",follow:`<div class="alternatives">${clear}${alt}</div>`});
+  }
+  const lines=list.filter(r=>r.id!==S.raceRoom);
+  content=before+`<div class="room-list">${lines.map(r=>roomRow(S.saving&&d.room===r.id?"saving":statusFor(r,d),r,{data:d,block:collision(r.id,d)})).join("")}</div>`;
+ }
+ return `<section class="booking"><div class="section-head"><h3>会议室预订</h3>${ok&&S.query==="ready"?`<span class="num">${n} 间可订</span>`:""}<span class="grow"></span>${filter}</div>${content}</section>`;
+}
+function form(){
+ const d=S.draft,edit=!!d.id,err=S.problem;
+ return `<div class="side-head"><h2>${edit?"编辑":"新建"}日程</h2><span class="grow"></span>${iconBtn("close","关闭","x")}</div>
+ <div class="side-body">
+ <label class="subject"><span class="sr">日程标题</span><input id="title" value="${esc(d.title)}" maxlength="90" placeholder="输入日程标题" aria-label="日程标题"></label>
+ ${err?issue(err):""}${d.released&&d.a!==find(d.id)?.a?`<p class="policy">${ic("info")}保存后，日程时间将更新为 ${span(d)}。</p>`:""}
+ <div class="field"><span class="lead" title="日期和时间">${ic("clock")}</span><div class="times">${dayPick(d)}<div class="range">${timeSelect("a",d)}<span class="mut">–</span>${timeSelect("b",d)}</div></div></div>
+ <div class="field"><span class="lead" title="参会人">${ic("users-round")}</span><div class="grow">${showPeople(d,true)}${S.picker?`<div class="chooser"><div class="section-head"><b>参会人（${d.who.length}）</b><span class="grow"></span>${btn("people","完成","","small")}</div><div class="options">${people.map((p,i)=>`<label><input type="checkbox" data-person="${i}" ${d.who.includes(i)?"checked":""} ${!i?"disabled":""}>${p}${!i?"（我）":""}</label>`).join("")}</div></div>`:""}</div></div>
+ ${S.events.some(e=>e.id!==d.id&&overlaps(e,d))?`<div class="collision">${ic("calendar-clock")}与其他日程重叠，可修改时间。</div>`:""}
+ ${roomList(d)}
+ </div>
+ <div class="form-end"><p class="policy">${ic("timer-reset")}<span>开会后 10 分钟内无人到场签到，会议室将自动释放。</span></p>
+ <div class="side-foot">${d.room?btn("remove","移除会议室","","text"):S.fault?btn("remove","不订会议室","","text"):""}<span class="grow"></span>${btn("close","取消")}${btn("save",S.saving?"正在保存…":edit?"保存修改":d.room?"创建并预订":"创建日程",S.saving?"loader-circle":"","pri")}</div></div>`;
+}
+
+function remainder(e){
+ const a=Math.max(now(e.day),e.a);
+ if(!e.released||e.b-a<15)return null;
+ return {a,b:e.b,day:e.day,room:e.room};
+}
+function detail(){
+ const e=current(),st=stateOf(e),original=e.other,finished=now(e.day)>=e.b,active=occupying(e)&&!finished;
+ const manual=!original&&active, released=!!e.released;
+ const windowLeft=remainder(e),taken=windowLeft&&collision(e.room,windowLeft);
+ const section=original?e.room?`<div class="field">${ic("map-pin")}${room(e.room).name}　${locationText(room(e.room))}</div>`:"":`<section class="reservation">
+ <h3>会议室</h3>${roomRow(st,room(e.room),{data:e,can:!finished&&now(e.day)<=e.a})}
+ ${st==="wait"||st==="late"?`<div class="countdown"><div style="width:${Math.max(0,e.a+GRACE-now(e.day))*10}%"></div></div><p class="policy">${ic("users-round")}任一参会人在门口签到即可保留会议室。</p>`:""}
+ ${manual?`<div class="tools">${now(e.day)<e.a?btn("switch","更换会议室","refresh-cw","text"):""}${btn("release","释放会议室","door-open","text")}</div>`:""}
+ ${windowLeft?`<div class="again"><p class="policy">${ic(taken?"lock":"calendar-check")}${esc(room(e.room).name)} ${span(windowLeft)} ${taken?"已被预订，请另选会议室。":"可重新预订。"}</p>${btn("rebook",taken?"另选会议室":now(e.day)>e.a?"预订剩余时段":"重新预订","calendar-plus","pri")}</div>`:released&&!finished?`<p class="policy">剩余时间不足 15 分钟，请另建日程。</p>`:""}
+ </section>`;
+ const confirm=S.confirm?`<div class="confirm"><b>${S.confirm==="delete"?"取消日程":"释放会议室"}</b><p>${S.confirm==="delete"?"此日程将从参会人的日历中移除"+(active?"，会议室也会释放。":"。"):"日程和参会人不变，其他人可立即预订这段时间。"}</p><div class="tools">${btn("back","返回")}${btn("confirm",S.confirm==="delete"?"确认取消日程":"确认释放","","danger")}</div></div>`:"";
+ return `<div class="side-head"><h2>日程详情</h2><span class="grow"></span>${iconBtn("close","关闭","x")}</div>
+ <div class="side-body"><h1 class="event-title">${esc(e.title)}</h1><div class="field"><span class="lead">${ic("clock")}</span><span class="num">${dateName(e.day)}　${span(e)}</span></div>
+ <div class="field"><span class="lead">${ic("users-round")}</span>${showPeople(e)}</div>
+ ${section}${!original&&e.log?.length?`<div class="trail"><h3>变更记录</h3>${e.log.slice().reverse().map(([time,label])=>`<div><time>${time}</time><span>${esc(label)}</span></div>`).join("")}</div>`:""}</div>
+ ${confirm||`<div class="side-foot">${original||finished?btn("close","返回日历"):btn("delete","取消日程","trash-2","text danger")+`<span class="grow"></span>`+(now(e.day)<e.a?btn("edit","编辑日程","pencil"):btn("close","返回日历"))}</div>`}`;
+}
+const isMobile=()=>matchMedia("(max-width: 760px)").matches;
+function calendarEvent(e,draft,compact,idx=0,count=1){
+ const released=e.released, selected=e.id&&e.id===S.view&&!draft, size=e.b-e.a;
+ const state=draft?"编辑中":released?"会议室已释放":e.room?room(e.room).name:"";
+ const statusIcon=draft?"pencil":released?"door-open":"map-pin";
+ const meta=state?`<small>${ic(statusIcon)}${state}</small>`:"";
+ return `<button type="button" class="event ${e.color||"pine"} ${draft?"draft":""} ${selected?"emphasis":""} ${size<40?"short":""}" style="--at:${(e.a-OPEN)/60};--span:${size/60};--idx:${idx};--total:${count}" ${draft?'data-act="resume"':`data-event="${e.id}"`} title="${esc(e.title)}　${span(e)} ${state}"><b>${esc(e.title||"新日程")}</b><span>${span(e)}</span>${meta}</button>`;
+}
+function plot(day){
+ let data=S.events.filter(e=>e.day===day&&e.id!==S.draft?.id);
+ if(S.draft&&S.draft.day===day)data.push(S.draft);
+ data.sort((a,b)=>a.a-b.a);
+ const groups=[];
+ for(const item of data){
+  let group=groups.at(-1);
+  if(!group||group.end<=item.a){group={end:0,lanes:[]};groups.push(group)}
+  group.end=Math.max(group.end,item.b);
+  let z=group.lanes.find(l=>l.at(-1).b<=item.a);
+  if(!z)group.lanes.push(z=[]);z.push(item);
+ }
+ return groups.map(g=>g.lanes.map((l,i)=>l.map(e=>calendarEvent(e,e===S.draft,false,i,g.lanes.length)).join("")).join("")).join("");
+}
+function calendar(){
+ const narrow=isMobile(),single=S.mode==="day"||narrow||week(S.day)>4;
+ const dates=single?[S.day]:list(5,i=>S.day-week(S.day)+i);
+ const head=dates.map(k=>`<button data-day="${k}" class="day-head ${k===S.today?"today":""}"><span>${weekday(k)}</span><b>${dt(k).getUTCDate()}</b></button>`).join("");
+ const count=(CLOSE-OPEN)/60;
+ const ticks=list(count,i=>`<div class="hour"><span>${tm(OPEN+i*60)}</span></div>`).join("");
+ const days=dates.map(day=>`<div class="day-col ${day===S.today?"today":""}">${list(count*2,i=>{let at=OPEN+i*30;return `<button class="slot" data-slot="${day},${at}" aria-label="${dateName(day)} ${tm(at)} 新建日程" ${at<now(day)?"disabled":""}></button>`}).join("")}${plot(day)}${day===S.today&&S.mins>=OPEN&&S.mins<CLOSE?`<div class="now-line" style="--at:${(S.mins-OPEN)/60}"></div>`:""}</div>`).join("");
+ return `<div class="calendar ${single?"single":""}" style="--days:${dates.length}"><div class="dates"><div class="zone">GMT+8</div>${head}</div><div class="scroll"><div class="grid"><div class="hours">${ticks}</div>${days}</div></div></div>`;
+}
+function trial(){
+ const open=S.stage!=="closed",d=dt(S.day);
+ const before=document.querySelector(".side-body")?.scrollTop||0,prev=document.querySelector(".scroll")?.scrollTop;
+ const key=[S.day,S.mode,S.stage==="form"?S.draft.a:current()?.a].join("/");
+ const step=S.stage==="form"?S.draft:current();
+ const header=`<header class="topbar"><div class="brand"><div class="cal-mark">${dt(S.today).getUTCDate()}</div><b>工作日历</b></div>
+ <div class="cal-controls">${btn("today","今天")}${iconBtn("prev","上一页","chevron-left")}${iconBtn("next","下一页","chevron-right")}<h1>${d.getUTCFullYear()}年${d.getUTCMonth()+1}月</h1></div>
+ <div class="grow"></div><span class="clock">${ic("clock")}${tm(S.mins)}</span>
+ <div class="view-mode">${["day","week"].map((k,i)=>`<button data-mode="${k}" class="${S.mode===k?"on":""}">${["日","工作周"][i]}</button>`).join("")}</div>
+ ${S.stage==="form"?"":btn("new","新建日程","plus","pri")}<span class="identity">${avatar(0)}林夏</span></header>`;
+ $("app").className="app"+(open?" opened":"");
+ $("app").innerHTML=header+`<div class="workspace"><main class="main">${calendar()}</main>${open?`<aside class="side" aria-label="日程面板" ${S.saving?"inert":""}>${S.stage==="form"?form():detail()}</aside>`:""}</div>`;
+ const box=document.querySelector(".scroll"),body=document.querySelector(".side-body");
+ if(box&&box.clientHeight){
+  const hour=document.querySelector(".hour").getBoundingClientRect().height;
+  box.scrollTop=key===trial.key&&prev!=null?prev:Math.max(hour*.75,((step?.a||S.mins)-OPEN)/60*hour-box.clientHeight*.31);
+  if(step?.a<OPEN+60)box.scrollTop=0;trial.key=key;
+ }
+ if(body)body.scrollTop=S.scroll==="top"?0:before;
+ if(S.scroll==="room")document.querySelector(".booking")?.scrollIntoView({block:"start"});
+ S.scroll="";
+}
+function log(e,txt,at=S.mins){(e.log??=[]).push([tm(at),txt])}
+function stopTime(){clearTimeout(timer);S.play=false}
+function recordTimeout(){
+ const done=settle();
+ done.forEach(e=>log(e,room(e.room).name+"无人签到，自动释放",e.a+GRACE));
+ if(done.length){S.confirm="";notify("无人签到，会议室已释放。日程仍保留。")}
+}
+function advance(t){
+ const e=target();if(!e)return;stopTime();
+ S.today=e.day;S.mins=e.a+t;
+ if(t<GRACE){
+  if(e.released?.auto||e.signed!=null&&(t===0||e.signed>S.mins)){
+   S.busy=S.busy.filter(x=>x.from!==e.id);
+   delete e.released;delete e.signed;delete e.by;e.log=e.history?.slice()||[];
+  }
+ }
+ recordTimeout();S.at=t>=e.b-e.a?"end":t>=GRACE?"result":t>=9?"late":"start";
+ if(S.mins<e.a+GRACE&&occupying(e)&&e.signed==null){S.play=true;tick()}
+}
+function tick(){
+ clearTimeout(timer);
+ if(!S.play||tab!=="demo"||document.hidden)return;
+ timer=setTimeout(()=>{
+  const e=target();if(!e||!S.play)return;
+  S.mins++;recordTimeout();
+  if(S.mins>=e.a+GRACE){S.at="result";stopTime()}else if(S.mins>=e.a+9)S.at="late";
+  render(true);if(S.play)tick()
+ },4500);
+}
+function removeDraft(){
+ clearTimeout(pending);tx++;S.draft=null;S.prompt="";S.confirm="";S.picker=false;S.scroll="top";S.problem="";S.fault="";S.raceRoom="";S.query="ready";S.gear="";S.floor="";S.saving=false;
+}
+function show(e){
+ removeDraft();S.stage="detail";S.view=e.id;S.day=e.day;
+ if(!e.other&&occupying(e)&&now(e.day)<e.b&&S.target!==e.id){stopTime();S.target=e.id;S.at="new"}
+}
+function closePane(){const id=S.draft?.id;removeDraft();if(id&&find(id))show(find(id));else{S.view="";S.stage="closed"}}
+function openDraft(o){
+ stopTime();removeDraft();S.dirty=false;S.prompt="";S.stage="form";S.view="";S.draft=o;S.day=o.day;S.at="new";if(S.offline)S.query="error";
+}
+function startDraft(day,a){
+ const min=Math.max(OPEN,Math.ceil(now(day)/15)*15);
+ if(min>CLOSE-15){day=S.today+1;a=600}else a=Math.max(min,a??600);
+ openDraft({...standard(),title:"",day,a,b:Math.min(a+60,CLOSE),who:[0]});
+}
+function holdDraft(action){
+ if(S.stage==="form"&&S.dirty){S.intent=action;S.prompt="discard";return true}
+ return false;
+}
+function newSelection(d){
+ S.problem="";S.fault="";S.raceRoom="";
+ if(!d.room)return;
+ const r=room(d.room);
+ if(!visibleRooms(d).includes(r))S.fault="原会议室不符合筛选条件。请改选，或移除会议室。";
+ else if(r.cap<d.who.length)S.fault="原会议室座位不足。请改选，或移除会议室。";
+ else if(collision(d.room,d))S.fault=r.name+"在该时段已被占用。请改选，或移除会议室。";
+}
+function query(){
+ if(S.fullBlock&&!overlaps(S.fullBlock,S.draft)){S.filled=false;S.fullBlock=null}
+ clearTimeout(pending);const id=++tx;
+ S.query="load";S.dirty=true;render(true);
+ pending=setTimeout(()=>{if(tx!==id||!S.draft)return;S.query=S.offline?"error":"ready";newSelection(S.draft);if(tab==="demo")render(true)},330);
+}
+function notify(text){
+ $("toast").textContent=text;$("toast").hidden=false;
+ clearTimeout(notify.timeout);notify.timeout=setTimeout(()=>$("toast").hidden=true,2600)
+}
+function save(){
+ const d=S.draft;
+ if(S.saving||!d)return;
+ if(!d.title.trim()){S.problem="请输入日程标题。";S.scroll="top";render(true);$("title").focus();return}
+ if(!valid(d)){S.scroll="room";return render(true)}
+ if(d.room&&(S.query!=="ready"||S.offline)){notify(S.query==="load"?"正在查询会议室。":"请重新查询，或移除会议室。");return}
+ if(S.fault){S.scroll="room";render(true);notify("请改选会议室，或选择不订会议室。");return}
+ S.saving=true;const id=++tx;render(true);
+ pending=setTimeout(()=>{
+  if(tx!==id||S.draft!==d)return;
+  S.saving=false;
+  const old=find(d.id);
+  if(d.room&&S.race&&!(old?.room===d.room&&overlaps(old,d))){
+   S.race=false;S.busy.push({room:d.room,day:d.day,a:d.a,b:d.b});
+  }
+  if(d.room&&(collision(d.room,d)||S.offline||S.fullBlock&&overlaps(d,S.fullBlock))){
+   S.scroll="room";
+   if(S.offline)S.query="error";
+   else{S.fault="会议室已被占用";S.raceRoom=d.room}
+   return render(true)
+  }
+  newSelection(d);if(S.fault||!valid(d))return render(true);
+  const event={...d,title:d.title.trim(),id:d.id||"e"+(++serial),who:[...d.who],log:old?.log?.slice()||[]};
+  delete event.signed;delete event.released;delete event.by;
+  const booked=event.room;
+  log(event,(old?"更新日程":"创建日程")+(booked?"，预订"+room(booked).name+" "+span(event):old?.room?"，移除会议室":""));
+  event.history=event.log.slice();
+  if(old)S.events[S.events.indexOf(old)]=event;else S.events.push(event);
+  S.target=booked?event.id:"";S.at="new";S.filled=false;S.offline=false;S.race=false;S.fullBlock=null;S.dirty=false;show(event);
+  if(booked&&S.mins===event.a&&S.today===event.day)advance(0);
+  render();notify((old?"日程已更新":"日程已创建")+(booked?"，"+room(booked).name+"已预订。":"。"));
+ },480)
+}
+function demoEvent(){
+ const e={...standard(),id:"example"+(++serial),room:"1203",log:[["09:20","创建日程，预订听松 10:00 – 11:00"]]};e.history=e.log.slice();
+ S.events.push(e);S.target=e.id;return e;
+}
+function jump(k){
+ $("toast").hidden=true;
+ if(k==="new"){reset();return render()}
+ let e=target();
+ if(!e||e.released&&!e.released.auto||!e.room){reset();e=demoEvent()}
+ show(e);advance(k==="start"?0:k==="late"?9:k==="end"?e.b-e.a:10);render()
+}
+reset();
+
+
+/* 说明视图只读示例，不改试用中的预订。 */
+const sample={...standard(),room:"1203",id:"sample"},diagram=(k,r=rooms[0],args={})=>roomRow(k,r,{data:sample,now:k==="late"?609:k==="auto"?610:600,can:true,...args});
+function area(){return `<h1>填写一次时间和参会人，就能在日程里选房</h1>
+<p class="d-lead">示例为 1 月 6 日 10:00 至 11:00 的春季会员日方案评审，含组织者共 4 人。公司日历是模拟外壳，会议室信息和占用记录均为合成数据。</p>
+${tbl(["模块","放什么","怎么出现","为什么"],[
+["工作周","已有日程、当前时间、斜纹草稿","点「新建日程」或未来的空格。草稿跟随日期和时间移动。","选房前能看到自己的其他安排。"],
+["日程内容","标题、日期、起止时间、参会人","试用预填一条示例。自己新建时只带入组织者，点加号增减同事。","人数直接用于检查座位，不必再填一次。"],
+["会议室预订","房间、楼层、座位和设备","时间确定后自动查询。可订的按容量从小到大排，已选的置顶。","先看到够用的房间，保留大会议室给人多的团队。"],
+["筛选","楼层和设备","在本次编辑中生效，改条件后重查。","缩小范围，不改变办公室的真实占用。"],
+["提交","创建日程或创建并预订","选房后按钮改名。仅提交成功才确认预订。","不需要会议室的日程照常创建。"],
+["窄屏","日视图与全宽编辑页","点关闭回日历，底部保留提交操作。","手机上仍能改时间、改人数和选房。"]
+])}
+<h2>有空房时只多点一次</h2>${flow([["选时间","周三 10:00 至 11:00"],["点听松","12 楼 1203 室，可坐 4 人"],["创建并预订","核对整段占用，一起保存"],["查看详情","日历显示地点和签到截止时间"]])}
+<h1>3 间可订，指的是整个小时都能用</h1>
+${tbl(["数字","是什么","为什么放","什么时候有"],[
+["3 间可订","5 间中，望江和远帆有时间冲突。","确认有没有备选。","每次查询成功后，按筛选条件重算。"],
+["4 人","听松有 4 个座位，林夏也占 1 个。","避免漏算组织者。","来自示例房间资料和当前名单。"],
+["09:30 – 10:30","望江已有预订，与本次重叠 30 分钟。","解释不能选的原因。","出现冲突时显示相交的占用记录。"],
+["10 分钟","从会议开始到释放的宽限时间，暂定值。","给参会人留出到场时间。","选房前提示，保存后换算成具体时刻。"]
+])}
+<h2>没有结果和没有查到分开处理</h2><div class="d-k3">${it("查空闲","结果回来前不能确认预订。",diagram("load"))}${it("时段已满","保留时长，向后找空位。",roomRow("empty",null,{follow:btn("later","改到 12:00 – 13:00","clock","small")}))}${it("查询失败","原日程不动，恢复后重查。",diagram("error"))}</div>
+<h1>可订、已选、已预订，只有最后一种占房</h1>
+${tbl(["","可订","已选","已预订"],[["何时出现","刚查到有空位","点击会议室行","保存时再次确认成功"],["谁能看见","所有查询者","当前编辑者","参会人看到地点，其他人只看到占用"],["下一步","选一间","提交或取消选择","签到、换房或主动释放"]])}
+<h2>提交时被抢订，改选后再保存</h2>
+<div class="d-k2">${it("原房间不可用","保留标题、时间和参会人。",diagram("race"))}${it("换成见山","改选前不创建空日程。",diagram("selected",rooms[1]))}</div>
+<h1>优先减少跨系统操作，再看空置时间</h1><p class="d-lead">没有真实数据，以下判断都来自需求描述，上线前要逐条验证。</p>
+${tbl(["我们认为","从哪看出来的","怎么验证"],[["换系统订房最费时间","需求提到建完日程还要切到另一个系统","记录从建日程到订好会议室用了几分钟"],["重订要当场拦住","需求提到经常有重订","数同一间会议室时间重叠的预订有几笔"],["订了不来要还给别人","需求提到有人订了不用","比对预订和签到，再问没签到的人是不是忘了签"]])}
+<p class="d-note">上线验证可取同一办公区试用前后各两周，比较每次成功预订所需时间、同房重叠笔数和无人签到后再次被订的分钟数。另向参会人核实误释放，不能把未签到直接当成无人到场。</p>
+<h1>这次没有增加独立订房入口</h1>
+${tbl(["没有放的","原因"],[["独立订房系统","避免重新填写日程信息，选房从日程进入。"],["个人释放设置","统一采用 10 分钟假设，避免不同参会人面对不同截止时间。"],["自动换房与排队","新地点需要组织者确认，不能暗中替换。"],["其他团队的会名","判断空闲只需要知道被占用的时间。"],["周期会议、跨日和审批","本次只演示 08:00 至 20:00 之间的单次日程，最短 15 分钟。"]])}`}
+function detailPage(){return `<h1>任一参会人到场签到，就保留会议室</h1><p class="d-lead">签到用来推断是否到场。试用中的「到场签到」模拟林夏在门口扫码，也可以点「模拟同事签到」由另一位参会人先签。正式接入要能验证人在现场，远程点开邀请不能算到场。</p>
+${tbl(["模块","放什么","怎么出现","为什么"],[
+["日程详情","标题、时间、参会人和会议室","保存后打开，点日历中的日程可再进入。","地点和会议内容一起查。"],
+["到场签到","截止时间、剩余分钟数和签到按钮","从开始时间到截止前可操作，最后 2 分钟警示。","迟到的人有补救时间，已签到不再重复提示。"],
+["释放会议室","确认释放，日程保留","组织者可在到期前主动操作。","临时改线上，房间可以立即让给别人。"],
+["取消日程","二次确认","组织者点击取消日程时出现。","同时撤掉未结束的预订，避免空占。"],
+["变更记录","时间、动作与房间","每次成功变更追加一条。","解释为什么原地点不再有效。"]
+])}
+<h2>同一场评审在 10:10 有两种结果</h2>
+<div class="d-k2">${it("10:01 有人签到","保留至 11:00。",diagram("in"))}${it("10:10 仍无人签到","其他人可以预订剩余 50 分钟。",diagram("auto"))}</div>
+<h1>只释放会议室，开会时间和名单都保留</h1>
+${tbl(["","主动释放","无人签到","取消日程"],[["触发","组织者确认","系统到点复核","组织者确认"],["房间","立即可订","从截止时刻重新可订","立即可订"],["日程","保留","保留并标明释放原因","移除"],["下一步","可重新选房","重新查房，改订剩余时段时同步修改日程时间","重新创建"]])}
+<h2>从释放到重新使用</h2>${flow([["10:00","开放签到"],["10:08","详情强调即将释放"],["10:10","没有有效签到，腾出听松"],["10:10 – 11:00","点「模拟同事订走空档」，再尝试重新预订，原房间不可选。"]])}
+<h2>倒计时从哪来</h2>${tbl(["数字","是什么","为什么放","什么时候有"],[["10:10","开始时间加 10 分钟","截止前才接受签到。","一经预订即可计算。"],["剩 1 分钟","10:10 减去模拟时间 10:09","说明还来不来得及。","未签到并且会议已开始。"],["50 分钟","11:00 减去 10:10","演示可被重新利用的时间。","只有无人签到且该时段仍空闲时才可重新订。"]])}
+<h1>选择 10 分钟的依据是待验证的假设</h1><p class="d-lead">以 60 分钟会议全员缺席为例，下面只拆分这一小时，不代表实际利用率。按假定规则计算，没有抽样误差。试用可从顶部直接跳时，倒计时每 4.5 秒前进 1 分钟。</p>
+${tbl(["时段","会议室","怎么算的"],[["10:00 – 10:10","留给组织者","宽限 10 分钟，避免刚开始就释放"],["10:10 – 11:00","其他人可以预订","60 分钟减去 10 分钟，剩 50 分钟，能不能被订走取决于实际需求"]])}
+<p class="d-note">建议先记录两周首个有效签到时间，再核对未扫码但确实在用的情况。若误释放影响正常会议，应调整宽限时间或接入门口设备。</p>
+<h2>没有放的</h2>${tbl(["内容","原因"],[["人脸或摄像头识别","演示只依赖一次可核验的到场信号。"],["全员考勤","只需要知道有没有人在用房。"],["线上提醒轰炸","详情显示剩余时间，签到后停止倒计时。"]])}`}
+function card(){
+ const r={...rooms[{s:0,m:1,l:4}[K.size]],name:K.len==="l"?"听松 · 国际业务联合评审会议室":rooms[{s:0,m:1,l:4}[K.size]].name};
+ if(K.gear==="basic")r.gear=["投屏"];
+ const testData={...sample,who:K.st==="small"?people.map((_,i)=>i):team};
+ const bare=["none","error","load","empty"].includes(K.st);
+ return `<h1>调一间会议室，查看不同状态</h1>
+ <div class="d-tune">${ctl([["状态",segs("st",Object.entries(ST).map(([k,v])=>[k,v[0]]),K.st)],["房名",segs("len",[["s","短"],["l","长"]],K.len)],["房间",segs("size",[["s","听松 4 人"],["m","见山 6 人"],["l","远帆 12 人"]],K.size)],["设备",segs("gear",[["basic","只投屏"],["all","多种设备"]],K.gear)],["宽度",segs("w",[["pc","电脑"],["ph","手机"]],K.w)]])}
+ <div class="d-stage ${K.w==="ph"?"ph":""}"><div inert>${diagram(K.st,r,{data:testData})}${bare?'<p class="d-note">此时没有具体房间，名称、座位和设备不显示。</p>':""}</div></div></div>
+ <h1>点一次选中，再点一次取消选择</h1><p class="d-lead">选中时不会占房。只有点「创建并预订」并保存成功，其他人才能看到该时段已占用。</p>
+ <div class="d-k3">${it("未点","可选",diagram("free"))}${it("点第一次","提交时会再次核对。",diagram("selected"))}${it("再点一次","恢复为不订会议室。",diagram("free"))}</div>
+ <h2>同一间房在三个位置</h2><div class="d-k3">${it("新建日程","显示设备和容量。",diagram("selected"))}${it("工作周","保留会议名、时间和地点。",calendarEvent(sample,false,false))}${it("日程详情","开会后显示签到动作。",diagram("wait"))}</div>
+ <h1>全部 ${Object.keys(ST).length} 种状态</h1>
+ ${[["选房与提交",["free","selected","busy","small","race","saving"]],["预订与使用",["booked","wait","late","in","auto","out","ended","none"]],["还不能选房",["load","error","empty"]]].map(([label,keys])=>`<h2>${label}</h2><div class="d-k3">${keys.map(k=>it(ST[k][0],ST[k][3],diagram(k,rooms[0],k==="small"?{data:{...sample,who:[0,1,2,3,4]}}:{}))).join("")}</div>`).join("")}
+ <h1>空间不足时优先保留房号、座位和状态</h1><p class="d-lead">先缩小座位图，较长的设备列表和房名显示省略号。窄到 311 像素时收起设备，267 像素及以下收起座位图。签到提示和按钮可以换行。</p>
+ <div class="d-drag"><label><span>可用宽度</span><input type="range" min="245" max="550" value="${KW}" data-kw aria-label="可用宽度"><b class="num" id="kwn">${KW} px</b></label><div id="kwb" style="width:${KW}px" inert>${diagram("free")}${diagram("busy",{...rooms[2],name:"听松 · 国际业务联合评审会议室"})}${diagram("late")}</div></div>
+ <h1>从 4 人变成 5 人时，原预订先保留</h1>
+ <div class="d-k2">${it("修改前","听松已订。",diagram("booked"))}${it("新增参会人","先选更大的房间，保存成功再释放听松。",diagram("small",rooms[0],{data:{...sample,who:[0,1,2,3,4]}}))}</div>
+ <h2>没设备要求、普通会议和多人会议</h2>
+ <div class="d-k3">${it("未选房间","日程可单独存在。",diagram("none"))}${it("4 人","投屏和白板。",diagram("free"))}${it("12 人","显示更多设备。",diagram("free",rooms[4]))}</div>
+ <h1>用户填写日程，程序判断能否预订</h1>
+ ${tbl(["情况","问题或说明","按钮","点了以后"],[
+ ["选房","日程标题和参会人由组织者填写，房号和设备来自房间资料。","程序显示可订或已选。","更新草稿，不锁房。"],
+ ["已被占用","程序根据重叠时段显示时间。","不可选择。","可改时间或选别的房间。"],
+ ["抢订失败","程序在提交时重新核对占用。","改选或不订会议室。","保留填写内容，重新提交。"],
+ ["等待签到","程序计算截止时间。","到场签到。","记录首位到场参会人。"],
+ ["到期释放","程序写明原因和时间。","预订剩余时段。","重新检查空闲，不能直接恢复。"]
+ ])}
+ <h2>零件</h2><div class="d-parts">${part("房间示意",rooms.slice(0,3).map(r=>lb(plan(r),r.cap+" 人")).join(""))}${part("选房状态",["free","selected","busy","small","race"].map(k=>status(k)).join(""))}${part("预订状态",["booked","wait","late","in","auto","out","ended","none"].map(k=>status(k)).join(""))}${part("查询和提交",["load","empty","error","saving"].map(k=>status(k)).join(""))}${part("操作",btn("save","创建并预订","","pri")+btn("sign","到场签到","scan-line")+btn("release","释放会议室","door-open","text"))}</div>`
+}
+const ZONES=[["组织者要做的",170],["工作日历",215],["预订记录",225],["到场与到期",195]];
+const NODES={you:[0,"组织者","林夏"],cal:[1,"日程编辑","时间、名单、地点"],view:[1,"日程详情","展示确认结果"],room:[2,"会议室预订","听松 10:00 – 11:00"],free:[2,"空闲时段","按房间和日期查询"],scan:[3,"门口扫码","任一参会人"],timer:[3,"到期检查","10:10 核对签到"]};
+const pick=["you-cal","创建春季会员日评审，点选听松并提交。","me","cal:提交预订","saveEvent",1],
+ verify=["cal-room","重新核对整段占用，再一起保存日程和预订。","p","room:已预订","saveEvent",1],
+ showStep=["room-view","详情显示听松、房号和签到截止时间。","p","view:待签到"],
+ result=["timer-room","10:10 仍未收到有效签到，释放剩余时段。","p","room:已自动释放","expire",1];
+const CASES={
+ book:["到场签到",[pick,verify,showStep,["scan-room","任一参会人在门口签到，登记首个到场时间。","","room:已签到","checkIn",1],["timer-room","10:10 复核已签到，保留预订到 11:00。","p","room:保留至 11 点","expire",1]]],
+ conflict:["同时抢订",[pick,["cal-room","另一人先订成功，当前提交不写入。","p","room:他人已占用","saveEvent",1],["free-cal","刷新可订房间，原表单内容保留。","p","cal:见山可订","availability",1],["you-cal","改选见山，再次提交。","me","cal:改选见山"],["cal-room","确认时段仍空闲，保存日程和新房间。","p","room:见山已预订","saveEvent",1]]],
+ full:["没有空房",[["you-cal","选择周三 10:00 至 11:00。","me","cal:4 人参会"],["cal-free","发现所有符合人数的房间都被占用。","p","free:没有空房","availability",1],["free-cal","按一小时的时长向后找，跳过其他日程。","p","cal:建议下一个时段"],["you-cal","接受建议，或创建不占房的日程。","me","cal:确认新时段"],verify]],
+ move:["中途改期",[["you-cal","把会议移到下午，保留原来的参会人。","me","cal:编辑日程"],["cal-free","先查新时段，原来的听松仍然保留。","p","free:确认新时段","availability",1],["you-cal","确认新时间和房间，保存修改。","me","cal:保存修改"],["cal-room","新预订成功时一并撤销原占用。","p","room:预订已更新","saveEvent",1],["room-view","日历只保留修改后的这一场会议。","p","view:时间已改"]]],
+ miss:["无人签到",[pick,verify,showStep,["room-timer","开会后等待 10 分钟，期间没有到场记录。","p","timer:等待截止"],result,["room-free","听松从 10:10 起可再次预订。","p","free:剩余 50 分钟"],["room-view","保留日程，标明原会议室已经释放。","p","view:会议室已释放"]]],
+ cancel:["主动释放",[["you-view","在日程详情里选择释放会议室并确认。","me","view:释放听松"],["view-room","撤掉占用，保留会议时间和名单。","p","room:已释放","release",1],["room-free","其他人查询时可以看到空出的时段。","p","free:可重新预订"]]],
+ error:["查询失败",[["you-cal","填写日程时间和参会人。","me","cal:等待查询"],["cal-free","查询中断，不能把未知状态当成空闲。","p","free:查询失败","availability",1],["free-cal","保留输入并显示重试操作。","p","cal:重新查询"],["you-cal","查看连接后重新查询。","me","cal:重试"],["free-cal","查询成功，显示空闲的会议室。","p","cal:已更新","availability",1]]]
+};
+const place=(()=>{const P={},H=332;let x=4;const Z=ZONES.map(([t,w])=>{const z={t,x,w};x+=w+74;return z});ZONES.forEach((_,i)=>{const l=Object.keys(NODES).filter(k=>NODES[k][0]===i),g=(H-60)/l.length;l.forEach((k,j)=>{P[k]={x:Z[i].x+18,y:54+g*j+g/2-36,w:Z[i].w-36,h:72}})});return{P,Z,W:x-70,H}})();
+function edge(a,b){const{P}=place,A=P[a],B=P[b],r=A.x<B.x,o=r?-11:11;if(Math.abs(A.x-B.x)<5){const d=A.y<B.y;return`M${A.x+A.w/2+(d?-10:10)} ${d?A.y+A.h:A.y}V${d?B.y-3:B.y+B.h+3}`}const x1=r?A.x+A.w:A.x,x2=r?B.x-3:B.x+B.w+3,y1=A.y+A.h/2+o,y2=B.y+B.h/2+o,m=(x1+x2)/2;return`M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}`}
+function st(){const[,L]=CASES[CASE],s=Math.min(SI,L.length-1),c=L[s],[f,t]=c[0].split("-"),me=L.filter(x=>x[2]==="me").length,ps=[...new Set(L.map(y=>y[0]))],[sk,sv]=(c[3]||":").split(":"),{P,Z,W,H}=place;
+ return`<h1>只有整段空闲，日历才会确认预订</h1><div class="d-cases"><span class="mut">选一种情况</span>${Object.entries(CASES).map(([k,v])=>`<button data-case="${k}" class="${k===CASE?"on":""}">${v[0]}</button>`).join("")}</div>
+<div class="d-now ${c[2]}"><button class="btn" data-play>${ic(PLAY?"pause":"play")}${PLAY?"暂停":"播放"}</button><b class="num">${s+1} / ${L.length}</b><span>${c[1]}</span>${c[4]?api(c[4],c[5]):""}</div>
+<div class="d-svgw d-graph"><svg class="d-map" viewBox="0 0 ${W+4} ${H+4}"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 .5L7 4L0 7.5z" fill="context-stroke"/></marker></defs>
+${Z.map(z=>`<rect class="d-zn" x="${z.x}" y="4" width="${z.w}" height="${H-4}" rx="16"/><text x="${z.x+z.w/2}" y="32" text-anchor="middle" class="d-zt">${z.t}</text>`).join("")}${ps.map(k=>`<path class="d-eg" d="${edge(...k.split("-"))}"/>`).join("")}
+${Object.entries(NODES).map(([k,[,n,d]])=>{const b=P[k],x=b.x+b.w/2,e=k===sk?sv:d;return`<g class="${k===f||k===t?"d-act":""}"><rect class="d-bx" x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" rx="12"/><text x="${x}" y="${b.y+(e?32:42)}" text-anchor="middle" class="n">${n}</text>${e?`<text x="${x}" y="${b.y+52}" text-anchor="middle" class="s">${e}</text>`:""}</g>`}).join("")}
+<path class="d-eg d-cur ${c[2]}" d="${edge(f,t)}" marker-end="url(#ah)"/><circle r="5" class="d-dot ${c[2]}"><animateMotion dur=".9s" path="${edge(f,t)}" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .2 1"/></circle>
+<text x="${Z[0].x+Z[0].w/2}" y="${H-44}" text-anchor="middle" class="s">这种情况里你</text><text x="${Z[0].x+Z[0].w/2}" y="${H-20}" text-anchor="middle" class="n">要操作 ${me} 次</text></svg></div>
+<ol class="d-steps">${L.map((x,i)=>`<li class="${i===s?"on":""} ${x[2]}"><button data-si="${i}"><b class="num">${i+1}</b><span>${x[1]} ${x[4]?api(x[4],x[5]):""}</span></button></li>`).join("")}</ol>
+<div class="d-mini"><b>${NODES[f][1]}</b><svg viewBox="0 0 52 22"><path d="M1 11H49m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-dasharray="${c[2]==="p"?"4 3":"none"}"/><circle cy="11" r="3" fill="currentColor"><animate attributeName="cx" values="2;47" dur=".9s" fill="freeze"/></circle></svg><b>${NODES[t][1]}</b></div>
+<div class="d-legend"><span><i class="me"></i>组织者操作</span><span><i class="p"></i>程序处理</span><span><i></i>其他参会人操作</span><span>${api("拟新增",1)}接口均为方案示意</span></div>
+<h2>保存和释放都要以最新记录为准</h2>${tbl(["做法","好处","要补什么"],[["提交时再检查","两人看到同一间空房时只确认一笔。","正式系统要让所有入口共用同一套占用记录。"],["换房成功才退原房","改期失败后仍有原来的房间。","要能把日程和新旧占用一次保存。"],["到期复核","已签到的人不被误释放。","正式系统需要现场验证和独立运行的到期任务。"]])}
+<h2>和现有流程逐条对照</h2><p class="d-lead">来源为本次需求描述，未接触现网日历或订房系统。原系统的签到能力未知。</p>${vs(["当前描述","本方案"],[["创建日程","在公司日历发起","仍在公司日历发起","same"],["会议室","切到另一个系统","在日程里按时段选房","diff"],["冲突","经常有重订情况","同房重叠的提交只接受一笔","diff"],["无人到场","存在订了不用的情况","到期复核签到，释放剩余时段","more"]])}`}
+function sq(){
+ const cols=[["组织者","林夏"],["工作日历","日程与地点"],["会议室","占用记录"],["现场","参会人"],["定时检查","到期复核"]],X=[232,405,581,767,932],H=49,R=[
+ {ph:"09:20 创建",d:"组织者操作"},{f:0,t:1,l:"选择听松并提交",k:"me"},{f:1,t:2,l:"检查整段占用",k:"p",n:"saveEvent"},
+ ...(OPT.fix?[{f:2,t:1,l:"冲突，保留输入",k:"p"},{f:0,t:1,l:"改选见山再提交",k:"me"},{f:1,t:2,l:"再查一次",k:"p",n:"saveEvent"}]:[]),
+ {f:2,t:1,l:"日程和房间一起保存",k:"p"},{ph:"10:00 开始",d:"等待 10 分钟"},{f:1,t:3,l:"开放现场签到",k:"p"},
+ ...(OPT.miss?[]:[{f:3,t:2,l:"10:01 首人签到",n:"checkIn"}]),
+ {ph:"10:10 截止",d:"自动复核"},{f:4,t:2,l:"检查首个签到时间",k:"p",n:"expire"},{f:2,t:1,l:OPT.miss?"释放并保留日程":"保留至会议结束",k:"p"},
+ ...(OPT.miss?[{f:1,t:0,l:"地点失效提示",k:"p"}]:[{ph:"11:00 结束",d:"无需手动操作"},{f:2,t:1,l:"占用自然结束",k:"p"}])];
+ let y=66,o="";R.forEach((r,i)=>{if(r.ph){y+=i?26:0;o+=`<line x1="0" x2="1000" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="0" y="${y+28}" class="n">${r.ph}</text><text x="0" y="${y+47}" class="s">${r.d}</text>`;return}y+=H;const s=r.t>r.f?1:-1,a=X[r.f]+s,b=X[r.t]-s*2,c=r.k==="me"?"var(--pri)":r.k==="p"?"var(--mut)":"var(--fg)";o+=`<g class="d-step"><rect class="d-hit" x="${Math.min(a,b)}" y="${y-25}" width="${Math.abs(b-a)}" height="${H-4}" rx="6"/><line x1="${a}" x2="${b-s*7}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="1.5" ${r.k==="p"?'stroke-dasharray="5 4"':""}/><path d="M${b} ${y}l${-s*9} -4.5v9z" fill="${c}"/><text class="d-lb0" x="${(a+b)/2}" y="${y-8}" text-anchor="middle">${r.l}</text>${r.n?`<text class="d-tn" x="${(a+b)/2}" y="${y+13}" text-anchor="middle">${r.n}</text>`:""}</g>`});y+=24;
+ return`<h1>从创建到结束，你要操作 ${R.filter(r=>r.k==="me").length} 次</h1><button class="d-tog ${OPT.fix?"on":""}" data-opt="fix"><span class="d-sw"></span>提交时被抢订</button><button class="d-tog ${OPT.miss?"on":""}" data-opt="miss"><span class="d-sw"></span>无人签到</button><div class="d-seq-small">${R.map(r=>r.ph?`<h2>${r.ph}</h2>`:`<div><b>${cols[r.f][0]} ${ic("arrow-right")} ${cols[r.t][0]}</b><span>${r.l}</span></div>`).join("")}</div><div class="d-svgw d-seq-wide">
+<svg class="d-map d-seq" viewBox="0 0 1000 ${y}">${cols.map(([a,b],i)=>`<line x1="${X[i]}" x2="${X[i]}" y1="54" y2="${y}" stroke="var(--line2)"/><text x="${X[i]}" y="20" text-anchor="middle" class="n">${a}</text><text x="${X[i]}" y="40" text-anchor="middle" class="s">${b}</text>`).join("")}${o}</svg></div><div class="d-legend"><span><i class="me"></i>你做的</span><span><i class="p"></i>虚线由程序做</span><span><i></i>其他人做的</span></div>`}
+function tl(){return `<h1>五个拟新增接口，都用本页数据模拟</h1><p class="d-lead">没有提供已有系统的接口文档。这里描述需要的能力，不假设已部署。日历和订房系统必须共用一份占用结果。</p>${tbl(["接口","谁用","做什么","背后"],[
+[api("availability",1),"日程编辑页","查时段、人数、楼层和设备。","先查整段，再给出下一可用时间。"],
+[api("saveEvent",1),"组织者","新建、换房或改期。","再次校验座位和重叠，日程与房间要么一起成功，要么都不变。"],
+[api("checkIn",1),"参会人","在现场确认到达。","核对房间、名单与时间，只记录第一次有效签到。"],
+[api("expire",1),"到期任务","释放无人使用的时段。","再次检查预订版本、时间和签到，已改期或已取消就跳过。"],
+[api("release",1),"组织者","只释放会议室，或连日程一起取消。","核对组织者，按确认的范围处理。"]
+])}<h2>哪些变化需要告诉别人</h2>${tbl(["从","到","怎么送","打扰谁"],[["查询","编辑页","只刷新当前列表。","不打扰其他人。"],["保存成功","参会人","正式接入后沿用日历邀请，附上地点。","每人一份邀请。"],["抢订失败","组织者","在房间旁说明冲突。","不发邀请。"],["签到","日程详情","更新状态并停止倒计时。","不额外推送。"],["换房或释放","参会人","更新原邀请中的地点。","建议仅在地点变化时通知一次。"]])}<p class="d-note">试用不发送外部消息，也不读取真实人员、门禁或公司日历。</p>`}
+function tw(){return `<h1>日程保留会议内容，预订记录决定谁可以用房</h1>${tbl(["数据","放什么","谁能改","不一致时以谁为准"],[
+["日程","标题、人员、起止时间和预订编号。","组织者编辑。","标题与名单以日程为准。"],
+["预订","房间、时段、关联日程、状态和版本。","组织者提交，系统核对。","是否占用以预订记录为准。"],
+["签到","首位有效签到人、时间和对应预订。","现场验证服务记录。","以截止前确认的有效记录为准。"],
+["列表与提醒","根据最新预订显示地点、状态和可选时段。","系统刷新。","过期列表不能用于直接确认预订。"]
+])}<h2>旧系统仍在使用时</h2>${flow([["先接占用","旧预订照常挡住冲突时段"],["统一提交","新旧入口都检查同一份记录"],["再开自动释放","只处理明确采用签到规则的新预订"]])}<p class="d-note">原型的数据只在当前页面内存中保存。刷新或点「重置」会恢复样例，其他浏览器窗口不共享数据。</p>`}
+function pf(){return `<h1>正常预订只发一次邀请，查询和签到不另发消息</h1><p class="d-lead">以下为拟议消息量，按单场 4 人、含 1 位组织者计算。原型没有发出任何邀请。</p>${flow([["09:20 选房","0 条消息"],["09:20 保存","给 3 位同事各 1 份邀请"],["10:00 签到","只更新原日程"],["10:10 释放","仅在释放时建议更新地点"]])}
+${tbl(["担心的","怎么做","依据"],[
+["多人同时提交","用同一房间的重叠时段做最终校验。","起点小于对方终点，且终点大于对方起点才算冲突。正好前后相接不冲突。"],
+["频繁刷新","只查当前日期和条件，丢弃旧请求的结果。","页面用 330 毫秒模拟查询，480 毫秒模拟提交。不是实测耗时。"],
+["重复打扰","邀请只在保存成功后送出，失败只在页面内提示。","若每天 5 场、每场 3 位受邀人，共 15 份邀请。每次释放另有一次地点更新。"],
+["关掉日历就不释放","正式版由服务端到期复核，避免依赖浏览器。","本页只模拟时钟，离开试用会暂停。上线前需验证关页和断网。"],
+["空房误判","现场签到缺失不一定代表无人，设备故障时应暂停自动释放。","没有真实设备数据，需在试点中比对现场情况。"]
+])}`}
+const SUB=[["st","结构"],["sq","一场会议的全过程"],["tl","接口和消息"],["tw","数据记在哪"],["pf","性能和打扰"]];
+const run=()=>`<div class="d-seg d-sub">${SUB.map(([k,l])=>`<button data-sub="${k}" class="${sub===k?"on":""}">${l}</button>`).join("")}</div>${{st,sq,tl,tw,pf}[sub]()}`;
+
+
+
+/* 演示条只改变模拟环境，不代替产品内的预订、签到和释放操作。 */
+function guide(){
+ const e=target(),start=e?.a??600,elapsed=e?now(e.day)-e.a:-1;
+ const steps=[["new",560,"建日程"],["start",start,"签到"],["late",start+9,"将释放"],["result",start+10,"结果"]];
+ if(e&&S.stage!=="form")steps.push(["end",e.b,"结束"]);
+ let hint="选一间会议室，点「创建并预订」。也可直接跳到签到时间。";
+ if(S.stage==="closed")hint="点空白时段新建日程，点已建日程查看会议室。";
+ else if(S.stage==="form"){
+  if(S.query==="error")hint="点「重新查询」模拟网络恢复，填写内容会保留。";
+  else if(S.filled)hint="当前时段已满，试试下一个可用时段。";
+  else if(S.fault)hint="改选其他会议室，或换时段。保存前原日程不变。";
+  else if(S.race)hint="提交时模拟另一人抢先预订，查看备选会议室。";
+  else if(S.draft.id)hint="改时间或换房后保存。冲突时原预订仍有效。";
+  else if(S.draft.room)hint="选中还没有占用，点「创建并预订」后再快进到签到时间。";
+ }else if(current()?.other)hint="这是已有日程。返回日历后，点空白时段试订会议室。";
+ else if(!current()?.room)hint="日程已创建，点「编辑日程」还能补订会议室。";
+ else if(current()&&now(current().day)>=current().b)hint="会议已经结束，后续时段可以正常预订。";
+ else if(current()?.released)hint="日程仍在。可重新查询并预订空出的时段。";
+ else if(e?.signed!=null)hint=elapsed>=10?"已签到，会议室仍保留。点「结束」查看到期状态。":"已有人到场。跳到「结果」，核对会议室是否仍保留。";
+ else if(elapsed>=0&&elapsed<10)hint="每 4.5 秒过 1 分钟。点「到场签到」模拟门口扫码，或等待自动释放。";
+ else hint="跳到「签到」模拟到场，或直接点「结果」看无人签到的处理。";
+ const active=S.stage==="detail"&&current()===e&&!!e;
+ const vacant=active&&remainder(e);
+ const flag=(k,label)=>`<button class="flag ${S[k]?"on":""}" role="switch" aria-checked="${!!S[k]}" data-odd="${k}"><span class="d-sw"></span>${label}</button>`;
+ $("guide").innerHTML=`<div class="d-row1"><span class="d-seg">${TABS.map(([k,l])=>`<button data-tab="${k}" class="${tab===k?"on":""}" aria-pressed="${tab===k}">${l}</button>`).join("")}</span><span class="d-hint">${tab==="demo"?hint:HINT[tab]}</span></div>${tab==="demo"?`<div class="d-times">${steps.map(([k,t,l])=>`<button data-jump="${k}" class="${S.at===k?"on":""}"><b>${tm(t)}</b>${l}</button>`).join("")}<i></i>${S.stage==="form"?flag("race","提交时被抢订")+flag("filled","本时段已满")+flag("offline","查询失败"):elapsed>=0&&elapsed<10&&occupying(e)&&e.signed==null?`<button data-act="clock">${ic(S.play?"pause":"play")}${S.play?"暂停计时":"继续计时"}</button>${active&&e.who.length>1?`<button data-act="colleague">${ic("users-round")}模拟同事签到</button>`:""}`:vacant&&!collision(e.room,vacant)?`<button data-act="take">${ic("calendar-plus")}模拟同事订走空档</button>`:""}<button data-act="reset" class="reset">${ic("rotate-ccw")}重置</button></div>`:""}`;
+}
+function render(keep=false){
+ const doc=$("doc"),d=tab==="demo",y=doc.scrollTop,sc=document.activeElement,hasFocus=sc?.id==="title",pos=hasFocus?[sc.selectionStart,sc.selectionEnd]:null;
+ clearTimeout(TM);guide();$("app").hidden=!d;doc.hidden=d;
+ if(d){
+  trial();
+  if(S.prompt){
+   const el=document.querySelector(".form-end");
+   if(el)el.outerHTML=`<div class="confirm"><b>放弃本次修改？</b><p>未保存的内容会丢失，已预订的会议室不受影响。</p><div class="tools">${btn("resumeEdit","继续编辑")}${btn("discard","放弃修改","","danger")}</div></div>`;
+  }
+  if(hasFocus&&$("title")&&keep){$("title").focus({preventScroll:true});$("title").setSelectionRange(...pos)}
+ }else{
+  doc.innerHTML=`<div class="d-ri">${{area,detail:detailPage,card,run}[tab]()}</div>`;
+  doc.scrollTop=keep?y:0;
+ }
+ document.querySelectorAll("button[data-scheme]").forEach(b=>b.classList.toggle("on",b.dataset.scheme===document.documentElement.dataset.scheme));
+ lucide.createIcons();
+ if(tab==="run"&&sub==="st"&&PLAY){
+  const n=CASES[CASE][1].length;
+  TM=setTimeout(()=>{if(SI+1<n)SI++;else PLAY=false;render(true)},2550)
+ }
+}
+function navigate(action,skip=false){
+ const [a,v]=action.split(":");
+ if(!skip&&holdDraft(action))return render(true);
+ S.prompt="";S.dirty=false;
+ if(a==="close")closePane();
+ if(a==="event")show(find(v));
+ if(a==="slot"){const [day,n]=v.split(",").map(Number);startDraft(day,n)}
+ if(a==="new")startDraft(S.day);
+ render();
+ if(a==="new"||a==="slot")$("title").focus();
+}
+function perform(a){
+ const d=S.draft,e=current();
+ if(a==="reset")return jump("new");
+ if(a==="clock"){if(S.play)stopTime();else{S.play=true;tick()}return render(true)}
+ if(a==="resumeEdit"){S.prompt="";return render(true)}
+ if(a==="discard")return navigate(S.intent,true);
+ if(a==="close"||a==="new")return navigate(a);
+ if(a==="today"){S.day=S.today;trial.key=null}
+ if(a==="prev"||a==="next")S.day+=(a==="prev"?-1:1)*(S.mode==="day"||isMobile()||week(S.day)>4?1:7);
+ if(a==="people")S.picker=!S.picker;
+ if(a==="resume"){$("title")?.focus();return}
+ if(a==="save")return save();
+ if(a==="retry"){S.offline=false;return query()}
+ if(a==="clear"){S.gear="";S.floor="";return query()}
+ if(a==="later"){
+  const next=nextSlot(d,S.fault?d.room:"");
+  if(next){Object.assign(d,next);S.day=d.day;newSelection(d);S.scroll="top";return query()}
+ }
+ if(a==="remove"){d.room="";S.fault="";S.raceRoom="";S.dirty=true}
+ if(a==="edit"||a==="switch"||a==="rebook"){
+  let next={...e,who:e.who.slice(),room:occupying(e)?e.room:""};
+  if(a==="rebook"){
+   next.a=Math.max(now(e.day),e.a);
+
+   if(next.b-next.a<15){notify("剩余时间不足 15 分钟，请新建其他时段。");return}
+   if(!collision(e.room,next))next.room=e.room;
+  }
+  openDraft(next);if(a==="switch")S.scroll="room";
+ }
+ if(a==="delete"||a==="release")S.confirm=a;
+ if(a==="back")S.confirm="";
+ if(a==="confirm"){
+  if(S.target===e.id){stopTime();S.target=""}
+  if(S.confirm==="delete"){
+   S.events=S.events.filter(x=>x.id!==e.id);closePane();notify("日程已取消。");
+  }else if(S.confirm==="release"){
+   e.released={auto:false,at:S.mins};log(e,"已主动释放"+room(e.room).name);S.confirm="";notify("已释放会议室，日程仍保留。");
+  }
+ }
+ if(a==="take"&&e){
+  const gap=remainder(e);
+  if(gap&&!collision(e.room,gap)){S.busy.push({...gap,from:e.id});notify("同事已订走空档，可改选其他会议室。")}
+ }
+ if(a==="sign"||a==="colleague"){
+  recordTimeout();
+  if(["wait","late"].includes(stateOf(e))){
+   e.signed=S.mins;e.by=a==="colleague"?e.who[1]:0;log(e,people[e.by]+"在"+room(e.room).name+"签到");S.confirm="";
+   if(S.target===e.id)stopTime();
+   notify("到场签到成功，会议室保留至 "+tm(e.b)+"。")
+  }
+ }
+ render(true);
+}
+function scenario(k){
+ S[k]=!S[k];
+ if(k==="filled"){
+  S.fullBlock=S.filled?{day:S.draft.day,a:S.draft.a,b:S.draft.b}:null;
+  if(S.filled){S.race=false;S.offline=false;S.scroll="room"}
+ }
+ if(k==="race"&&S.race){S.fullBlock=null;S.filled=false;S.offline=false}
+ if(k==="offline"&&S.offline)S.scroll="room";
+ return query()
+}
+const scheme=s=>document.documentElement.dataset.scheme=s;
+scheme(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");
+document.addEventListener("click",ev=>{
+ const b=ev.target.closest("button");if(!b||b.disabled||b.closest("[inert]"))return;
+ const x=b.dataset;
+ if(x.scheme){scheme(x.scheme);return render(true)}
+ if(S.saving)return;
+ if(x.tab){tab=x.tab;clearTimeout(timer);$("toast").hidden=true;if(tab==="demo"&&S.play)tick();if(tab==="run"){SI=0;PLAY=true}return render()}
+ if(x.sub){sub=x.sub;return render()}
+ if(x.tune){const[k,v]=x.tune.split(":");K[k]=v;return render(true)}
+ if(x.case){CASE=x.case;SI=0;PLAY=true;return render(true)}
+ if("si"in x){SI=+x.si;PLAY=false;return render(true)}
+ if("play"in x){if(!PLAY&&SI===CASES[CASE][1].length-1)SI=0;PLAY=!PLAY;return render(true)}
+ if(x.opt){OPT[x.opt]=!OPT[x.opt];return render(true)}
+ if(x.jump)return jump(x.jump);
+ if(x.odd)return scenario(x.odd);
+ if(x.act)return perform(x.act);
+ if(x.event)return navigate("event:"+x.event);
+ if(x.mode){S.mode=x.mode;if(S.mode==="week"&&week(S.day)>4)S.day-=week(S.day);return render(true)}
+ if("day"in x){S.day=+x.day;S.mode="day";return render(true)}
+ if(x.slot){
+  if(S.draft){
+   const [day,a]=x.slot.split(",").map(Number),d=S.draft;
+   d.b=Math.min(CLOSE,a+d.b-d.a);d.a=a;d.day=S.day=day;S.scroll="top";return query()
+  }
+  return navigate("slot:"+x.slot)
+ }
+ if(x.room&&S.draft){
+  const d=S.draft;if(!["free","selected"].includes(statusFor(room(x.room),d)))return;
+  d.room=d.room===x.room?"":x.room;S.fault="";S.raceRoom="";S.dirty=true;S.picker=false;
+  return render(true)
+ }
+});
+document.addEventListener("input",e=>{
+ const t=e.target,x=t.dataset;
+ if("kw"in x){KW=+t.value;$("kwn").textContent=KW+" px";$("kwb").style.width=KW+"px";return}
+ if(t.id==="title"&&S.draft){
+  S.draft.title=t.value;S.dirty=true;S.problem="";
+  const z=document.querySelector(".event.draft b");if(z)z.textContent=t.value||"新日程";
+  document.querySelector(".subject+.warning")?.remove()
+ }
+});
+document.addEventListener("change",e=>{
+ const t=e.target,x=t.dataset,d=S.draft;if(!d)return;
+ if("person"in x){const i=+x.person;if(!i)return;d.who=t.checked?[...d.who,i]:d.who.filter(j=>j!==i);return query()}
+ if(!x.field)return;
+ if(x.field==="day"){
+  if(!t.value||toDay(t.value)<S.today){t.value=iso(d.day);return}
+  d.day=S.day=toDay(t.value)
+ }else if(x.field==="a"){d.b=Math.min(CLOSE,+t.value+d.b-d.a);d.a=+t.value}
+ else if(x.field==="b")d.b=+t.value;
+ else S[x.field]=t.value;
+ query();
+});
+document.addEventListener("keydown",ev=>{
+ if(tab!=="demo"||S.saving||ev.isComposing)return;
+ if(ev.key==="Escape"){
+  if(S.prompt)perform("resumeEdit");
+  else if(S.picker)perform("people");
+  else if(S.confirm)perform("back");
+  else if(S.stage!=="closed")perform("close")
+ }
+ if(ev.key==="Enter"&&ev.target.id==="title"){ev.preventDefault();save()}
+});
+document.addEventListener("visibilitychange",()=>{clearTimeout(timer);if(S.play&&!document.hidden)tick()});
+matchMedia("(max-width:760px)").addEventListener("change",()=>render(true));
+render();
+
+</script>
+</body>
+</html>
